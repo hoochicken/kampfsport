@@ -66,6 +66,7 @@ nav:
   - "Index": "index.md"
   - "Uebersicht": "uebersicht.md"
   - "_buch1-theorie-kampfsportler":
+      - "Einleitung": "_buch1-theorie-kampfsportler/einleitung.md"
       - "selbstverstaendnis":
           - "Neuer sein": "_buch1-theorie-kampfsportler/selbstverstaendnis/neuer-sein.md"
           - "Schueler sein": "_buch1-theorie-kampfsportler/selbstverstaendnis/schueler-sein.md"
@@ -99,7 +100,6 @@ nav:
           - "Guertelpruefung": "_buch1-theorie-kampfsportler/theorie/guertelpruefung.md"
           - "Koerper-Verhaeltnisse": "_buch1-theorie-kampfsportler/theorie/koerper-verhaeltnisse.md"
           - "Lehrsätze": "_buch1-theorie-kampfsportler/theorie/lehrsaetze-anleitung.md"
-      - "Einleitung": "_buch1-theorie-kampfsportler/einleitung.md"
       - "Literatur": "_buch1-theorie-kampfsportler/literatur.md"
       - "Zusammenfassung": "_buch1-theorie-kampfsportler/zusammenfassung.md"
   - "_buch2-praxis":
