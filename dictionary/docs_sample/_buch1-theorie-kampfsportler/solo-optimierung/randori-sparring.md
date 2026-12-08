@@ -4,7 +4,7 @@ Randori / Landori (乱取り) ist eine Zusammensetzung aus ran (乱 = Krieg, Reb
 
 ## Sicherheits-Anweisung!
 
-**verbotene twchniken beachten**
+**verbotene techniken beachten**
 
 grundsätzlich sollte man sich bei dem Freikampf vor Augen halten, dass wir unter Freunden trainieren. wir alle wollen gesund von der Matte gehen. verwende daher keinerlei fiese Techniken, zu einer nachhaltigen Beeinträchtigung oder sogar Behinderung führen können.
 
@@ -18,7 +18,9 @@ grund: diese techniken sind unkontrollierbar. denn. wenn der partner sich auch n
 * Bruch des Jochbeins
 * Schleudertrauma = Wirbelsäulen-Verletzung
 
-trainierst du in einem fremden dojo und der Trainer nacht diesbezügluch keine aussage: mache deinem partner klar, dass du diese techniken nicht willst ... es sei denn, du willst darauf ankommen lassen ... aber welcher mensch, der beii gesundem verstand wäre, wollte das schon? :-D
+trainierst du in einem fremden dojo und der Trainer nacht diesbezügluch keine aussage: mache deinem partner klar, dass du diese techniken nicht willst ... es sei denn, du willst darauf ankommen lassen ... aber welcher mensch, der bei gesundem verstand wäre, wollte das schon?!
+
+***geschichte**: beim sparring in eine vollkontakt-karate hat mei. partner immer wieder einen gesprungenen von Kik ausgeführt. man hatte ich Angst ! heute würde ich das sofort erklären und und diese Technik ablehnen. damals war ich einfach noch unerfahren. würde mir heute nicht mehr passieren
 
 **schutzausrüstung**
 
@@ -36,21 +38,24 @@ je nach Sportart treten weitere Schutzausrüstungen hinzu
 * Brustschutz 
 * bauchschutz 
 
-*) "ein Kopfschutz brauche ich nicht!", hör ich ziemlich häufig. besonders von jungen Menschen, besonders Männern. hier möchte ich dir einen kleinen Vergleich geben: dein Handy hat eine Schutzhülle . dann geht es nicht kaputt wenn ein Aufprall ist. wenn es aufprallt und es kaputt geht, kaufst du dir einfach ein neues. **wie viele neue Gehirne kannst du dir kaufen?** keines. zieh den Kopfschutz an! schütze dich vor den sogenannten "concussion-syndrom" und davor mit 50 jahres ein demenzfall zu sein. es gibt wirklich traurige Geschichten von Personen, die in ihren 20ern und 30 Jahren richtig gute Sportler war: MMA-Kämpfer, Boxer, Footballer, Rugbyspieler.
+*) "ein Kopfschutz brauche ich nicht!", hör ich ziemlich häufig. besonders von jungen Menschen, besonders Männern. hier möchte ich dir einen kleinen Vergleich geben: dein Handy hat eine Schutzhülle . dann geht es nicht kaputt wenn ein Aufprall ist. wenn es aufprallt und es kaputt geht, kaufst du dir einfach ein neues. **wie viele neue Gehirne kannst du dir kaufen?** keines. zieh den Kopfschutz an! schütze dich vor den sogenannten "concussion-syndrom" und davor mit 50 jahres ein demenzfall zu sein. es gibt wirklich traurige Geschichten von Personen, die in ihren 20ern und 30 Jahren richtig gute Sportler war: MMA-Kämpfer, Boxer, Footballer, Rugbyspieler ... und die jetzt im alter von 40 jahren ihre kinder nicht mehr erkennen.
 
 **umgebungs-Schutz**
 
 wenn ihr trainiert, seid ihr wahrscheinlich auf einer Matte. 
 
-**vor harteb oberflächen und jantwn schütuen**: achte darauf, dass ihr euch in der Mitte der Matte bewegt. auch bei einem zufälligen Fall sollte der Kopf des Partners nicht auf einem harten Fliesenboden oder im schlimmsten Fall der Hals an der harten Kante irgendeiner seitentheke landen. 
+**vor harten oberflächen und kanten schützen**: achte darauf, dass ihr euch in der Mitte der Matte bewegt. auch bei einem zufälligen Fall sollte der Kopf des Partners nicht auf einem harten Fliesenboden oder im schlimmsten Fall der Hals an der harten Kante irgendeiner seitentheke landen. 
 
 **partner vor hindernis warnen**: der Partner hat hinten keine Augen. beim Sparring vergisst man außerdem ziemlich schnell, dass noch andere auf der Matte sind. sei für deinen partner die Augen nach hinten. sage "Stopp", mache eine Stopp Geste mit erhobenen Armen und hole ihn zu dir her, wenn sich gefährliche Situation anbahnen. 
 
-**sicherung der unfall-umgebung** Verletzung des Partners** angenommen es gibt eine verletzungssituation mit einer am Boden liegenden Partner, sichere zuerst die Umgebung. halte die anderen Paare davon ab, auf euch drauf zu rempeln oder auf euch drauf zu fallen. erst danach kümmere dich um den Partner. - gibt es ein Verletzungsfall beim benachbarten Pärchen, so bricht dein Sparring ab und Sorge zunächst für die Sicherheit deiner trainingsfreunde
+**sicherung der unfall-umgebung, Verletzung des Partners** angenommen es gibt eine verletzungssituation mit einer am Boden liegenden Partner, sichere zuerst die Umgebung. halte die anderen Paare davon ab, auf euch drauf zu rempeln oder auf euch drauf zu fallen. erst danach kümmere dich um den Partner. - gibt es ein Verletzungsfall beim benachbarten Pärchen, so brich ggd. deine Sparringsrunde ab und Sorge zunächst für die Sicherheit deiner trainingsfreunde
 
 ## arten von sparring
 
-grundsätzlich gibt es zwei verschiedene Arten von Sparring bedingtes sparring und weiß waren 
+grundsätzlich gibt es zwei verschiedene Arten von Sparring
+
+* bedingtes sparring 
+* freies sparring
 
 auch wenn sich Sparring mit freikampf übersetzen lässt so ist es doch eine Überforderung , wenn man einfach  Anfänger auf sich draufprügeln lässt
 
