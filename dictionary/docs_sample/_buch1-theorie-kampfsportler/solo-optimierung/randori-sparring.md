@@ -213,10 +213,10 @@ nimm deinen sparrings-Partner mit ins Boot. erkläre ihn vorab, was du trainiere
 
 **(3) Positives Feedback** 
 
-in deutschen gibt es die furchtbare Regel : eigenlob stinkt. und das ist Gift, womit sich freundlich umzugehen. du darfst dich selbst loben. du darfst sagen, auch vor anderen: 
+in deutschen gibt es die furchtbare Regel : eigenlob stinkt. und das ist Gift, weil es quasi verhindert, dass du mut dir selbst freundlich umgehst. du darfst dich selbst loben. du darfst sagen, auch vor anderen: 
 
 * "ich bin diesmal gut ausgewichen ich bin so stolz darauf!"
-* "ich konnte dieses Mal zweimal den stop Kick ansetzen das hat mich super gefreut". * "ich bin so über den Frontkick, dass der direkt an die Leber getroffen hat. das habe ich trainiert. es tut mir furchtbar leid dass es dich erwischt hat! ich bin sowohl total stolz als auch absolut bestürzt, dass es geklappt hat tut mir leid ich mache es nie wieder."
+* "ich konnte dieses Mal zweimal den stop Kick ansetzen das hat mich super gefreut". * "ich bin so froh über den Frontkick, dass der direkt an die Leber getroffen hat. das habe ich trainiert. es tut mir furchtbar leid dass es dich erwischt hat! ich bin sowohl total stolz als auch irgendqie bestürzt, dass es geklappt hat ... tut mir leid."
 
 ja, manchmal ist es so, dass wenn eine Sache, die man sich vornimmt klappt, dass die Auswirkungen hat . überlege dir ganz gut bei wem du welche Techniken trainierst.
 
@@ -224,11 +224,11 @@ ja, manchmal ist es so, dass wenn eine Sache, die man sich vornimmt klappt, dass
 
 ## Feeback geben
 
-zusammen zu trainieren und weiterzukommen ist schön. gib dem anderen gerne auch Rückmeldung, zu dem was er gut gemacht hat. vielleicht auch zu dem was er besser machen könnte. beschränke Dich auf ein zwei Punkte.
+zusammen zu trainieren und weiterzukommen ist schön. gib dem anderen gerne auch Rückmeldung, zu dem was er gut gemacht hat. vielleicht auch zu dem was er besser machen könnte. beschränke Dich auf ein, zwei Punkte.
 
 **geschichte**: neben der Matte überhöre ich zwei Anfänger, die vollkommen frustriert sind. beide sind der Meinung, sie werden immer schlecht bleiben. also habe ich eine gefragt, ob wir zusammen Sparring machen können. sie hatte neben spürbarer unerfahrenheit ein verteufelt gutes moving. ständig hat sie die Auslage gewechselt, sie stand in seitlicher Stellung und hat es mir unglaublich schwer gemacht sie irgendwie zu treffen. und genau das habe ich ja nachher rückgemeldet . dann war sie plötzlich stolz auf sich und ihre Leistung. dieser Stolz schafft später Selbstvertrauen und auch das Vertrauen neue Dinge auszuprobieren.
 
-**shit-sandwich**: ein shit-sandwich eine Abfolge von Lob, Kritik und Lob) eignet sich perfekt, um jemanden Feedback zu gehen. das wäre z.B "[Lob] dein moving hat mich beeindruckt. [kritik] wenn du zwischendurch in die frontale Kampfstellung über kannst du auch deine Schlaghand effizient einsetzen. [Lob] deine auslagenvariabilität hat es mir so schwer gemacht mich auf dich einzustellen. das ist toll! behalte das bei!"
+**shit-sandwich**: ein shit-sandwich (eine Abfolge von Lob, Kritik und Lob) eignet sich perfekt, um jemanden Feedback zu geben. das wäre z.B "[Lob] dein moving hat mich beeindruckt. [kritik] wenn du zwischendurch die frontale Kampfstellung machst, kannst du auch deine Schlaghand effizient einsetzen. [Lob] deine auslagenvariabilität hat es mir so schwer gemacht mich auf dich einzustellen. das ist toll! behalte das bei!"
 
 
 
