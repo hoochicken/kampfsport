@@ -73,22 +73,24 @@ Meist gelten die Regeln für beide Partner. Manchmal ist es aber auch sinnvoll e
 
 ## Freies Sparring
 
-beim freien sparring sind grundsätzlich alle Techniken erlaubt. ( weiterhin gilt die obige einschränkungen: kein frontkick zum Kopf keinseitig zum Kopf!)
+beim freien sparring sind grundsätzlich alle Techniken erlaubt. ( weiterhin gilt die obige einschränkungen: kein frontalen kicks zum Kopf, keine sidekicks zum Kopf!)
 
-freies sparring ist in der Regel eine Herausforderung . alle Techniken Komma die die Kampfsportart zu bieten hat Komma dürfen hier gemacht werden . und das sind (un?)erfreulich  viele.
+freies sparring ist in der Regel eine Herausforderung . alle Techniken , die die Kampfsportart zu bieten hat , dürfen hier gemacht werden . und das sind (un?)erfreulich  viele.
 
-die sitzt zumindest mich zum Teil unter enormem Druck. denn beim Vereins waren muss man an so viele Dinge gleichzeitig denken
+dies kann dich als Trainee  unter enormem Druck setzen. denn beim dreien sparren muss man an so viele Dinge gleichzeitig denken
 
 * Bewegung im Raum und Positionierung 
 * eigene Schläge optimal ausführen 
 * Schläge und tritte des Partners nicht abbekommen
 * die fokustechnik trainieren
 
+wenn du auf alles gleichzeitig achten möchtest, so wirst du feststellen dass du vielleicht nur zwei von zehn Punkten berücksichtigen kannst. das führt dazu, dass du mit deiner Leistung eher unzufrieden bist. außerdem lassen sich die acht Punkte die irgendwie halb geklappt haben kaum greifen. dem du lieber einen Punkt heraus, den du befolgst. mit nur einer einzigen Aufgabe bleibst du fokussiert und dein Kopf lernt schneller und besser. das Erfolgserlebnis stellt sich dann ein, was deine Motivation antreibt Punkt in einem Satz: weniger ist mehr
+
 ## den partner "einstellen"
 
-auch wenn der Trainer angesagt hat , so gilt trotzdem Komma dass ihr euch gegenseitig einschränkungen auferlegen könnt . 
+auch wenn der Trainer freies sparring angesagt hat , so gilt trotzdem , dass ihr euch gegenseitig einschränkungen auferlegen könnt . 
 
-dann wird aus dem freien sparring ein bedingtes sparring, und das ist villkommen oky:-) und das kann durchaus sinnvoll sein hier einige Beispiele
+dann wird aus dem freien sparring ein bedingtes sparring, und das ist vollkommen oky:-) und das kann durchaus sinnvoll sein hier einige Beispiele
 
 **anti-blinzel**
 
@@ -103,7 +105,7 @@ dann wird aus dem freien sparring ein bedingtes sparring, und das ist villkommen
 
 **beispiel: ausweichen**
 
-**problem**: du bleibst in der angriffslinie des partners stehen und bekommst so viele schläge ab. beim azsweichen bist du langsam und läufst immer in einen Roundhouse kick rein
+**problem**: du bleibst in der angriffslinie des partners stehen und bekommst so viele schläge ab. beim ausweichen bist du langsam und läufst immer in einen Roundhouse kick rein
 
 **Folge**: vor und neben dem partner (= überall!) wirst du getroffen. du bist zu gestresst, um Techniken oder Strategien anzuwenden.
 
@@ -116,39 +118,39 @@ dann wird aus dem freien sparring ein bedingtes sparring, und das ist villkommen
 
 als hartes sparring bezeichne ich die Durchführung der Techniken mit sehr viel kraft/gewalt. 
 
-**hartes Sparring ist etwas für Fortgeschrittene**, die wissen was sie tun.  fortgeschrittene führen Techniken sauber aus. die techniken sind dadurch kontrolliert gut blockbar . so können beide Partner sicher trainieren. 
+**hartes Sparring ist etwas für Fortgeschrittene**, die wissen was sie tun.  fortgeschrittene führen Techniken sauber aus. die techniken sind dadurch kontrolliert und gut blockbar . so können beide Partner sicher trainieren. 
 
-natürlich ist bei hartem Sparring eine höhere Verletzungsgefahr gegeben. hier eine Übersicht dessen Komma was ich schon so an Verletzungen mitbekommen habe bei anderen
+natürlich ist bei hartem Sparring eine höhere Verletzungsgefahr gegeben. hier eine Übersicht dessen , was ich schon so an Verletzungen mitbekommen habe bei anderen
 
-* nasenbruch ( kann immer passieren, nicht wirklich schlimm )
+* nasenbeinbruch ( kann immer passieren, nicht wirklich schlimm )
 * ellenbogen bruch, derjenige hat jetzt eine Platte in den Arm operiert
-* Netzhautablösung, durch beständig harte Schläge( damit ist nicht zu spaßen, da kann man nämlich blind werden)
+* Netzhautablösung, durch beständig harte Schläge (damit ist nicht zu spaßen, da kann man nämlich blind werden)
 
-darüber hinaus ist das sogenannte *concussion sydrom* zu erwähnen Punkt das ist eine Erkrankung des Gehirns Punkt die vielen Schläge führen zu einer massiverminanten gehirnleistung und anschließenden demenz.
+darüber hinaus ist das sogenannte *concussion sydrom* zu erwähnen . das ist eine Erkrankung des Gehirns . die vielen Schläge führen zu einer massiv vererminderten gehirnleistung und anschließenden demenz.
 
-die Folgen harter Schläge können also gravierend sein. daher sollte man hartes waren gezielt ausführen, und nicht als Standard betrachten.
+die Folgen harter Schläge können also gravierend sein. daher sollte man hartes sparren gezielt ausführen, und nicht als Standard betrachten.
 
 **wann hartes sparring?**: hartes sparring macht man nicht ständig. fortgeschrittene machen dies zwischendurch, 
 
 * um Spaß zu haben und ihre Grenzen auszutesten
-* um sich auf ein großes Turnier vorzubereiten, das harte Sparring findet mit großen zeitlichen Abstand zum Turnier statt
+* um sich auf ein großes Turnier vorzubereiten, das harte Sparring findet mit grossen zeitlichen Abstand zum Turnier statt!!
 
-**NICHT direkt vor wettkampf**: geht man in einen Wettkampf, so hat man sich lange darauf vorbereitet. hat die monate darauf geachtet, fit, schnell, effizient und gesund zu bleiben. ein bis drei Wochen vor dem Turnier wird kein hartes sparring mehr gemacht. 
+**NICHT direkt vor wettkampf**: geht man in einen Wettkampf, so hat man sich lange darauf vorbereitet. hat monatelang darauf geachtet, fit, schnell, effizient und gesund zu bleiben. ein bis drei Wochen vor dem Turnier wird kein hartes sparring mehr gemacht. wär ärgeröich, wenn man sich da verletzt!
 
 **anfänger-Sparring: schnell und locker**
 
-als Anfänger solltest du immer vor allem locker trainieren. es gibt so viel was es zu lernen gibt, körperreflexe sich abgewöhnen, sich andere antrainieren und so weiter. das sollte in lockerer Atmosphäre und mit einem sicheren Gefühl entstehen. so hast du den Kopf frei und kannst Strategien entwickeln.
+als Anfänger solltest du immer vor allem locker trainieren. es gibt so viel was es zu lernen gibt, sich einige körperreflexe sich abgewöhnen, sich andere antrainieren und so weiter. das sollte in lockerer Atmosphäre und mit einem sicheren Gefühl entstehen. so hast du den Kopf frei und kannst Strategien entwickeln.
 
-**wenn anfänger hart sparren**, ist das ein **Setup für eine Katastrophe**. eingeprelltes Knie, eine gebrochene Rippe, gerissene Kreuz oder innenbänder, Gehirnerschütterung. 
+**wenn anfänger hart sparren**, ist das ein **Setup für eine Katastrophe**. ein geprelltes Knie, eine gebrochene Rippe, gerissene Kreuz- oder innenbänder, Gehirnerschütterung. 
 
 * ein Anfänger als angreifender kann seine Techniken weder sauber noch kontrolliert. dadurch sind sie gefährlich. 
 * der Anfänger auf der empfangende Seite weiß noch nicht, wie er sich bewegen soll. er läuft in die Techniken rein und kann auch noch nicht blocken
 
-Anfänger können noch nicht unterscheiden zwischen kontrollierten Techniken und Geprügel. auf Sie wirken Fortgeschrittene im Sparring wie prügelnde Menschen. sie werden zu (unfreiwillig) prügelnden Vorbildern, die (vermeintlich) immer hart trainieren. und diese Vorbilder sind besonders stark und männlich. und weil ein Anfänger das natürlich auch sein möchte, (gerade weil er selbst in der Regel noch sehr unsicher ist), kann das zur roher Gewalt führen. 
+Anfänger können noch nicht unterscheiden zwischen kontrollierten Techniken und Geprügel. auf Sie wirken Fortgeschrittene im Sparring wie prügelnde Menschen. fortgeschrittene werden zu (unfreiwillig) prügelnden Vorbildern, die (vermeintlich) immer hart trainieren. und diese Vorbilder sind besonders stark und männlich. und weil ein Anfänger das natürlich auch sein möchte, (gerade weil er selbst in der Regel noch sehr unsicher ist), kann das zur roher Gewalt führen. 
 
-das ist übrigens auf der Grund, weshalb ich gerne Anfänger und Fortgeschrittene zusammen trainieren lasse. der fortgeschrittene kann auf den Anfänger aufpassen und ihm 1:1 helfen, besser zu werden. 
+das ist übrigens auch der Grund, weshalb ich gerne Anfänger und Fortgeschrittene zusammen trainieren lasse. der fortgeschrittene kann auf den Anfänger aufpassen und ihm 1:1 helfen, besser zu werden. 
 
-gib für dich als Anfänger: sei geduldig mit dir. wie das von außen aussieht, kann dir erstmal egal sein. konzentriere dich auf die Sauberkeit deiner Technik und schnelle Fußarbeit. auf dieser Basis wirst du schnell besser werden. 
+Tip für dich als Anfänger: sei geduldig mit dir. wie das von außen aussieht, kann dir erstmal egal sein. konzentriere dich auf die Sauberkeit deiner Technik und schnelle Fußarbeit. auf dieser Basis wirst du schnell besser werden. 
 
 ## "ich bin so schlecht .." - Selbstkorrektur
 
@@ -167,7 +169,7 @@ daher beachte bei Selbstkritik folgende Regeln
 
 **(1) Fokussierung durch Konkretisierung**
 
-**konkrete Problembenennung** benenne ganz konkret welche Technik nicht geklappt hat es sind so viele Techniken? dann such dir genau eine raus. dies kann z.B sein *ich bin langsam beim ausweichen*
+**konkrete Problembenennung** benenne ganz konkret welche Technik nicht geklappt hat. es sind so viele Techniken? dann such dir genau eine aus. dies kann z.B sein *ich bin langsam beim ausweichen*
 
 **konkrete lösung benennen**: formuliere dir dieses Problem  in eine Lösung um. *ich weiche schnell aus!*
 
@@ -177,7 +179,7 @@ daher beachte bei Selbstkritik folgende Regeln
 
 wichtig ist, dass du diese Fokus-Technik trainierst, die du dir vorgenommen hast. - leider bedeutet die Tatsache, dass du etwas trainierst, nicht, dass das auch gleich klappt. wichtig ist nicht, dass *es klappt*, sondern dass du *wiederholst und wiederholst*. irgendwann wirst du diese technik erfolgreich durchführen! 
 
-bezogen auf das Beispiel: es kann sein, dass in den nächsten fünf Runden immer noch getroffen wirst, und dass du auch in den nächsten zwei Wochen noch getroffen wirst dein Körper trainiert gerade eine Fertigkeit, und das braucht Zeit. lass dir Zeit Punkt so baust du nachhaltig Fähigkeiten auf, die dich weiterbringen
+bezogen auf das Beispiel: es kann sein, dass in den nächsten fünf Runden immer noch getroffen wirst, und dass du auch in den nächsten zwei Wochen noch getroffen wirst. dein Körper trainiert gerade eine Fertigkeit, und das braucht Zeit. lass dir Zeit . so baust du nachhaltig Fähigkeiten auf, die dich weiterbringen
 
 **(2) sieh deinen Fortschritt**
 
@@ -211,7 +213,7 @@ nimm deinen sparrings-Partner mit ins Boot. erkläre ihn vorab, was du trainiere
 
 **(3) Positives Feedback** 
 
-in deutschen gibt es die furchtbare Regel Doppelpunkt eigenlob stinkt. und das ist Gift, womit sich freundlich umzugehen. du darfst dich selbst loben. du darfst sagen, auch vor anderen: 
+in deutschen gibt es die furchtbare Regel : eigenlob stinkt. und das ist Gift, womit sich freundlich umzugehen. du darfst dich selbst loben. du darfst sagen, auch vor anderen: 
 
 * "ich bin diesmal gut ausgewichen ich bin so stolz darauf!"
 * "ich konnte dieses Mal zweimal den stop Kick ansetzen das hat mich super gefreut". * "ich bin so über den Frontkick, dass der direkt an die Leber getroffen hat. das habe ich trainiert. es tut mir furchtbar leid dass es dich erwischt hat! ich bin sowohl total stolz als auch absolut bestürzt, dass es geklappt hat tut mir leid ich mache es nie wieder."
