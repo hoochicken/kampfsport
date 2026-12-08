@@ -66,29 +66,29 @@ führe stattdessen dein Trainingstagebuch oder mach eine Meditation. nutze diese
 
 ## ernährung und fasten
 
-**nährstoffe**: in Europa essen wir in der Regel viel mehr als er eigentlich bräuchten Punkt und dazu noch die falschen Sachen. das zeigt sich auch, wenn man sich mal unsere Supermärkte anschaut und das Verhältnis von der frischmittelabteilung zu der Süßwaren und chipsabteilung betrachtet
+**nährstoffe**: in Europa essen wir in der Regel viel mehr als wir eigentlich bräuchten . und dazu noch die falschen Sachen. das zeigt sich auch, wenn man sich mal unsere Supermärkte anschaut und das Verhältnis von der frischmittelabteilung zu der Süßwaren und chipsabteilung betrachtet
 
-als Sportler benötigst du Muskeln. u d normalgewichtig zu sein, ist in den meisten sportarten von vorteil. entsprechend solltest du auf folgende bestandteile achten: 
+als Sportler benötigst du Muskeln. und normalgewichtig zu sein, ist in den meisten sportarten von vorteil. entsprechend solltest du auf folgende bestandteile achten: 
 
 * Eiweiß, enthalten z.B in in Soja Seitan Bohnen Erbsen (oder auch Fleisch und Quark)
 * fett
 * Ballaststoffe, enthalten in jedem Gemüse z.B Karotten Tomaten Zucchini
 
-um einer Mangelernährung vorzubeugen, ist möglichst breit, verfestige dich nicht auf nur drei Lebensmittel oder drei Yum-Yum-suppen weil die so praktisch sind
+um einer Mangelernährung vorzubeugen, iss möglichst breit, verfestige dich nicht auf nur drei Lebensmittel oder drei Yum-Yum-suppen weil die so praktisch sind
 
-wenn du schon fertig-süppchen machst, schnippel dir wenigstens ein bisschen Gemüse rein
+(und wenn du schon fertig-süppchen machst, schnippel dir wenigstens ein bisschen Gemüse rein;-)
 
-sie das mit dem Essen auf jeden Fall locker,  versteife dich da nicht zu sehr du bist immer noch ein Mensch, dein schönes Leben haben willl. vermeide orthorexie, das heißt es übermäßige achten auf Essen. das macht dich nur unglücklich und führt häufig zu einer massiven Fehlernährung führen. über einige Zeit (Monate, Jahre) kann der Körper das kompensieren Punkt irgendwann aber einfach dann nicht mehr Punkt und dann ist es in der Regel sehr schlimm 
+sieh das mit dem Essen auf jeden Fall locker,  versteife dich da nicht zu sehr. du bist immer noch ein Mensch, der ein schönes Leben haben will. vermeide orthorexie, das heißt es übermäßige achten auf Essen. das macht dich nur unglücklich und führt häufig zu einer massiven Fehlernährung. über einige Zeit (Monate, Jahre) kann der Körper eine Fehlernährung kompensieren . irgendwann aber einfach dann nicht mehr . und dann ist es in der Regel sehr schlimm 
 
 halte dir immer vor Augen, dass du essen musst, wenn du trainierst. geht darum dein Körper gesund und fit zu halten.
 
 **b12 für Veganer!**: solltest du vegan sein, achte unbedingt auf B12. bei B12 Mangel treten irreparable neevenschäden auf. wenn du den Nervenschäden merkst ist es schon zu spät. das willst du nicht
 
-**fasten**: unter Fasten wird hier der völlige Verzicht auf Nahrung für eine gewisse Zeit betrachtet es wird Punkten und zwar ausschließlich Wasser Tee oder Gemüsebrühe.
+**fasten**: unter Fasten wird hier der völlige Verzicht auf Nahrung für eine gewisse Zeit betrachtet. es wird viel getrunken, und zwar ausschließlich Wasser Tee oder Gemüsebrühe.
 
-dass man während des Fastens ein bisschen Hunger hat, liegt ja auf der Hand. warum sollte man sich das trotzdem antun? weil so die autostageweil so die autophagie ermöglicht wird
+dass man während des Fastens ein bisschen Hunger hat, liegt ja auf der Hand. **warum sollte man sich das trotzdem antun?** weil so die autostageweil so die autophagie ermöglicht wird
 
-Autophagie ist der körpereigene Recycling-Mechanismus der Zellen . Die Zellen bauen beschädigte Proteine und defekte Bestandteile ab . Sie nutzen den Abfall als Energiequelle oder für den Aufbau neuer, gesunder Strukturen . Das Prinzip ähnelt einer Müllabfuhr mit eigener Recycling-Anlage
+**Autophagie** ist der körpereigene Recycling-Mechanismus der Zellen . Die Zellen bauen beschädigte Proteine und defekte Bestandteile ab . Sie nutzen den Abfall als Energiequelle oder für den Aufbau neuer, gesunder Strukturen . Das Prinzip ähnelt einer Müllabfuhr mit eigener Recycling-Anlage
 
 lass es mich mit einem Beispiel erklären. deine Zelle ist wie eine wohnung in der du lebst. du sitzt am Rechner machst irgendwas und irgendwann bestellst du dir essen du kriegst die Pizza an der Tür. du isst die Pizza, setz dich wieder an den Rechner.  das machst du so ein Jahr lang . und in diesem Jahr wird sich deine Wohnung in eine Müllkippe verwandeln. überall sind Pizzakartons die Alu Container vom Inder, Cola Becher Kaffee to go Becher und verschmutztes. 
 
@@ -96,39 +96,41 @@ und dann kommt der Tag,an dem Pizzaservice nicht kommt. das ist total nervig, we
 
 und genau das, was in deiner Wohnung geschehen würde, das passiert auch in deiner Zelle . dein Körper reinigt sich. 
 
-die nahrungsverarbeitung ist für den Körper Hochleistung. er stellt sich auf unglaublich viele Rohstoffe ein die angeliefert werden, und versucht das irgendwie in Energie und Baustoffe umzuwandeln dadurch hat er kaum Zeit, richtig aufzuräumen und auch mal Schäden zu reparieren. indem du fastest gibst du den Körper einfach mal in Ruhepause. er fährt seine Energieverbrauch runter. er verbraucht alles, was irgendwie noch verbrauchenswert ist. und genau dieser Prozess nennt sich Autophagie
+gwnerell ist nahrungsverarbeitung für den Körper Hochleistung. er stellt sich auf unglaublich viele Rohstoffe ein die angeliefert werden, und versucht das irgendwie in Energie und Baustoffe umzuwandeln. dadurch hat er kaum Zeit, richtig aufzuräumen und auch mal Schäden zu reparieren. indem du fastest gibst du dem Körper einfach mal in Ruhepause. er fährt seine Energieverbrauch runter. er verbraucht alles, was irgendwie noch verbrauchenswert ist. und genau dieser Prozess nennt sich Autophagie
 
 dies gibt dem Körper viel Kraft zurück und ermöglicht ein reibungsloseres funktionieren.
 
-es gibt verschiedene Möglichkeiten, wie du fasten kannst plane das so, wie du es willst. ich persönlich fasste alle drei Monate für drei Tage. das ist nicht viel, mehr kriege ich aber irgendwie gerade nicht hin. auch fünf sieben oder zehn Tage sind gute fastenintervalle
+es gibt verschiedene Möglichkeiten, wie du fasten kannst plane das so, wie du es willst. ich persönlich fasste alle drei Monate für drei Tage. das ist nicht viel, mehr kriege ich aber irgendwie gerade nicht hin. auch fünf sieben oder zehn Tage sind gute fasten-intervalle
 
 kleiner Tipp: gönne dir während des Fastens Ruhe. gehe spazieren, mach aber kein Hochleistungstraining.
 
-**achtung**: sei was das Fasten anbetrifft bitte vernünftig. es ist für den Körper sehr ungewohnt, erstmal nichts zu essen. gegebenenfalls spricht dich mit dem Arzt deines Vertrauens ab, damit er dich begleitet oder such dir eine Fastengruppe. insbesondere, wenn du Diabetiker bist, kann das mit dem Fasten nicht so einfach sein. wie gesagt: handle vernünftig!
+**achtung**: sei was das Fasten anbetrifft bitte vernünftig. es ist für den Körper sehr ungewohnt, erstmal nichts zu essen. gegebenenfalls sprich dich mit dem Arzt deines Vertrauens ab, damit er dich begleitet oder such dir eine Fastengruppe. insbesondere, wenn du Diabetiker bist, kann das mit dem Fasten nicht so einfach sein. wie gesagt: handle vernünftig!
 
 ## alles ist training
 
-das wird ein lustiger Abschnitt, wo fängt man da nur an? alles ist irgendeiner Weise Training. du kannst selbst langweiligste Tätigkeiten dafür nutzen um in deiner Kampfsportler Leben besser zu werden. du musst sie in deinem Gehirn nur richtig verpacken und es so verkaufen, das ist Training ist hier ein paar Beispiele.
+das wird ein lustiger Abschnitt, wo fängt man da nur an? alles ist irgendeiner Weise Training. du kannst selbst langweiligste Tätigkeiten dafür nutzen, um in deinem Kampfsportler-Leben besser zu werden. du musst sie in deinem Gehirn nur richtig verpacken und es so verkaufen, das ist Training ist hier ein paar Beispiele.
 
-* Jacke anziehen: wie kannst du deine Jacke möglichst elegant anziehen möglichst schnell, möglichst geschmeidig
-* aufstehen nach schuhbinden: wie viele verschiedene Möglichkeiten gibt es, nach dem Schuhe binden aufzustehen? Roller rückwärts Rolle vorwärts was bevorzugst du und warum
-* joggen: in deinem Arbeitsalltag hast du keinerlei Zeit zu joggen. vielleicht gehst du aber zur Arbeit. wie wäre es wenn du einfach zur Arbeit dockst? vielleicht kannst du eine Station früher aussteigen, und dann joggen. nimm dir ein zweites T-Shirt und etwas zum frisch machen mit natürlich, oder Dusche auf der Arbeit verbinde also dein Arbeitsweg mit dem Joggen. (ja, das geht auch mit dem Rucksack, ich habe es ausprobiert. : der Rucksack muss eng sitzen, am besten mit Hüftgurt und eng um die Schultern. das Gros des Gewichtes sollte auf den Schultern liegen. am Rucksack darf nichts herum baumeln, das kostet Kraft alles sollte fest verschnürt sein)
-* rasenmähen: wie nähst du den Rasen möglichst effektiv. welche Punkte musst du ablaufen, damit du dann die Fläche möglichst bequem melden kannst. könntest du den Rasenmäher als Wasser einsetzen? ist der rasenfrei, so ist es ein wunderbares Krafttraining. beachte hier bitte, dass ein Rasenmäher kein Spielzeug ist und gefährlich sein kann. mach also keine Dummheiten!
-* Gartenarbeiter. jegliche Art von Gartenarbeit eignet sich dazu, Bewegungsabläufe zu optimieren. wie musst du da stehen, um möglichst effektiv ein Rechen zu bedienen? wie sollte die Fußstellung sein, wie das Eindrehen der Hüfte bei Bewegung des Rechens?(auch hier wieder: mag keine dummen Sachen!
+* **Jacke anziehen**: wie kannst du deine Jacke möglichst elegant anziehen möglichst schnell, möglichst geschmeidig
+* **aufstehen nach schuhbinden**: wie viele verschiedene Möglichkeiten gibt es, nach dem Schuhe binden aufzustehen? Roller rückwärts Rolle vorwärts was bevorzugst du und warum
+* **joggen**: in deinem Arbeitsalltag hast du keinerlei Zeit zu joggen? vielleicht gehst du aber zur Arbeit. wie wäre es wenn du einfach zur Arbeit joggst? vielleicht kannst du eine Station früher aussteigen, und dann joggen. nimm dir ein zweites T-Shirt und etwas zum frisch machen mit natürlich, oder Dusche auf der Arbeit verbinde also dein Arbeitsweg mit dem Joggen. (ja, das geht auch mit dem Rucksack, ich habe es ausprobiert: der Rucksack muss eng sitzen, am besten mit Hüftgurt und eng um die Schultern. das Gros des Gewichtes sollte auf den Schultern liegen. am Rucksack darf nichts herum baumeln, das kostet Kraft alles sollte fest verschnürt sein)
+* **rasenmähen**: wie mähst du den Rasen möglichst effektiv. welche Punkte musst du ablaufen, damit du dann die Fläche möglichst bequem mähen kannst. 
+* **Gartenarbeiten**: jegliche Art von Gartenarbeit eignet sich dazu, Bewegungsabläufe zu optimieren. wie musst du dastehen, um möglichst effektiv ein Rechen zu bedienen? wie sollte die Fußstellung sein, wie das Eindrehen der Hüfte bei Bewegung des Rechens? (auch hier wieder: mag keine dummen Sachen!
 
-nimm alltägliche Routinen zur Aufforderung, diese in sinnvolle kampfsportübungen umzuwandeln bis hochlaufen einer Treppe, wie verwendest du am geschicktesten den Handlauf?. das Zuschlagen einer Autotür, wie machst du das möglichst effektiv ohne zu viel Kraft aufzuwenden? es gibt tausend Möglichkeiten, im Alltag zu trainieren oder trainingsrotein in den Alltag einzubauen. gerade mit einem vollkommen vollgestopften Tag kannst du locker auf Kunstgriffe wiegejoggte Arbeitswege. so eine neue Trainingsroutine dauert ein bisschen bis sie sich eingeschliffen hat. am Anfang ist es meist anstrengend. irgendwann ist es dann aber so in der drin, dass du es genießt
+nimm alltägliche Routinen zur Aufforderung, diese in sinnvolle kampfsportübungen umzuwandeln. das betrifft  zum beispiel **topfschrubben**, denn das ist eibe feinmotorische druckkraft-übung.   das hochlaufen einer Treppe ist eine koordinations- und gleichgewichtschulung. wie verwendest du am geschicktesten den Handlauf? das **Zuschlagen einer Autotür**, wie machst du das möglichst effektiv ohne zu viel Kraft aufzuwenden und dass es leise bleibt? 
+
+es gibt tausend Möglichkeiten, im Alltag zu trainieren oder trainingsroutinen in den Alltag einzubauen. gerade mit einem vollkommen vollgestopften Tag kannst du locker auf Kunstgriffe wie gejoggte Arbeitswege zurückgreifen. so eine neue Trainingsroutine dauert ein bisschen, bis die sich eingeschliffen hat. am Anfang ist es meist anstrengend. irgendwann ist es dann aber so in der drin, dass du es genießt
 
 ## das unendliche spiel
 
-simon sinek der sich vor allem mit Wirtschaft und Kommunikation auseinandersetzt , hat  den Begriff "The infinte game" geprägt. er meint damit, dass es im Leben viele Fehlschläge gibt. aber ein Fehlschlag kann ich auch weiterbringen, und die nächste Herausforderung wartet noch. im Deutschen gibt es das martialische Wendung: die Schlacht ist verloren aber der Krieg ist noch dabei.
+simon sinek, der sich vor allem mit Wirtschaft und Kommunikation auseinandersetzt , hat  den Begriff "The infinte game" geprägt. er meint damit, dass es im Leben viele Fehlschläge gibt. aber ein Fehlschlag kann ich auch weiterbringen, und die nächste Herausforderung wartet noch. im Deutschen gibt es das martialische Wendung: die Schlacht ist verloren aber der Krieg ist noch dabei.
 
-habe gesehen von dem etwas kriegerischen Bild das hier verwendet wird stehe ich aber voll dahinter. es ist ein endloses Spiel, das immer weitergeht. als Kampfsportler lebst du in einem Prozess beständiger Verbesserung und Reflektion . eben das Unendliche Spiel
+abgesehen von dem etwas kriegerischen Bild, das hier verwendet wird, stehe ich aber voll dahinter. es ist ein endloses Spiel, das immer weitergeht. als Kampfsportler lebst du in einem Prozess beständiger Verbesserung und Reflektion . eben das Unendliche Spiel!
 
 ## respekt & dankeschön
 
 wann hat sich das letzte mal jemand bei dir bedankt wie hat sich das angefühlt?
 
-wenn sich jemand bedanke, man erfährt Wertschätzung . und das Gefühl der Wertschätzung ist nicht nur an den Moment gebunden, sondern hält zum Teil den ganzen Tag überein dankbarkeit ist ein spezielles Gefühl 
+wenn sich jemand bedanke, man erfährt Wertschätzung . und das Gefühl der Wertschätzung ist nicht nur an den Moment gebunden, sondern hält zum Teil den ganzen Tag über an. dankbarkeit ist ein spezielles Gefühl 
 
 warum gibt es dieses dankbarkeitsgefühl? vermutlich, weil wir soziale Wesen sind. wir sind in der Gruppe darauf angewiesen, einander zu helfen.
 
@@ -136,39 +138,36 @@ Dankbarkeit besteht zwischen zwei Parteien . sie hat also zwei Seiten: den danke
 
 **danke geben**
 
-zu sagen lernen wir schon von klein auf Eltern liegen größten Wert, dass das Kind diese Handlung lernt. wie oben gesagt fängt dies damit zusammen, dass unsere Gesellschaft auf Mitarbeit aufbaut. 
+danke zu sagen, lernen wir schon von klein auf. Eltern liegen größten Wert, dass das Kind diese Handlung lernt. wie oben gesagt fängt dies damit zusammen, dass unsere Gesellschaft auf Mitarbeit aufbaut. 
 
 sich jemanden gegenüber dankbar zu zeigen hat drei positive Auswirkungen: zwei für dich und eine für den Annehmenden
 
-**danke geben als investition in die zukunft**: wenn jemand einem hilft, so versichert ihm das Dankeschön, dass seine Handlung wahrgenommen wurde. er wird weitere Handlungen für einen vornehmen. praktisch für dich. Danke zu sagen kann also aus einem eigennützigen Zweck heraus erfolgen. 
+**danke geben als investition in die zukunft**: wenn jemand einem hilft, so versichert ihm das Dankeschön, dass seine Handlung wahrgenommen wurde. er wird weitere Handlungen für einen vornehmen. das ist praktisch für dich. Danke zu sagen kann also aus einem eigennützigen Zweck heraus erfolgen. 
 
 **dankbarkeit empfinden = keine angst**: wer Dankbarkeit empfindet (also nicht ein daher gesagt danke, sondern wirklich Dankbarkeit als Gefühl) verspürt währenddessen keine Angst. zumindest habe ich das sagen hören. 
 
-wenn du Dankbarkeit empfindest fühlst du dich gleichzeitig behütet und beschützt und kannst dich entspannen. nicht umsonst verwenden, Ideen darum geht, Danke zu sagen nicht umsonst verwenden, Ideen darum geht Danke zu sagen. ebenso existieren Meditation die ein dankbares Gefühl aufbauen. dieses Gefühl schützt deine Psyche. auch dieser Aspekt von Dankbarkeit mit dir
+wenn du Dankbarkeit empfindest fühlst du dich gleichzeitig behütet und beschützt und kannst dich entspannen. ebenso existieren Meditation die ein dankbares Gefühl aufbauen. dieses Gefühl schützt deine Psyche. auch dieser Aspekt von Dankbarkeit nützt dir
 
-**danken zur unterstützung**: wenn du jemandem dankst hat dies auch eine Auswirkung auf den anderen. man dankt ja in der Regel, wenn man Hilfe erfahren hat. die andere Person hat also die in irgendeiner Weise aushelfen können . und dies kannst du massiv einsetzen, um den anderen positiv zu beeunflussen
+**danken zur unterstützung**: wenn du jemandem dankst hat dies auch eine Auswirkung auf den anderen. man dankt ja in der Regel, wenn man Hilfe erfahren hat. die andere Person hat also die in irgendeiner Weise aushelfen können . und dies kannst du massiv einsetzen, um den anderen positiv zu beeinflussen
 
 hast du jemanden vor dir, der aufgelöst ist, der nicht weiter weiß, gerade nicht aus noch ein weiss, und massiv Angst empfindet.
 
-zum ersten hilft es ihm wenn ihr miteinander sprecht und er dir einen Tipp geben kann. was ihm aber auch hilft, ist, wenn der andere für Dich ein Problem lösen kann. 
+zum ersten hilft es ihm, wenn ihr miteinander sprecht. was ihm aber auch hilft, ist, wenn der andere für Dich ein Problem lösen kann. 
 
-wenn du gerade kein Problem hast, frage ihn, ob er dir helfen kann etwas zu tragen, ein verklemmten Reißverschluss aufmachen oder ähnliches. frage ihn nach etwas, was erledigen kann für Dich. 
+wenn du gerade kein Problem hast, frage ihn, ob er dir helfen kann etwas zu tragen, ein verklemmten Reißverschluss aufmachen oder ähnliches. frage ihn nach etwas, was er erledigen  für Dich kann. 
 
-indem du ihm danach danke sagst, wird der andere ein gutes Gefühl bekommen . denn trotz seiner Probleme hat er es geschafft jemand anderen zu helfen. was wird ihm Hoffnung geben und Durchhaltevermögen eine harte möglicherweise gerade harte Zeit durchzustehen
+vor allem  schafft ihm dieses ein erfolgserlebnis. denn trotz seiner Probleme hat er es geschafft jemand anderen zu helfen. das wird ihm Hoffnung geben und Durchhaltevermögen eine harte möglicherweise gerade harte Zeit durchzustehen
+
+indem du ihm danach danke sagst, verstärkst du dieses gefühl der selbswirksamkeit.
 
 **hilfe zulassen**
 
-wenn man danke sagt, bedeutet das ja, dass man in irgendeiner Weise von einem anderen abhängig war. dieser hat eine Arbeit für einen erhebliche oder ein sonst unterstützt. damit steht man ein bisschen in der Schulter Punkt und das kann unter Umständen ein unangenehmes Gefühl sein. 
+wenn man danke sagt, bedeutet das ja, dass man in irgendeiner Weise von einem anderen abhängig war. dieser hat eine Arbeit für einen erhebliche oder ein sonst unterstützt. damit steht man ein bisschen in der Schultäd. und das kann unter Umständen ein unangenehmes Gefühl sein. 
 
-lasse einfach zu, dass dir jemand anderes hilft. auch wenn es für den anderen ein wenig Mühe bedeutet, beobachte sein Gesicht, wenn der andere Erfolg damit hatte. eventuell kannst Du jemanden sein gesamten Tag retten, wenn du dir von ihm helfen. das ist einfach zu . das ist okay
+lasse einfach zu, dass dir jemand anderes hilft. auch wenn es für den anderen ein wenig Mühe bedeutet, beobachte sein Gesicht, wenn der andere Erfolg damit hatte. eventuell kannst Du jemanden sein gesamten Tag retten, wenn du dir von ihm helfen lässt. lass es einfach zu . das ist okay
 
-**kleiner Hinweis**: es tut im Übrigen nicht weh, Personen, die in unbeachteten Berufen arbeiten auch einmal Danke zu sagen. besonders wenn sie dich z.B tagtäglich im Bus herumfahren in der Straßenbahn, deine Straße asphaltieren. ich habe es mir inzwischen zur Gewohnheit gemacht, immer vorne auszusteigen, damit ich den Bus oder Zug fahre noch in danke sagen kann. ich glaube die hören das nämlich sehr selten.
+**kleiner Hinweis**: es tut im Übrigen nicht weh, Personen, die in unbeachteten Berufen arbeiten auch einmal Danke zu sagen. besonders wenn sie dich z.B tagtäglich im Bus herumfahren in der Straßenbahn, deine Straße asphaltieren. ich habe es mir inzwischen zur Gewohnheit gemacht, immer vorne auszusteigen, damit ich den Bus- oder Zugfahrer noch in danke sagen kann. ich glaube die hören das nämlich sehr selten.
 
-## leitsprüche
+<= drauf gebracht hat mich ein irischer kollege. in irland ist es ganz normal, sich beim busfahrer zu bedanken. Danke, Duncan!
 
-* alles ist Training 
-* alles ist mindset 
-* immer aufmerksam 
-* Aufmerksamkeit ist Bewusstheit
-* schnell und locker 
-* alles ist Kommunikation
+
