@@ -4,14 +4,18 @@ unter Lebensführung wird hier verstanden, wie du dein Alltag, deine Stressoren,
 
 im Folgenden findest du einzelne Abschnitte so Schlaf Regeneration Ernährung Training im Alltag und Respekt
 
-da halte dabei immer im Auge Komma dass du als Sportler einfach einsparen erfasst Punkt das heißt du bist einfach nicht ganz dicht Punkt und das bedeutet Komma dass du eigentlich vernünftig Entscheidungen nicht triffst weil du trainieren möchtest Punkt das ist zum einen eine gute und disziplinierte Einstellung Komma andererseits kann eine verbissenheit auch zu massiven körperlichen und psychischen Problemen führen. bedenke, bei allen trainingsroutinen und Maßnahmen die du ergreifst folgendes du brauchst deinen Körper nicht nur für die nächsten zwei drei Jahre , um sportlicher Erfolg zu haben . Sondern du brauchst sie den nächsten 80 Jahre für ALLES! um zu essen schlafen deine Familie groß zu ziehen spaß zu haben Freude im Leben zu haben Freundschaften zu pflegen und einfach nur, und vom A nach B laufen. beachte daher bei deiner Lebensführung bitte folgendes Sprichwort
+da halte dabei immer im Auge , dass du als Sportler einfach ein sparren hasr. das heißt, du bist einfach nicht ganz dicht . und das bedeutet , dass du eigentlich vernünftige Entscheidungen nicht triffst weil du trainieren möchtest . das ist zum einen eine gute und disziplinierte Einstellung , andererseits kann eine verbissenheit auch zu massiven körperlichen und psychischen Problemen führen. 
+
+bedenke, bei allen trainingsroutinen und Maßnahmen die du ergreifst folgendes: 
+
+du brauchst deinen Körper nicht nur für die nächsten zwei drei Jahre , um sportlicher Erfolg zu haben . Sondern du brauchst sie den nächsten 80 Jahre für ALLES! um zu essen schlafen deine Familie groß zu ziehen spaß zu haben Freude im Leben zu haben Freundschaften zu pflegen und einfach nur, und vom A nach B laufen. beachte daher bei deiner Lebensführung bitte folgendes Sprichwort
 
 > quidquid agis, prudenter agas et respice et finem 
 > was immer du tust, handle klug und beachte das Ende
 
 ## schlaf und regeneration
 
-zum Schlaf gibt es viele verrückte Theorien. da sich unsere Spezies auf einem Planeten entwickelt hat Komma der ein 24 Stunden Tag hat , sollte man sich danach auch richten . unsere Gene sind dafür gebaut 
+zum Schlaf gibt es viele verrückte Theorien. da sich unsere Spezies auf einem Planeten entwickelt hat , der einen 24 Stunden Tag hat , sollte man sich danach auch richten . unsere Gene sind dafür gebaut 
 
 schau zu, dass du sieben bis neun Stunden Schlaf täglich bekommst. eingewöhnen kannst du dir das mit einer Schlafhygiene 
 
@@ -34,31 +38,31 @@ das heißt du gehst jeden Tag zur gleichen Zeit ins Bett und stehst du jeden Tag
 * einschlafmeditation zum Anhören
 * apnoeübungen mit oder ohne app
 
-**apnoeübungen** sind ein Zufallsfund. ich habe apnoe Übungen zum spass angefangen und gemerkt, dass ich immer wieder fast einschlafe sogar unter Tags. wissenschaftliche Studien dazu kenne ich keine. ich könnte mir aber folgende Mechanik vorstellen: durch das Luft anhalten wird der Parasympathikus massiv aktiviert . und der Parasympathikus sorgt dafür dass du ruhig bist und gelassen.
+**apnoeübungen** sind ein Zufallsfund. ich habe apnoe Übungen zum spass angefangen und gemerkt, dass ich immer wieder fast einschlafe sogar unter Tags. wissenschaftliche Studien dazu kenne ich keine. ich könnte mir aber folgende Mechanik vorstellen: durch das Luft anhalten und ausatmen wird der Parasympathikus massiv aktiviert . und der Parasympathikus sorgt dafür dass du ruhig bist und gelassen.
 
-**Geschichte**: ich persönlich habe quasi Aufbau von meinem Körper Betrieben, täglich nur vier Stunden geschlafen und mich was zu Tode gearbeitet. das ging dann ein paar Jahre lang gut. bis mein Körper vollkommen am Ende war . das Ergebnis war eine Krebserkrankung . das wirst Du glaube ich nicht so eine Krebserkrankung sorgt auch für ein ordentlichestrainingsdefizit:-D) auf dich acht!
+**Geschichte**: ich persönlich habe quasi Aufbau von meinem Körper Betrieben, täglich nur vier Stunden geschlafen und mich fast zu Tode gearbeitet. das ging dann ein paar Jahre lang gut. bis mein Körper vollkommen am Ende war . das Ergebnis war eine Krebserkrankung . das willst Du glaube ich nicht. so eine Krebserkrankung sorgt auch für ein ordentliches trainingsdefizit:-D) auf dich acht!
 
 ## warten
 
-in deinem Leben musst du wahrscheinlich viel warten Punkt an der Ampel, auf dem Amt, an der Kasse solltest du zu den Menschen gehören, die diese Situation nervt die diese Situation nervt, die sie als anstrengend empfinden, den Kopf anfangen zu schimpfen auf Gott und die Welt und die Ungerechtigkeit des Lebens bitte hier weiter Punkt bist du bereits ein entspannter water, kannst du demnächsten Abschnitt überspringen.
+in deinem Leben musst du wahrscheinlich viel warten . an der Ampel, auf dem Amt, an der Kasse. solltest du zu den Menschen gehören, die diese Situation nervt die diese Situation nervt, die sie als anstrengend empfinden, anfangen zu schimpfen auf Gott und die Welt und die Ungerechtigkeit des Lebens => bitte hier weiter! (bist du bereits ein entspannter warter, kannst du demnächsten Abschnitt überspringen.)
 
-Daten ist ein Geschenk der Zeit. in der Regel kannst du nicht beeinflussen wie lange du wartest aber wie. entspanne Dich durch eine Atemübung, z.B(4 Sekunden Einatmen, 7 Sekunden halten, 8 Sekunden ausatmen). schließe die Augen, oder halte sie offen, beobachte neugierig interessiert die Menschen.
+warten ist ein Geschenk der Zeit. in der Regel kannst du nicht beeinflussen wie lange du wartest, wohl aber *wie* du wartest. entspanne Dich durch eine Atemübung, z.B (4 Sekunden Einatmen, 7 Sekunden halten, 8 Sekunden ausatmen). schließe die Augen, oder halte sie offen, beobachte neugierig interessiert die Menschen.
 
-du hast normalerweise alle Zeit der Welt. wenn du an einer Ampel stehst, auch wenn es dir lange vorkommt, zumeist sind es noch ein paar ein bis zwei Minuten. wegen dieser ein bis zwei Minuten lohnt es sich nicht ein Unfall zu riskieren oder sich aufzuregen. nimm bewusst den Zeitstress heraus und nehmen diese Zeitspanne als ein Geschenk an, dass der Tag nur für dich bereitgestellt hat.
+du hast doch alle Zeit der Welt. wenn du an einer Ampel stehst, auch wenn es dir lange vorkommt, zumeist sind es noch ein paar ein bis zwei Minuten. wegen dieser ein bis zwei Minuten lohnt es sich nicht ein Unfall zu riskieren oder sich aufzuregen. nimm bewusst den Zeitstress heraus und begreife diese Zeitspanne als ein Geschenk, das der Tag nur für dich bereitgestellt hat.
 
 ## übertraining / burn-out
 
 Übertraining (Übertrainingssyndrom) ist eine chronische Überlastung des Körpers . Es entsteht durch zu viel Training und zu wenig Erholung . Die sportliche Leistung sinkt trotz harten Trainings . Betroffene fühlen sich extrem erschöpft, schlafen schlecht und sind oft gereizt wikipedia
 
-ist eine Falle . es ist wie ein Burnout. die Leistung sinkt, du trainierst noch mehr, die Leistung sind noch weiter, und das einzige Gegenmittel dass sie einfällt ist: mehr trainieren. sehr so fest, dass du einfach müde bist Punkt ist das folgende das Beste, was Du für Deinen Körper tun kannst
+es ist eine Falle . es ist wie ein Burnout. die Leistung sinkt, du trainierst noch mehr, die Leistung sinkt noch weiter. und das einzige Gegenmittel dass dir einfällt ist: mehr trainieren. sehr so fest, dass du einfach müde bist . dann ist das folgende das Beste, was Du für Deinen Körper tun kannst
 
-mach einfach eine Woche Pause . gib deinem Körper Zeit , sich zu erholen. beobachte deinen Körper etwas fühlst du dabei Komma wie schön ist es sich zu entspannen. dein Kopf würde die ganze Zeit sagen: "was machst du musst doch trainieren."
+mach einfach eine Woche Pause . gib deinem Körper Zeit , sich zu erholen. beobachte deinen Körper etwas fühlst du dabei , wie schön ist es sich zu entspannen. dein Kopf würde die ganze Zeit sagen: "was machst du?! musst doch trainieren?!"
 
 finde selbst dafür die richtigen Argumente, die dich überzeugen. wenn du jetzt gerade nichts einfällt, so sage ich persönlich dir jetzt folgendes: 
 
-"dein Körper glaubt an dich gib auf in Acht wenn er Erholung braucht lasse ihn ruhrn. dein Körper arbeitet viel und dann muss er auch viel wohnen. Ruhe und Entspannung ist Teil deines Trainings."
+"dein Körper glaubt an dich! gib auf in Acht! wenn er **Erholung** braucht, lasse ihn ruhrn. dein Körper arbeitet viel und dann muss er auch viel ruhen. Ruhe und Entspannung ist **Teil deines Trainings**."
 
-führe statt Training ein Tagebuch oder mach eine Meditation. nutze diese Woche nicht nur als trainingsferien sondern auch zur gezielten Planung wie Du Dich zukünftig fordern möchtest und wie du dich entscheiden möchtest.
+führe stattdessen dein Trainingstagebuch oder mach eine Meditation. nutze diese Woche nicht nur als trainingsferien sondern auch zur gezielten Planung wie Du Dich zukünftig fordern und ruhen lassen möchtest.
 
 ## ernährung und fasten
 
