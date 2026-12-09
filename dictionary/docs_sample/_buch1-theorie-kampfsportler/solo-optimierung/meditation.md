@@ -119,7 +119,7 @@ führe die übung3n synesthetisch surch, das heist stelle dir folgende aspekte v
 
 die folgende Liste zeigt dir einige typische herausforderungen, denen du Wettkampf- Und oder freizeitsport begegnest in Kombination mit einer passenden Übung.
 
-**übungen - Wettkampfangst und Nervosität** 
+**übung - Wettkampfangst und Nervosität** 
 
 typische Zeichen für Wettkampf Angst und Nervosität sind: 
 
@@ -147,6 +147,9 @@ die einzelne Episoden und Szenarien durch. denke an den bestmöglichen Ausgang d
 dadurch wird der Nervensystem mit dieser unsicheren und unbekannten Situation bekannt. dadurch gewinnst du sicherheit und Gelassenheit
 
 **übung - Technikoptimierung und Lernbeschleunigung** 
+
+* vor allem haptisch
+
 
 Festigung komplexer Bewegungsabläufe durch reine Vorstellungskraft, ohne den Körper physisch zu überlasten.
 
