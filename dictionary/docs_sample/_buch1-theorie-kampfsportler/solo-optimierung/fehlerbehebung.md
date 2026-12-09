@@ -4,6 +4,8 @@ Du stellst fest, dass viele Techniken nicht ihre volle Wirkung entfalten. Die fo
 
 Status quo: Eine Kombination ist nicht „rund“, zumindest nicht so, wie du es gerne hättest. Gehe die folgenden Punkte durch, um eine Kombination oder einzelne Technik zu verbessern.
 
+## Kampfstellung
+
 Die Liste durchläuft die Körperteile von unten nach oben, denn eine gute Technik beginnt im Stand.
 
 * **Stand:** Stehst du auf dem Ballen? Stehst du stabil und passend für die Technik?
@@ -16,6 +18,12 @@ Die Liste durchläuft die Körperteile von unten nach oben, denn eine gute Techn
 * **Trefffläche:** Ist die Trefferfläche punktuell oder flächig? Welche Knochen oder Knöchel treffen auf?
 * **Atemi-Bewegung:** Ist die Bewegung optimal? Folgen die beteiligten Gelenke dem gewünschten Bewegungsweg?
 * **Gegenbewegung:** Ein schwacher Schlag oder Kick geht oft auf einen schlechten Stand oder eine fehlende Gegenbewegung zurück. Kannst du insbesondere bei Schulter oder Arm eine kleine Gegenbewegung einbauen, die die Technik verbessert?
+
+## Positionierung
+
+Positionierung beschreibt unter anderem die Stellung die Positionierung relativ zum Partner oder Sparringspartner oder Gegner, hier spielen vor allem distanzwinkel eine Rolle bzw wie du dich wie du dir diese Winkel erarbeitet
+
+## Fazit
 
 wenn dir eine Technik auffällt, die du verbessern möchtest, so gehe diese Liste einfach durch. fokussiere dich auf ein Aspekt, den du besonders beachten möchtest und trainiere ihn gezielt die nächsten Tage oder Wochen. damit erreichst du eine nachhaltige Verbesserung deiner gewünschten Technik 
 
