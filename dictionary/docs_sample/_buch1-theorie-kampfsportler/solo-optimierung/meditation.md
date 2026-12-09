@@ -110,11 +110,16 @@ Auch mentales Training gehört zur Meditation. mentales training ist ein zentral
 
 damit vrbesserst du systematisch deine kognitive, emotionale und motivationale Steuerung optimieren. dadurch kannst auch unter Wettkampfdruck dein volles Potenzial abzurufen. Es ist eine ergänzung zum physischen Training. 
 
+führe die übung3n synesthetisch surch, das heist stelle dir folgende aspekte vor:
+
+* visuell = wias du sehen wirst
+* olfaktorisch = was du riechst
+* haptisch = wie sich ds anfühlt, z. B. wie es sich anfühlt, den anderen am Arm zu greifen und fest du zuzupacken
+* auditiv = was du hörem wirst
+
 die folgende Liste zeigt dir einige typische herausforderungen, denen du Wettkampf- Und oder freizeitsport begegnest in Kombination mit einer passenden Übung.
 
-**übungen**
-
-**Wettkampfangst und Nervosität** 
+**übungen - Wettkampfangst und Nervosität** 
 
 typische Zeichen für Wettkampf Angst und Nervosität sind: 
 
@@ -139,7 +144,11 @@ du begegnest dieser Angst, indem du diese Situationen vorweg nimmst. du bringst 
 
 die einzelne Episoden und Szenarien durch. denke an den bestmöglichen Ausgang deines Kampfes. stell dir all das vor Komma was für dich zum perfekten Ausgang führt.
 
-Technikoptimierung und Lernbeschleunigung. Festigung komplexer Bewegungsabläufe durch reine Vorstellungskraft, ohne den Körper physisch zu überlasten.
+dadurch wird der Nervensystem mit dieser unsicheren und unbekannten Situation bekannt. dadurch gewinnst du sicherheit und Gelassenheit
+
+**übung - Technikoptimierung und Lernbeschleunigung** 
+
+Festigung komplexer Bewegungsabläufe durch reine Vorstellungskraft, ohne den Körper physisch zu überlasten.
 
 Fokus und Emotionskontrolle. Schnelles Ausblenden von Ablenkungen sowie konstruktiver Umgang mit Fehlern und Rückschlägen während des Wettkampfs.
 
