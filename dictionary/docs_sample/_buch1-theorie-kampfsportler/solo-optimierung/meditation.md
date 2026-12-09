@@ -104,24 +104,26 @@ Die Übung sollte ruhig und kontrolliert durchgeführt werden.
 
 **Warnung**: Wim-Hof-Atmung niemals im Wasser, sondern **immer an Kand** durchführen. Durch die Hyperventilation kann es zu plötzlicher Bewusstlosigkeit kommen. wenn das im Wasser passiert, ist einfach tot. lass es!
 
+## Mentales Trainings
+
+Auch mentales Training gehört zur Meditation. mentales training ist ein zentraler Teil eines holistischhen trainings. daher hat es ein eigenes Kapitel  bekommen, s. [Mentales Training](mentales-training.md)
+
 ## Morgen- und Abendmeditation nach Joe Dispenza
 
-Mit diesem Meditations-Paar kannst du dein Verhalten und deine Gefühle gezielt umprogrammieren.
-Das gilt für Situationen auf der Matte (Angst vor Sparring, Versagensangst) und auch für Situationen in der Welt (Stress, Arbeitsoptimierung etc.)
-Es das mächtigste Meditations-Werkzeug, das ich kenne.
+Mit diesem Meditations-Paar kannst du dein Verhalten und deine Gefühle gezielt umprogrammieren. Das gilt für Situationen auf der Matte (Angst vor Sparring, Versagensangst) und auch für Situationen in der Welt (Stress, Arbeitsoptimierung etc.) Es das mächtigste Meditations-Werkzeug, das ich kenne. 
+
+im grunde genommen ist es nur ein Sonderform des sogenannten "Mentalen Trainings", s. o.
 
 Die Morgenmeditation dient dazu, den Geist bewusst auf den kommenden Tag auszurichten.
-Dabei werden Gedanken, Ziele und gewünschte Verhaltensweisen bewusst visualisiert. Ziel ist es, den Tag kontrolliert und fokussiert zu beginnen.
-Ausserdem setzt man sich einen eomtionalen Anker,
+Dabei werden Gedanken, Ziele und gewünschte Verhaltensweisen bewusst visualisiert. Ziel ist es, den Tag kontrolliert und fokussiert zu beginnen. Ausserdem setzt man sich einen eomtionalen Anker,
 
-Die Abendmeditation dient der Reflexion und Beruhigung.
-Der Tag wird bewusst betrachtet, Spannung reduziert und der Geist auf Ruhe vorbereitet. Dadurch können Stress und innere Unruhe leichter abgebaut werden.
+Die Abendmeditation dient der Reflexion und Beruhigung. Der Tag wird bewusst betrachtet, Spannung reduziert und der Geist auf Ruhe vorbereitet. Dadurch können Stress und innere Unruhe leichter abgebaut werden.
 
 Beide Methoden verbinden ruhige Atmung, Konzentration und bewusste mentale Ausrichtung.
 
 **Übung**
 
-- Morgens: nimm dir 5 Zeit und überdenke konkret Situationen
+- Morgens: nimm dir 5 Zeit und überdenke konkrete Situationen
 - Wunsch: "Ich will nicht mehr gestresst sein => Ziel: "Wenn der schlimme Kollege Erwin kommt bleibe ich ruhig. Das ich gestresst bin merke ich an [hier dein Gefühl fühlen] Ich bleibe freundlich, atme aus und bin entspannt. Wen ich entspant bin, sind meine Schultern entspannt, ich lächle. Das fühlt sich gut an. Ich werde das schaffen."
 - Gehe voll in die perfekte, gute Situation hinein, stelle dir manche Einzelheiten vor (Edwins steile Falte auf der Stirn, die dich stresst).
 - Diese Gefühle werden dein Anker, um dein neues "Entspannt bleiben"-Programm in der realen Situation aufzurufen.
@@ -129,8 +131,5 @@ Beide Methoden verbinden ruhige Atmung, Konzentration und bewusste mentale Ausri
 
 Info: Auf youtube findest du diese geführten Meditationen. Gerade der Anfang ist immer bisschen weird. Aber es lohnt sich so!
 
-## Mentales Trainings
-
-Auch mentales Training gehört zur Meditation. s. u. [Mentales Training](mentales-training.md)
 
 
