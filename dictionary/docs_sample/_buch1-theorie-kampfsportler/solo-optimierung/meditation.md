@@ -88,7 +88,7 @@ Die Übung sollte ruhig und kontrolliert durchgeführt werden.
 - Ausatmen, nochmal kurz Einatmen, 15 s halten .... und wieder von vorne
 - davon 3 Durchgänge
 
-**Warnung**: Wim-Hof-Atmung niemals im Wasser durchführen. Durch die Hyperventilation kann es zu plötzlicher Bewusstlosigkeit kommen.
+**Warnung**: Wim-Hof-Atmung niemals im Wasser, sondern **immer an Kand** durchführen. Durch die Hyperventilation kann es zu plötzlicher Bewusstlosigkeit kommen. wenn das im Wasser passiert, ist einfach tot. lass es!
 
 ## Morgen- und Abendmeditation nach Joe Dispenza
 
