@@ -106,7 +106,60 @@ Die Übung sollte ruhig und kontrolliert durchgeführt werden.
 
 ## Mentales Trainings
 
-Auch mentales Training gehört zur Meditation. mentales training ist ein zentraler Teil eines holistischhen trainings. daher hat es ein eigenes Kapitel  bekommen, s. [Mentales Training](mentales-training.md)
+Auch mentales Training gehört zur Meditation. mentales training ist ein zentraler Teil eines holistischhen trainings. 
+
+damit vrbesserst du systematisch deine kognitive, emotionale und motivationale Steuerung optimieren. dadurch kannst auch unter Wettkampfdruck dein volles Potenzial abzurufen. Es ist eine ergänzung zum physischen Training. 
+
+die folgende Liste zeigt dir einige typische herausforderungen, denen du Wettkampf- Und oder freizeitsport begegnest in Kombination mit einer passenden Übung.
+
+**übungen**
+
+**Wettkampfangst und Nervosität** 
+
+typische Zeichen für Wettkampf Angst und Nervosität sind: 
+
+* Nervosität
+* blackout beim kampf = technik konntest du im training, aber im kampf nicht
+* 1000 mal Pipi müssen direkt vor dem Kampf
+
+die sind Nervosität wird vor allem gespiesen durch die Unsicherheit und die unsichere Situation in der du dich befindest . die Halle in der du dich befindest ist neu , es gibt unbekannte Gerüche , es ist lauter als gewohnt und die Gegner*in wirkt total einschüchternd. kein Wunder, dass der Nervensystem schreit.
+
+du begegnest dieser Angst, indem du diese Situationen vorweg nimmst. du bringst deinen Nervensystem bei, wie es mit dieser Situation umgehen soll nämlich ruhig und gelassen.
+
+* nimm dir erst mal ein wrnig zeit, 5 min sind erstmal ausreichend
+* setz dich hin oder leg dich hin, wo du dich sicher fühlst, damit ich nicht stört
+* stell dir folgende Situationen vor
+    * anreise zum wettkampfort
+    * suchen und finden des eingangs
+    * das gedränge in der halle
+    * umziehen und lauf an die matte / ring
+    * beginn des kampfes
+    * den kompletten kampf, die techniken, auf welchen du deibwn fokus legst
+    * wie der ringrichter deinen arm nach oben reisst, weil du gewonnen hast
+
+die einzelne Episoden und Szenarien durch. denke an den bestmöglichen Ausgang deines Kampfes. stell dir all das vor Komma was für dich zum perfekten Ausgang führt.
+
+Technikoptimierung und Lernbeschleunigung. Festigung komplexer Bewegungsabläufe durch reine Vorstellungskraft, ohne den Körper physisch zu überlasten.
+
+Fokus und Emotionskontrolle. Schnelles Ausblenden von Ablenkungen sowie konstruktiver Umgang mit Fehlern und Rückschlägen während des Wettkampfs.
+
+Verletzungsprophylaxe und Rehabilitation. Erhalt von Bewegungsmustern und Selbstvertrauen während verletzungsbedingter Trainingspausen.
+
+Bewährte Methoden und Techniken
+In der Sportpsychologie kommen vor allem folgende Kernverfahren zum Einsatz:
+Visualisierung (Bewegungsvorstellung). Bewegungsabläufe oder Wettkampfsituationen werden aus der Innen- oder Außenperspektive mit möglichst vielen Sinnen im Kopf durchgespielt. Dabei werden ähnliche Gehirnareale wie bei der realen Ausführung aktiviert.
+Selbstgesprächsregulation (Self-Talk). Gezielte, kurze Fokuswörter (z. B. „schnell“, „ruhig“) oder positive Affirmationen ersetzen hemmende Gedanken wie „Mach keinen Fehler“ und lenken die Aufmerksamkeit auf die nächste Handlung.
+Psychoregulation und Atemtechniken. Methoden wie die Progressive Muskelentspannung, Autogenes Training oder spezifische Atemrhythmen helfen, das Erregungsniveau vor dem Start gezielt zu senken oder zu aktivieren.
+Wettkampf-Routinen (Pre-Performance Routines). Feste Abläufe aus Atmung, Körperhaltung und Fokuswort vor kritischen Aktionen (z. B. Elfmeter, Aufschlag) schaffen Sicherheit und Automatismen.
+Zielsetzungstraining. Die Unterteilung in Ergebnis-, Leistungs- und Prozessziele sorgt für langfristige Motivation und klare Orientierung im Trainingsalltag.
+
+
+BASPO Lernbausteine
+ +4
+Integration in den Trainingsalltag
+Damit mentales Training wirkt, sollte es nicht erst kurz vor wichtigen Wettkämpfen, sondern regelmäßig in kleinen Einheiten (oft 5 bis 15 Minuten) in den normalen Trainingsprozess eingebunden werden. Viele deutsche Spitzenverbände und Olympiastützpunkte arbeiten hierfür eng mit zertifizierten Sportpsychologinnen und Sportpsychologen zusammen.
+
+)
 
 ## Morgen- und Abendmeditation nach Joe Dispenza
 
