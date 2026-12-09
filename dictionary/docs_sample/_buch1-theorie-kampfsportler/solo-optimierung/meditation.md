@@ -70,7 +70,21 @@ es gibt zahlreiche gefühlte meditation zum Body Scan. die eignet sich übrigens
 
 ## progressive Muskelrelaxation(PMR)
 
-die progressive Muskelrelaxation funktioniert ähnlich wie der bodyscan. du liegst auf dem Rücken und geht durch den Körper durch jedoch fühlst man sich nicht einfach in ein Gliedmaß ein. du spannt die Muskeln oder die Muskelgruppe dieses Körperteils an. diese Anspannung hält man für 10 Sekunden und lässt dann wieder locker  das machst du zweimal oder dreimal. dann gehst du zum nächsten Körperteil weiter. auf diese Art und Weise bewegt man sich durch den ganzen Körper durch und spannt jeden Muskel einmal etwas stärker an und lässt den locker. du kannst die obige Anweisung verwenden wie zum Body Scan. kleine Ergänzung: wenn du im Gesicht ankommst konzentrierst du dich auf die Muskulatur um Augen Mund und Ohren und diese wird dann entsprechend gespannt und wieder locker gelassen.
+die progressive Muskelrelaxation funktioniert ähnlich wie der bodyscan. du liegst auf dem Rücken und geht durch den Körper durch jedoch fühlst man sich nicht einfach in ein Gliedmaß ein. 
+
+* du spannt die Muskeln oder die Muskelgruppe dieses Körperteils an. 
+* diese Anspannung hält man für 10 Sekunden und 
+* lässt dann wieder locker 
+
+das machst du zweimal oder dreimal. dann gehst du zum nächsten Körperteil weiter.
+
+auf diese Art und Weise bewegt man sich durch den ganzen Körper durch und spannt jeden Muskel einmal etwas stärker an und lässt den locker. 
+
+du kannst die obige Anweisung zum Body Scan verwenden. 
+
+kleine Ergänzung: wenn du im Gesicht ankommst konzentrierst du dich auf die Muskulatur um Augen Mund und Ohren und diese wird dann entsprechend gespannt und wieder locker gelassen.
+
+**geschichte**: auf der Mutter-Kind-Kur wurde diese PMR angeboten. das war schon komisch, mit 20 Leuten auf dem Boden zu liegen. die Meditation wurde geführt das heißt der Referent hat selbst diesen die Texte gesprochen. spätestens nach 10 Minuten hat so entspannend war das
 
 ## Der verrückte Däne - Wim Hof
 
