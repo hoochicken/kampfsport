@@ -40,6 +40,14 @@ ein intrinsisch motivierzer mensch macht eune arbeit, die ihm Spaß macht und si
 
 natürlich gibt es hier auch ein Übergang. angenommen der intrinsisch motivierte Mensch wird so schlecht bezahlt, dass er sich nicht wertgeschätzt fühlt, so wird auch ihm die Motivation verloren gehen . fehlende Wertschätzung führt zu de-Motivation
 
+## arten von zielen / wünschen 
+
+Im Coaching und in der Psychologie sind die drei gängigsten Zielarten Ergebnisziele, Leistungsziele und Prozessziele.
+
+* Ergebnisziele: Beschreiben das gewünschte Endergebnis (z. B. ein Wettkampf gewinnen ) du gibst die Richtung an, hängen aber oft auch von äußeren Faktoren ab.
+* Leistungsziele: Messen deinen eigenen Fortschritt oder Standard (z. B. eine bestimmte Zeit laufen oder 5 % mehr Umsatz erzielen). dies liegt  stärker in deiner Hand als reine Endergebnisse.
+* Prozessziele: Fokussiere dich auf dein konkretes Verhalten und deine Gewohnheiten im Alltag (z. B. dreimal pro Woche trainieren oder täglich 20 Minuten lernen). Du hast sie direkt unter Kontrolle.
+
 ## Dein SMARTer Plan
 
 jetzt ist es an der Zeit, dass du dir Gedanken machst, ob und wenn was du verändern möchtest. vielleicht möchtest du früh aufstehen. oder du möchtest immer pünktlich zum Training kommen, weil du sonst immer 15 Minuten zu spät bist. 
