@@ -183,6 +183,6 @@ Erst mit Bunkai wird aus einer Bewegung eine Technik mit Verständnis.
 
 **übung - Fragen dich**: Wie trainierst? Mit Bunkai oder ohne? Was lässt dich das Bunkai verlieren? Was lässt dich dein Bunkei wiederfinden? Wann kann es sinnvoll sein, ohne Bunkai zu trainieren (ja, auch das gibt es)? Was ist / war dein Initialerlebnis?
 
-Bunker ist ein ganz großes Thema. du hast Zeit, das einzuschleifen. es ist schlichtweg mentale Schwerstarbeit, Techniken mit einer Wirkung zu verknüpfen. zumal man das normalerweise nicht wirklich gewohnt ist.
+Bunkai ist ein ganz großes Thema. du hast Zeit, das einzuschleifen. es ist schlichtweg mentale Schwerstarbeit, Techniken mit einer Wirkung zu verknüpfen. zumal man das normalerweise nicht wirklich gewohnt ist.
 
 das nächste Kapitel hilft dir diese neuen Ideen in Deinen Alltag und in dein Training zu integrieren. denn es geht um Nachhaltigkeit
