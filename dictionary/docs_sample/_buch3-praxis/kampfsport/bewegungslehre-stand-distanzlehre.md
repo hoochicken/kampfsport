@@ -1,160 +1,156 @@
-#  Distanzlehre, Bewegungslehre
+# Distanzlehre, Bewegungslehre
 
-## distanz
+## Distanz
 
-Kernpunkt einer jeden Kampfsportart sind Artemis und Wurftechniken die auf den Partner angewandt werden. ob eine Technik wirkungsvoll eingesetzt werden kann ist von der Distanz abhängig. insgesamt würde ich folgende Distanzen unterscheiden: 
+Kernpunkt einer jeden Kampfsportart sind Atemi- und Wurftechniken, die auf den Partner angewandt werden. Ob eine Technik wirkungsvoll eingesetzt werden kann, hängt von der Distanz ab. Insgesamt würde ich folgende Distanzen unterscheiden:
 
-* wurfdistanz: ein Berühren des Gegners ist nicht möglich. wohl aber der Wurf mit einem Gegenstand um ihn zu treffen
-* waffendistanz: das Berühren des Gegners ist über eine Waffe möglich mit einem Körperteil kannst du nicht erreichen
-* ferndistanz: der Gegner ist in Reichweite deiner langen kicks, wie frontkick
-* halbdistanz: zwischen fern und nah, für Jab, Punch, Hook, Kicks mit geringer Reichweite ( back roundhouse Kick, axekick)
-* nahdistanz: Distanz für Ellenbogen und knietechniken sowie Übergang zum Griffkampf,clinch
+* **Wurfdistanz:** Ein Berühren des Gegners ist nicht möglich, wohl aber der Wurf mit einem Gegenstand, um ihn zu treffen.
+* **Waffendistanz:** Das Berühren des Gegners ist über eine Waffe möglich, mit einem Körperteil kannst du ihn nicht erreichen.
+* **Ferndistanz:** Der Gegner ist in Reichweite deiner langen Kicks, wie z. B. des Frontkicks.
+* **Halbdistanz:** zwischen Fern- und Nahdistanz, für Jab, Punch, Hook und Kicks mit geringer Reichweite (Back-Roundhouse-Kick, Axekick)
+* **Nahdistanz:** Distanz für Ellenbogen- und Knietechniken sowie Übergang zum Griffkampf, Clinch
 
-ist nur in der für sie zugedachten Distanz wirkungsvoll einsetzbar. 
+Jede Technik ist nur in der für sie gedachten Distanz wirkungsvoll einsetzbar.
 
-**beispiel jab**: eine gerade führHand wird nur jemanden wirkungsvoll treffen, der halbDistanz steht. für die ferndistanz ist die Technik zu kurz, der Gegner wird nicht berührt . für die Nahdistanz stimmt der optimale Zielpunkt nicht, der Schlag trifft, entfaltet aber nicht seine volle Wirkung. die Technik wird nicht ihre volle Wirkung entfalten. in der Nahdistanz bleibt die Technik Weg am Körper des Partners irgendwo hängen 
+**Beispiel Jab:** Eine gerade Führhand wird nur jemanden wirkungsvoll treffen, der in der Halbdistanz steht. Für die Ferndistanz ist die Technik zu kurz, der Gegner wird nicht berührt. In der Nahdistanz stimmt der optimale Zielpunkt nicht. Der Schlag trifft zwar, entfaltet aber nicht seine volle Wirkung. In der Nahdistanz bleibt die Technik auf dem Weg irgendwo am Körper des Partners hängen.
 
-## Das haupt-wirkungsbereich
+## Der Hauptwirkungsbereich
 
-bevor wir auf die bewegungslehre einen Blick werfen, müssen wir uns die Kampfstellungen noch einmal genauer anschauen
+Bevor wir einen Blick auf die Bewegungslehre werfen, müssen wir uns die Kampfstellungen noch einmal genauer anschauen.
 
-welche Kampfstellungen haben wir denn? es gibt die frontale Kampfstellung (KS), die halbseitliche KS und die seitliche KS. 
+Welche Kampfstellungen haben wir denn? Es gibt die frontale Kampfstellung (KS), die halbseitliche KS und die seitliche KS.
 
-jede Kampfstellung begünstigt bestimmte Techniken. den Bereich in dem diese Technik wirksam sind nennen wir mal den **hauptwirkungsbereich** der Kampfstellung. als weiterer Parameter hinzu kommt der Stil des kampfsportlers, der natürlich bestimmte Techniken favorisiert
+Jede Kampfstellung begünstigt bestimmte Techniken. Den Bereich, in dem diese Techniken wirksam sind, nennen wir mal den **Hauptwirkungsbereich** der Kampfstellung. Als weiterer Parameter kommt der Stil des Kampfsportlers hinzu, der natürlich bestimmte Techniken favorisiert.
 
-**frontale kampfstellung**
+**Frontale Kampfstellung**
 
-gehen wir mal von der frontalen Kampfstellung aus. dabei ist das dominante Bein um einen Schritt in Schulterbreite nach hinten gesetzt. der Blick ist zum Gegner.
+Gehen wir mal von der frontalen Kampfstellung aus. Dabei ist das dominante Bein um einen Schritt in Schulterbreite nach hinten gesetzt. Der Blick ist zum Gegner gerichtet.
 
-am besten probierst du das mal aus, damit du das deutlich wird. stell dich in Kampfstellung, und bringe beide Arme zu einem geraden Fauststoß nach vorne. die Fäuste werden sich in einem Punkt treffen .  dies ist der hauptwirkungsbereich einer Technik. 
+Am besten probierst du das mal aus, damit dir das deutlich wird. Stell dich in Kampfstellung und bring beide Arme zu einem geraden Fauststoß nach vorne. Die Fäuste werden sich in einem Punkt treffen. Das ist der Hauptwirkungsbereich einer Technik.
 
-(in der frontalen Kampfstellung hat genau diese hauptwirkungsbereich einen sondernamen: diese form ist das sogenannte *Dreieck*. vielleicht ist Dir dies auch aus wing tsung zum geläufig.)
+(In der frontalen Kampfstellung hat genau dieser Hauptwirkungsbereich einen Sondernamen: Diese Form ist das sogenannte *Dreieck*. Vielleicht ist dir das auch aus dem Wing Tsun geläufig.)
 
-wir sind nach vorne ausgerichtete Wesen, unsere Gliedmaßen zeigt nach vorne. daher zeigt dieses Dreieck   die Richtung, wie die sehr Techniken ihre größte Wirkung entfalten.
+Wir sind nach vorne ausgerichtete Wesen, unsere Gliedmaßen zeigen nach vorne. Daher zeigt dieses Dreieck die Richtung, in die die Techniken ihre größte Wirkung entfalten.
 
-dies bedeutet auch, der andere gefährlicher ist nach vorne als zur Seite, wenn er in frontaler Kampfstellung steht.
+Das bedeutet auch, dass der andere nach vorne gefährlicher ist als zur Seite, wenn er in frontaler Kampfstellung steht.
 
-**seitliche kampfstellung**
+**Seitliche Kampfstellung**
 
-aus der seitlichen Kampfstellung heraus beispielsweise macht man vor allem Sidekick und Führhand - vielleicht noch roudhouse kick, hookkick und Rückhandschlag. was nicht zum einsatz kommt sind: techniken das hintere Beins und die Schlaghand. 
+Aus der seitlichen Kampfstellung heraus macht man beispielsweise vor allem Sidekick und Führhand – vielleicht noch Roundhouse-Kick, Hookkick und Rückhandschlag. Was nicht zum Einsatz kommt, sind Techniken des hinteren Beins und die Schlaghand.
 
-der hauptwirkungsbereich der seitlichen Kampfstellung liegt also in einer Linie mit der Standfläche
+Der Hauptwirkungsbereich der seitlichen Kampfstellung liegt also in einer Linie mit der Standfläche.
 
-**bedeutung**
+**Bedeutung**
 
-**für dich als Angreifer** bedeutet dies: wisse genau, welche Techniken du in welcher Kampfstellung ausführst. beobachte genau in welcher Distanz der Wirkungsgrad dieser Techniken liegt beobachte auch genau in welcher Richtung der wirkungspunkt liegt. finde deine toten Winkel bei denen deine Distanz und Deckung leicht unterlaufen werden kann
+**Für dich als Angreifer** bedeutet das: Wisse genau, welche Techniken du in welcher Kampfstellung ausführst. Beobachte genau, in welcher Distanz der Wirkungsgrad dieser Techniken liegt. Beobachte auch genau, in welcher Richtung der Wirkungspunkt liegt. Finde deine toten Winkel, in denen deine Distanz und Deckung leicht unterlaufen werden können.
 
-**für dich als Verteidiger** bedeutet dies , dass die Person vor dir gerade eine bestimmte kampfstellung eingenommen hat . dadurch sind bestimmte Techniken wahrscheinlicher Punkt andere Techniken sind extrem unwahrscheinlich überlege dir , wo die Techniken des anderen liegen und wie du dich bewegen musst, damit er dich nicht oder nur schlecht treffen kann, damit er es möglichst schwer wird
+**Für dich als Verteidiger** bedeutet das: Die Person vor dir hat gerade eine bestimmte Kampfstellung eingenommen. Dadurch sind bestimmte Techniken wahrscheinlicher, andere Techniken extrem unwahrscheinlich. Überlege dir, wo die Techniken des anderen liegen und wie du dich bewegen musst, damit er dich nicht oder nur schlecht treffen kann und es möglichst schwer hat.
 
-## bewegungslehre
+## Bewegungslehre
 
-damit du eine Technik, eine Kombination wieder optimalen Wirkung   am Partner ausführen kannst, musst du dich also in die entsprechende Distanz bewegen. und mehr noch: es gibt Technikkombinationen mit Techniken, die unterschiedliche Distanzen erfordern. dann muss innerhalb dieser Kombination ein distanzwechsel erfolgen, der möglichst geschmeidig ausgeführt wird hier. 
+Damit du eine Technik oder eine Kombination mit optimaler Wirkung am Partner ausführen kannst, musst du dich also in die entsprechende Distanz bewegen. Und mehr noch: Es gibt Technikkombinationen mit Techniken, die unterschiedliche Distanzen erfordern. Dann muss innerhalb dieser Kombination ein Distanzwechsel erfolgen, der möglichst geschmeidig ausgeführt wird.
 
-wie man das macht, das erklärt die Bewegungslehre Bewegungslehre 
+Wie man das macht, erklärt die Bewegungslehre.
 
 ## Buchstaben-Bewegungen
 
-es gibt viele Abhandlungen zu Bewegungslehre, von denen ich viele überhaupt nicht gelesen habe. vor allem habe ich mich mit traditioneller bewegungslehrer beschäftigt, und die ist irgendwie Mittel. auf Basis von kickboxeinheiten habe ich folgendes System entwickelt, dass auch für Anfänger leicht umzusetzen ist. diese Bewegungslehre orientiert sich an einfachen lateinischer Großbuchstaben. 
+Es gibt viele Abhandlungen zur Bewegungslehre, von denen ich viele überhaupt nicht gelesen habe. Vor allem habe ich mich mit traditioneller Bewegungslehre beschäftigt, und die ist irgendwie mittel. Auf Basis von Kickbox-Einheiten habe ich folgendes System entwickelt, das auch für Anfänger leicht umzusetzen ist. Diese Bewegungslehre orientiert sich an einfachen lateinischen Großbuchstaben.
 
-wenn man von oben auf die ausgeführte Bewegung schaut, so ergibt sich eben ein lateinischer Großbuchstabe. da die allermeisten Leute lesen können, ist es eine sehr griffige Art und Weise, Bewegungslehre beizubringen. die Bewegungsform leuchtet sofort ein, weil man die Buchstaben kennt
+Wenn man von oben auf die ausgeführte Bewegung schaut, ergibt sich eben ein lateinischer Großbuchstabe. Da die allermeisten Leute lesen können, ist das eine sehr griffige Art und Weise, Bewegungslehre beizubringen. Die Bewegungsform leuchtet sofort ein, weil man die Buchstaben kennt.
 
-wie immer bewegen wir uns vom einfachen zum komplexen. die bewegungen/buchstaben bauen aufeinander auf Punkt daher lohnt es sich die Bewegungsformen in der hier angegolbenen gegebenen Folge zu erlernen.
+Wie immer bewegen wir uns vom Einfachen zum Komplexen. Die Bewegungen bzw. Buchstaben bauen aufeinander auf. Daher lohnt es sich, die Bewegungsformen in der hier angegebenen Reihenfolge zu erlernen.
 
-### .-null-bewegung - schlecht
+### .-Null-Bewegung – schlecht
 
-die punktbewegung ist keine Bewegung. es ist der Stand auf genau einer Stelle. das ist die unglücklichste Position, die man haben kann. denn so bietet man ein unbewegliches Ziel für den Gegner Punkt der Gegner kann einen leicht anvisieren während man selbst als ob das Opfer ist. alles ist besser als der **.**.
+Die Punktbewegung ist keine Bewegung. Es ist der Stand auf genau einer Stelle. Das ist die unglücklichste Position, die man haben kann. Denn so bietet man dem Gegner ein unbewegliches Ziel. Der Gegner kann einen leicht anvisieren, während man selbst quasi das Opfer ist. Alles ist besser als der **.**.
 
-( ja der Punkt ist kein lateinischer Buchstabe, ignore)
+(Ja, der Punkt ist kein lateinischer Buchstabe, ignorieren.)
 
-## lösen
+## Lösen
 
-bevor wir uns mit der eigentlichen Bewegung auseinandersetzen mache dich vorher mit Möglichkeiten vertraut, wie du dich von der nadistanz wieder löst. und das geht grundsätzlich auf zwei Arten: 
+Bevor wir uns mit der eigentlichen Bewegung auseinandersetzen, mach dich mit den Möglichkeiten vertraut, wie du dich aus der Nahdistanz wieder löst. Das geht grundsätzlich auf zwei Arten:
 
-* **lösen gerade**: Schritt zurück, dabei die für Hand den Partner entgegen werfen. diese für Hand muss nicht unbedingt treffen. sie verhindert, dass ein engagierter Gegner dir folgt und dir eine folgetechnik reindrückt 
-* **lösen 90 Grad**: einen Haken mit der für Hand oder mit der Schlaghand und gleichzeitigem ausweichen in dieselbe Richtung des Hakens um 90 Grad
+* **Lösen gerade:** Schritt zurück, dabei dem Partner die Führhand entgegenwerfen. Diese Führhand muss nicht unbedingt treffen. Sie verhindert, dass ein engagierter Gegner dir folgt und dir eine Folgetechnik reindrückt.
+* **Lösen 90 Grad:** ein Haken mit der Führhand oder mit der Schlaghand und gleichzeitiges Ausweichen um 90 Grad in die Richtung des Hakens
 
-90°?! ist das nicht etwas viel? ja das ist viel. trainiere im Training auf 90°. später unter Druck und unter Schnelligkeit im Kampf, hast du Glück, wenn 45 Grad rauskommen. über trainiere übertrieben, damit du einen guten outcome unter Druck hast
+90°?! Ist das nicht etwas viel? Ja, das ist viel. Trainiere im Training auf 90°. Später, unter Druck und mit Schnelligkeit im Kampf, hast du Glück, wenn 45 Grad herauskommen. Trainiere übertrieben, damit unter Druck ein gutes Ergebnis herauskommt.
 
-### i-bewegung
+### I-Bewegung
 
-die Bewegung ist eine Gerade Bewegung hin zum Partner und dann entfernt man sich wieder daraus. wichtig ist hier das distanzspiel . 
+Die Bewegung ist eine gerade Bewegung hin zum Partner, und dann entfernt man sich wieder. Wichtig ist hier das Distanzspiel:
 
-* du befindest dich außerhalb der Reichweite des Gegners
-* durch gleitschritte vorwärts kommst du in deine Schlagweite. dann bringst du deine standardkombi z.B 1 2 LK2 . 
-* Danach gehst du wieder aus der Distanz heraus. dabei **löst** du dich mit einer **geraden führhand** vom Gegner
+* Du befindest dich außerhalb der Reichweite des Gegners.
+* Durch Gleitschritte vorwärts kommst du in deine Schlagweite. Dann bringst du deine Standardkombi, z. B. 1, 2, LK2.
+* Danach gehst du wieder aus der Distanz heraus. Dabei **löst** du dich mit einer **geraden Führhand** vom Gegner.
 
-Am ende hast du also wieder eine sichere Position außerhalb der Schlagweite deines Gegners
+Am Ende hast du also wieder eine sichere Position außerhalb der Schlagweite deines Gegners.
 
-die i-bewegung und die j-bewegung haben beide als Nachteil, dass du als Angreifer in der Orientierungslinie des Gegners verbleibst. das heißt der Gegner hat dich immer fest im Blick, ähnlich wie bei der .- Null-Bewegung
+Die I-Bewegung und die J-Bewegung haben beide den Nachteil, dass du als Angreifer in der Orientierungslinie des Gegners bleibst. Das heißt, der Gegner hat dich immer fest im Blick, ähnlich wie bei der .-Null-Bewegung.
 
-### j-bewegung
+### J-Bewegung
 
-die j-bewegung ist genau wie die i-bewegung mit einem kleinen Unterschied. der Haken vom j steht hier für eine Schlagkombination in der Nahdistanz. das heißt konkret
+Die J-Bewegung ist genau wie die I-Bewegung, mit einem kleinen Unterschied: Der Haken vom J steht hier für eine Schlagkombination in der Nahdistanz. Das heißt konkret:
 
-* du befindest dich außerhalb der Reichweite des Gegners
-* durch gleitschritte vorwärts kommst du in deine Schlagweite bzw. die nahdistanz. dann bringst du deine standardkombi z.B 1 2 LK2 . 
-* nahdistanz, hier ist der untere Haken vom j, hier bringst du viele nahdistanztechniken, z.B uppercut, haken, oder auch Ellenbogen . mache eine kleine Kombination aus 3, 4 Techniken
-* Danach gehst du wieder aus der Distanz heraus. dabei **löst** du dich mit einer **geraden führhand** vom Gegner
+* Du befindest dich außerhalb der Reichweite des Gegners.
+* Durch Gleitschritte vorwärts kommst du in deine Schlagweite bzw. die Nahdistanz. Dann bringst du deine Standardkombi, z. B. 1, 2, LK2.
+* Nahdistanz: Hier ist der untere Haken vom J. Hier bringst du viele Nahdistanztechniken, z. B. Uppercut, Haken oder auch Ellenbogen. Mach eine kleine Kombination aus 3–4 Techniken.
+* Danach gehst du wieder aus der Distanz heraus. Dabei **löst** du dich mit einer **geraden Führhand** vom Gegner.
 
-Am ende hast du also wieder eine sichere Position außerhalb der Schlagweite deines Gegners
+Am Ende hast du also wieder eine sichere Position außerhalb der Schlagweite deines Gegners.
 
-die i-bewegung und die j-bewegung haben beide als Nachteil, dass du als Angreifer in der Orientierungslinie des Gegners verbleibst. das heißt der Gegner hat dich immer fest im Blick, ähnlich wie bei der .- Null-Bewegung
+Die I-Bewegung und die J-Bewegung haben beide den Nachteil, dass du als Angreifer in der Orientierungslinie des Gegners bleibst. Das heißt, der Gegner hat dich immer fest im Blick, ähnlich wie bei der .-Null-Bewegung.
 
-genau dies ändert sich mit den folgenden Bewegung, die eine 90° Drehung mitbringen
+Genau das ändert sich mit den folgenden Bewegungen, die eine 90°-Drehung mitbringen.
 
-### v-bewegung
+### V-Bewegung
 
-die v-bewegung beschreibt eine 90° Drehung. wichtigstes Merkmal ist, dass man hier die Orientierungslinie des Gegners verlässt. der Gegner muss entweder nach links oder nach rechts schauen oder sich sogar umdrehen, um dich im Blick zu behalten. stelle dir das V bitte als ein ganz weites 90° V vor. das heißt konkret: die lösebewegung ist ein Haken mit einer gleichzeitigen 90° Drehung in die gleiche Richtung
+Die V-Bewegung beschreibt eine 90°-Drehung. Wichtigstes Merkmal ist, dass man hier die Orientierungslinie des Gegners verlässt. Der Gegner muss entweder nach links oder nach rechts schauen oder sich sogar umdrehen, um dich im Blick zu behalten. Stell dir das V bitte als ein ganz weites 90°-V vor. Das heißt konkret: Die Lösebewegung ist ein Haken mit einer gleichzeitigen 90°-Drehung in die gleiche Richtung.
 
-* du befindest dich außerhalb der Reichweite des Gegners
-* durch gleitschritte vorwärts kommst du in deine Schlagweite. dann bringst du deine standardkombi z.B 1 2. 
-* Danach gehst du wieder aus der Distanz heraus. dabei **löst** wie folgt
-    * haken links, gleichzeitiger schritt links vor und bisschen nach aussen, plus drehunh auf diesem vorderen bein nach links um 90° 
-     * ODER daselbe nach **rechts** (Haken rechts, schritt rechts aussen, drehung nach rechts)
+* Du befindest dich außerhalb der Reichweite des Gegners.
+* Durch Gleitschritte vorwärts kommst du in deine Schlagweite. Dann bringst du deine Standardkombi, z. B. 1, 2.
+* Danach gehst du wieder aus der Distanz heraus. Dabei **löst** du dich wie folgt:
+    * Haken links, gleichzeitig Schritt links vor und ein bisschen nach außen, plus Drehung auf diesem vorderen Bein um 90° nach links
+    * ODER dasselbe nach **rechts** (Haken rechts, Schritt rechts außen, Drehung nach rechts)
 
-dabei ist es erst einmal nicht von Belang ob du dich nach links oder nach rechts löst . wichtig ist dass du aus dieser Orientierungslinie des Gegners herauskommst. dadurch wird der desorientiert und muss ich erstmal wieder neu finden, bevor er dich angreifen kann. 
+Dabei ist es erst einmal nicht von Belang, ob du dich nach links oder nach rechts löst. Wichtig ist, dass du aus der Orientierungslinie des Gegners herauskommst. Dadurch wird er desorientiert und muss sich erst mal wieder neu finden, bevor er dich angreifen kann.
 
-pro-Tipp: im späteren Verlauf ist es natürlich sehr wichtig in welche Richtung du raus gehst. bei einem Rechtsausleger bietet es sich an nach links rauszugehen. gegen einen Linksausleger eben nach rechts. denn dann bewegt man sich in die quasi blinde Seite des Gegners hinein in den toten Winkel.
+Profi-Tipp: Im späteren Verlauf ist es natürlich sehr wichtig, in welche Richtung du rausgehst. Bei einem Rechtsausleger bietet es sich an, nach links rauszugehen, gegen einen Linksausleger eben nach rechts. Denn dann bewegt man sich auf die quasi blinde Seite des Gegners, in den toten Winkel.
 
-### U-bewegung
+### U-Bewegung
 
-die u-bewegung ist wie die v-bewegung. mit dem Unterschied dass mit dem Erreichen der Nahdistanz hier wieder weitere Techniken geworfen werden, sie bilden damit quasi den Bogen des U. weiter wird natürlich wieder in 90 Grad gelöst
+Die U-Bewegung ist wie die V-Bewegung, mit dem Unterschied, dass mit dem Erreichen der Nahdistanz hier wieder weitere Techniken geworfen werden. Sie bilden quasi den Bogen des U. Gelöst wird natürlich wieder um 90 Grad.
 
-* du befindest dich außerhalb der Reichweite des Gegners
-* durch gleitschritte vorwärts kommst du in deine Schlagweite. dann bringst du deine standardkombi z.B 1 2 LK2 . 
-* nahdistanz, hier ist der untere Haken vom j, hier bringst du viele nahdistanztechniken, z.B uppercut, haken, oder auch Ellenbogen . mache eine kleine Kombination aus 3, 4Techniken
-* Danach gehst du wieder aus der Distanz heraus. dabei **löst** wie folgt
-    * haken links, gleichzeitiger schritt links vor und bisschen nach aussen, plus drehunh auf diesem vorderen bein nach links um 90° 
-     * ODER daselbe nach **rechts** (Haken rechts, schritt rechts aussen, drehung nach rechts)
+* Du befindest dich außerhalb der Reichweite des Gegners.
+* Durch Gleitschritte vorwärts kommst du in deine Schlagweite. Dann bringst du deine Standardkombi, z. B. 1, 2, LK2.
+* Nahdistanz: Hier ist der Bogen des U. Hier bringst du viele Nahdistanztechniken, z. B. Uppercut, Haken oder auch Ellenbogen. Mach eine kleine Kombination aus 3–4 Techniken.
+* Danach gehst du wieder aus der Distanz heraus. Dabei **löst** du dich wie folgt:
+    * Haken links, gleichzeitig Schritt links vor und ein bisschen nach außen, plus Drehung auf diesem vorderen Bein um 90° nach links
+    * ODER dasselbe nach **rechts** (Haken rechts, Schritt rechts außen, Drehung nach rechts)
 
-### w-bewegung
+### W-Bewegung
 
-ein W besteht grafisch aus zwei Faust, und genau das kannst du machen das heißt: du machst einfach zwei v-bewegungen hintereinander. danach hast du entweder einen Grad von 180 Grad erreicht (wenn du zweimal in die gleiche Seite ausweist, oder von 0 Grad eben weil du wieder zurück ist. 
+Ein W besteht grafisch aus zwei V, und genau das kannst du machen. Das heißt: Du machst einfach zwei V-Bewegungen hintereinander. Danach hast du entweder 180 Grad erreicht (wenn du zweimal zur gleichen Seite ausweichst) oder 0 Grad, eben weil du wieder zurück bist.
 
-natürlich kannst du ein wenig bauen (im englischen heißt es wir ja auch Double-U).
+Natürlich kannst du ein W auch aus zwei U bauen (im Englischen heißt es ja auch Double U).
 
-### t-bewegung
+### T-Bewegung
 
-die teebewegung unterscheidet sich von den bisherigen Bewegungen dadurch, dass das Abweichen von der Orientierungslinie des Gegners nicht in der Nahdistanz erfolgt sondern wieder in der ferndistanz. das sieht dann so aus:
+Die T-Bewegung unterscheidet sich von den bisherigen Bewegungen dadurch, dass das Abweichen von der Orientierungslinie des Gegners nicht in der Nahdistanz erfolgt, sondern wieder in der Ferndistanz. Das sieht dann so aus:
 
-* du befindest dich außerhalb der Reichweite des Gegners
-* durch gleitschritte vorwärts kommst du in deine Schlagweite. dann bringst du deine standardkombi z.B 1 2 LK2 . 
-* Danach gehst du wieder aus der Distanz heraus. dabei **löst** mit einer Geraden führhand
-* jetzt stehst du wieder entferntestanz und kannst entweder nach links oder nach rechts dich fortbewegen. (dadurch entsteht der obere Balken des "T".)
+* Du befindest dich außerhalb der Reichweite des Gegners.
+* Durch Gleitschritte vorwärts kommst du in deine Schlagweite. Dann bringst du deine Standardkombi, z. B. 1, 2, LK2.
+* Danach gehst du wieder aus der Distanz heraus. Dabei **löst** du dich mit einer geraden Führhand.
+* Jetzt stehst du wieder in der Ferndistanz und kannst dich entweder nach links oder nach rechts fortbewegen. (Dadurch entsteht der obere Balken des „T“.)
 
-**geschichte**: die teebewegung ist die erste Bewegung die ich kennengelernt habe. im Sparring hat mir der Trainer einfach gesagt mach die tierbewegung und mir das kurz erklärt. mein Sparring war sofort viel besser. ausgehend von dieser tierbewegung habe ich dann einfach die anderen Buchstaben hinzugefügt. und deshalb kannst du jetzt auch das folgende machen:
+**Geschichte:** Die T-Bewegung ist die erste Bewegung, die ich kennengelernt habe. Im Sparring hat mir der Trainer einfach gesagt: „Mach die T-Bewegung“, und sie mir kurz erklärt. Mein Sparring war sofort viel besser. Ausgehend von dieser T-Bewegung habe ich dann einfach die anderen Buchstaben hinzugefügt. Und deshalb kannst du jetzt auch Folgendes machen:
 
-### buchstabieren
+### Buchstabieren
 
-nun kannst du beginnen, Wörter und Abkürzungen zu buchstabieren dein Partner darf dann raten, welche Abkürzung du gerade gemacht hast. folgende Abkürzung bieten sich z.B an
+Nun kannst du beginnen, Wörter und Abkürzungen zu buchstabieren. Dein Partner darf dann raten, welche Abkürzung du gerade gemacht hast. Folgende Abkürzungen bieten sich z. B. an:
 
-* vw
-* tüv (tuv)
-* uv
+* VW
+* TÜV (TUV)
+* UV
 * und so weiter
 
-**Info für dich als Trainer**: das ist ein schönes Spiel, der eine diktiert, der Partner muss erraten welche Buchstaben gerade gemacht wurden. das ist natürlich total skurril, mit Bewegungsformen wie eine Biene beim honigtanz) Buchstaben zu schreiben. und genau das setzt unglaublich viel Lerneifer und Motivation bei den Trainierenden in Gang. es ist einfach spannend sie stehen nicht nur dumm als Partner rum, sondern sie müssen aktiv sich mit dem Bewegungsmuster des Angreifers auseinandersetzen
-
-
-
-   
+**Info für dich als Trainer:** Das ist ein schönes Spiel. Der eine buchstabiert, der Partner muss erraten, welche Buchstaben gerade gemacht wurden. Es ist natürlich total skurril, mit Bewegungsformen (wie eine Biene beim Honigtanz) Buchstaben zu schreiben. Und genau das setzt unglaublich viel Lerneifer und Motivation bei den Trainierenden in Gang. Es ist einfach spannend: Sie stehen nicht nur dumm als Partner herum, sondern müssen sich aktiv mit dem Bewegungsmuster des Angreifers auseinandersetzen.

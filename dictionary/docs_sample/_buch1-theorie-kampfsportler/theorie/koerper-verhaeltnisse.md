@@ -1,114 +1,113 @@
-# Körperverhältnisse - gross und klein
+# Körperverhältnisse – groß und klein
 
-## impuls 
+## Impuls
 
-menschen haben unterschiedliche Körper. im Grunde unterscheiden sich menschliche Körper vor allem durch folgende Parameter
+Menschen haben unterschiedliche Körper. Im Grunde unterscheiden sich menschliche Körper vor allem durch folgende Parameter:
 
-* Grösse (gross, klein)
-* gewicht (dürr, mittel, schwer)
+* Größe (groß, klein)
+* Gewicht (dürr, mittel, schwer)
 
-beim Kampfsport Treffen in der Regel zwei Menschen aufeinander. diese haben in der Regel unterschiedliche Körper . besonders das Gewicht ist hier zu erwähnen. denn die wirksamkeit bzw. der impuls eines schlages errechnet sich aus masse x Geschwindingkeit (p = m * v). 
+Beim Kampfsport treffen in der Regel zwei Menschen aufeinander. Diese haben in der Regel unterschiedliche Körper. Besonders das Gewicht ist hier zu erwähnen. Denn die Wirksamkeit bzw. der Impuls eines Schlages errechnet sich aus Masse × Geschwindigkeit (p = m · v).
 
-dies bedeutet, dass es eine direkte Verbindung vom Impuls des Schlages zur Masse der ausführenden Personen gibt. oder mit einfachen Worten: 
+Das bedeutet, dass es eine direkte Verbindung zwischen dem Impuls des Schlages und der Masse der ausführenden Person gibt. Oder mit einfachen Worten:
 
-* wenn du schwer bist, ist dein schlag (fast) automatisch hart. 
-* wenn du ein Fliegengewicht bist, ist ein Schlag eher sanfter. 
+* Wenn du schwer bist, ist dein Schlag (fast) automatisch hart.
+* Wenn du ein Fliegengewicht bist, ist dein Schlag eher sanfter.
 
-treffen zwei Menschen gleicher Körpermasse aufeinander , so ist der Unterschied unerheblich . beide haben die gleiche Masse, da können beide den gleichen Impuls aufbauen . die Schläge werden einigermaßen gleich stark sein. genau aus diesem Grund gibt es auch gewichtsklassen . es sorgt für physikalisches Fairness
+Treffen zwei Menschen gleicher Körpermasse aufeinander, ist der Unterschied unerheblich. Beide haben die gleiche Masse, beide können den gleichen Impuls aufbauen. Die Schläge werden einigermaßen gleich stark sein. Genau aus diesem Grund gibt es auch Gewichtsklassen. Sie sorgen für physikalische Fairness.
 
-treffen Menschen unterschiedlicher Körpermasse aufeinander, hat Gewichtsdifferenz schwerwiegende Konsequenzen auf sämtliche Techniken und parameter. für den kleineren der beiden kontrahenten gilt:
+Treffen Menschen unterschiedlicher Körpermasse aufeinander, hat die Gewichtsdifferenz schwerwiegende Konsequenzen für sämtliche Techniken und Parameter. Für den Kleineren der beiden Kontrahenten gilt:
 
-* schläge sind im vergleich viel kräftiger schwächer
-* würfe sind teils wesentlich erschwert
-* hebel sind aufgrund von bemessung und kraft meist wesentlich erschwert
-* distanz ist herausforderrnder
+* Schläge sind im Vergleich viel schwächer.
+* Würfe sind teils wesentlich erschwert.
+* Hebel sind aufgrund von Bemaßung und Kraft meist wesentlich erschwert.
+* Die Distanz ist herausfordernder\*.
 
-*) ein nebeneffekt und der Tatsache geschuldet, dass der schwerere Partner meist auch der größer ist
+\*) Ein Nebeneffekt, der der Tatsache geschuldet ist, dass der schwerere Partner meist auch der größere ist.
 
-## verletzungs-risiko ...
+## Verletzungsrisiko …
 
-kurzum gesagt: der schwerere partner hat wesentliche kraftvorteile. das Verletzungsrisiko des kleineren Partners ist immer so. "beliebte" vorfälle sind
+Kurz gesagt: Der schwerere Partner hat wesentliche Kraftvorteile. Das Verletzungsrisiko des kleineren Partners ist immens. „Beliebte“ Vorfälle sind:
 
-* knock out
-* nasenbruch
-* knieverletzungen
-* rippenbruch
+* Knock-out
+* Nasenbruch
+* Knieverletzungen
+* Rippenbruch
 
-diese Verletzungen treten natürlich auch bei gleichwertigen Partnern auf. für einen kleineren Partner sind sie aber viel wahrscheinlicher. dies gilt auch dann, wenn der größere Partner  langsam" und rücksichtsvoll trainiert.
+Diese Verletzungen treten natürlich auch bei gleichwertigen Partnern auf. Für einen kleineren Partner sind sie aber viel wahrscheinlicher. Das gilt auch dann, wenn der größere Partner „langsam“ und rücksichtsvoll trainiert.
 
-**geschichte**: ich habe mit Valentin trainiert valentin ist riesengroß, wiegt sicherlich 90 kg und Kickbox Weltmeister . er war ganz lieb. als er einmal geschlagen hat, bin ich nach links raus, genau in seine stehende Faust. (das ist dämlich, aber sowas passiert halt). meine Nase war ziemlich ramponiert danach und hat gesaftet. das heißt: zwei Menschen haben miteinander trainiert, beide haben aufeinander aufgepasst, und es kam trotzdem zum unfall.
+**Geschichte:** Ich habe mit Valentin trainiert. Valentin ist riesengroß, wiegt sicherlich 90 kg und ist Kickbox-Weltmeister. Er war ganz lieb. Als er einmal geschlagen hat, bin ich nach links raus, genau in seine stehende Faust. (Das ist dämlich, aber so was passiert halt.) Meine Nase war danach ziemlich ramponiert und hat gesaftet. Das heißt: Zwei Menschen haben miteinander trainiert, beide haben aufeinander aufgepasst, und es kam trotzdem zum Unfall.
 
-## sicher trainieren
+## Sicher trainieren
 
-wenn du in einer ungleichen Paarung bist, also ein ganz leichten Partner hast oder ein ganz schweren Partner hast , bedenke, dass das Verletzungsrisiko dabei erhöht ist. trainiere entsprechend sorgfältig. hast du einen komisches Bauchgefühl, teile dies den Partner mit - oder lehne gegebenenfalls die Runde mit dem Partner ab
+Wenn du in einer ungleichen Paarung bist, also einen ganz leichten oder einen ganz schweren Partner hast, bedenke, dass das Verletzungsrisiko dabei erhöht ist. Trainiere entsprechend sorgfältig. Hast du ein komisches Bauchgefühl, teile es dem Partner mit – oder lehne gegebenenfalls die Runde mit dem Partner ab.
 
-**Geschichte**: im Training war ein neuer . man konnte gleich sehen, dass der etwas drauf hat, auf Nachfrage stellte sich raus: ein Schwarzgurt Karate. ich habe ihn mittrainieren lassen beim Sparring. und das obwohl er gute 30 kg schwere als jeder andere in der gruppe. ich habe gedacht das geht schon gut ... ging es nicht: bei einem Wurf hatte einem Trainee das knie verdreht.:-(  warum erlaubst du einen neuen Würfe? das habe ich nicht erlaubt. das kam durch eine Sprachbarriere zustande. aber: ich hätte meinen Trainee von Anfang an besser schützen müssen. - für sparring gilt seitdem:   maximal 15 kg Unterschied. ansonsten wird gedrillt.
+**Geschichte:** Im Training war ein Neuer. Man konnte gleich sehen, dass er etwas draufhat. Auf Nachfrage stellte sich heraus: ein Schwarzgurt in Karate. Ich habe ihn beim Sparring mittrainieren lassen. Und das, obwohl er gute 30 kg schwerer war als jeder andere in der Gruppe. Ich habe gedacht, das geht schon gut … Ging es nicht: Bei einem Wurf hat er einem Trainee das Knie verdreht. :-( Warum erlaubst du einem Neuen Würfe? Das habe ich nicht erlaubt. Das kam durch eine Sprachbarriere zustande. Aber: Ich hätte meinen Trainee von Anfang an besser schützen müssen. Für Sparring gilt seitdem: maximal 15 kg Unterschied. Ansonsten wird gedrillt.
 
-nachtrag: dem Traiee geht es gut, das Knie hatte dann nur zwei Wochen "Schnupfen". aber es ist wäre eine absolut vermeidbare Verletzung gewesen
+Nachtrag: Dem Trainee geht es gut, das Knie hatte dann nur zwei Wochen „Schnupfen“. Aber es wäre eine absolut vermeidbare Verletzung gewesen.
 
-## gewicht verzeiht fehler
+## Gewicht verzeiht Fehler
 
-dss gewicht hat - wie du schon weisst - also starken einfluss auf die Wirksamkeit einer Technik.
+Das Gewicht hat – wie du schon weißt – also starken Einfluss auf die Wirksamkeit einer Technik.
 
-**du bist gross und gewichtig?** super, du wirst techniken schnell und effektiv lernen. du wirst schnell selbstverttauen aufbauen. und möglicherweise stejhst du dann auch irgendwann als trainer auf der matte.
+**Du bist groß und gewichtig?** Super, du wirst Techniken schnell und effektiv lernen. Du wirst schnell Selbstvertrauen aufbauen. Und möglicherweise stehst du dann auch irgendwann als Trainer auf der Matte.
 
-**du bist leicht und klein?** herzlichen glückwunsch zu diesser Kack-Kombination. fortan werden grosse, gewichtige menschen dir erklären, wie du eine technik "richtig"  ausführst. 
+**Du bist leicht und klein?** Herzlichen Glückwunsch zu dieser Kack-Kombination. Fortan werden dir große, gewichtige Menschen erklären, wie du eine Technik „richtig“ ausführst.
 
-grosse, gewichtig menschen haben unwissentlich klare gewichts- und distanzvorteile. manche haben nie erfahren (oder es vergessen), wie es ist, körperlich unterlegen zu sein. sie sind ...
+Große, gewichtige Menschen haben unwissentlich klare Gewichts- und Distanzvorteile. Manche haben nie erfahren (oder es vergessen), wie es ist, körperlich unterlegen zu sein. Sie sind …
 
-## ... "körperblind"
+## … „körperblind“
 
-die sicherheit ihrer techniken gründet u. a. auf körperlicher sicherheit. und dies ist durchaus berechtigt. sie haben ja dafür trainiert. allerdings fehlt es haben sie ein blinden Fleck: Unterlegenheit kennen diese Person nicht. 
+Die Sicherheit ihrer Techniken gründet u. a. auf körperlicher Überlegenheit. Und das ist durchaus berechtigt, sie haben ja dafür trainiert. Allerdings haben sie einen blinden Fleck: Unterlegenheit kennen diese Personen nicht.
 
-für große Personen es ist zum Teil ausreichend, genau eine Ausführung einer Technik zu können. diese kann sogar schlampig sein. die ausführung wird trotzdem funktionieren, weil masse und kraft schlampigkeit ausgleichen. 
+Für große Personen ist es zum Teil ausreichend, genau eine Ausführung einer Technik zu können. Diese kann sogar schlampig sein. Die Ausführung wird trotzdem funktionieren, weil Masse und Kraft die Schlampigkeit ausgleichen.
 
-kleine personen hingegen müssen eine technik viel genauer erarbeiten. alles was unter 100% korrekt ist, führt zum scheitern des wurfs oder des hebels.
+Kleine Personen hingegen müssen eine Technik viel genauer erarbeiten. Alles, was unter 100 % korrekt ist, führt zum Scheitern des Wurfs oder des Hebels.
 
-dadurch ergibt sich ein durchaus interessantes Bild auf der Matte. große Person zeigen Ausführungen, die gegen gleich große oder kleinere Personen angewandt werden können. kleine Person können diese Technikausführung nur gegen einen gleich kleinen Partner verwenden. gegen einen großen Partner ist es um oft unmöglich diese Art der Ausführung zu verwenden. 
+Dadurch ergibt sich ein durchaus interessantes Bild auf der Matte. Große Personen zeigen Ausführungen, die gegen gleich große oder kleinere Personen angewandt werden können. Kleine Personen können diese Technikausführung nur gegen einen gleich kleinen Partner verwenden. Gegen einen großen Partner ist es oft unmöglich, diese Art der Ausführung zu verwenden.
 
-ganz einfach ausgedrückt: bei einer kleinen Person sieht eine Technik Ausführung von einer größeren Partner scheiße aus . daher wird diese Person viel seltener zu einem Trainer oder Referenten. dies verstärkt die Schieflage und trägt dazu bei, dass weiterhin keine Techniken für kleine Person gelehrt werden
+Ganz einfach ausgedrückt: Bei einer kleinen Person sieht die Ausführung einer Technik an einem größeren Partner scheiße aus. Daher wird diese Person viel seltener Trainer oder Referent. Das verstärkt die Schieflage und trägt dazu bei, dass weiterhin keine Techniken für kleine Personen gelehrt werden.
 
-**es fehlen kleine trainer*innen!**
+**Es fehlen kleine Trainer\*innen!**
 
-eine hochgradige ju-jutsu-trainerin (1.55 m) sagte  einmal treffend: "ich muss jede Technik quasi neu erfinden." 
+Eine hochgraduierte Ju-Jutsu-Trainerin (1,55 m) sagte einmal treffend: „Ich muss jede Technik quasi neu erfinden.“
 
-**geschichte**: ein Bekannter erklärte mir den Hüftwurf. er war 1.95 m groß und sicherlich 130 kg schwer. er meinte: "so mache man das!", und nicht anders. ich sagte ihm: und jetzt macht diesen hüftwurf bei einem Partner der 2,50 m groß ist und 200 Kilogramm wiegt. sie hat mich dann so ein bisschen verdutzt angeguckt. ich weiß bis heute nicht ob er das verstanden hat
+**Geschichte:** Ein Bekannter erklärte mir den Hüftwurf. Er war 1,95 m groß und sicherlich 130 kg schwer. Er meinte: „So macht man das!“, und nicht anders. Ich sagte ihm: „Und jetzt mach diesen Hüftwurf bei einem Partner, der 2,50 m groß ist und 200 Kilogramm wiegt.“ Er hat mich dann ein bisschen verdutzt angeguckt. Ich weiß bis heute nicht, ob er das verstanden hat.
 
-Die gezeigte Ausführung war in der Tat möglich ... bei einem gleichwertigen oder kleineren Partner. Sobald es aber Abweichungen hinsichtlich Grösse oder Schwere gibt, muss eine körperlich unterlegene Person die Technik neu erfinden.
+Die gezeigte Ausführung war in der Tat möglich … bei einem gleichwertigen oder kleineren Partner. Sobald es aber Abweichungen hinsichtlich Größe oder Gewicht gibt, muss eine körperlich unterlegene Person die Technik neu erfinden.
 
-## Was wäre, wenn ...
+## Was wäre, wenn …
 
-Die folgenden Ausführungen und Berechnungen versuchen zu verdeutlichen, dass körperliche Unterschiede - wie Grösse und Gewicht - massive Auswirkungen auf die Techniken haben können.
+Die folgenden Ausführungen und Berechnungen versuchen zu verdeutlichen, dass körperliche Unterschiede – wie Größe und Gewicht – massive Auswirkungen auf die Techniken haben können.
 
-* Grösseren Partnern fällt meist nur auf, dass der kleinere Partner die Techniken selten richtig macht und die nicht funktionieren.
-* Kleinere Partner verzeifeln an unmöglichen Grössen und Gewichtsverhältnissen bzw. müssen jede Technik neu für sich erfinden.
+* Größeren Partnern fällt meist nur auf, dass der kleinere Partner die Techniken selten richtig macht und sie nicht funktionieren.
+* Kleinere Partner verzweifeln an unmöglichen Größen- und Gewichtsverhältnissen bzw. müssen jede Technik für sich neu erfinden.
 
-Insgesamt gibt es 3 Körperverhältnisse zwischen Tori und Uke:
+Insgesamt gibt es drei Körperverhältnisse zwischen Tori und Uke:
 
-* Uke und Tori sind körperlich gleichwertig, gleich schwer, gleich gross
-* Tori ist körperlich schwerer und grösser als Uke => der Tori hat es leicht
-* Uke ist körperlich schwerer und grösser als Tori => der Tori hat es schwer
+* Uke und Tori sind körperlich gleichwertig, gleich schwer, gleich groß.
+* Tori ist körperlich schwerer und größer als Uke ⇒ Tori hat es leicht.
+* Uke ist körperlich schwerer und größer als Tori ⇒ Tori hat es schwer.
 
 ### Rechner für körperliche Über- und Unterlegenheit
 
-Mit diesem Rechner kannst du bestimmen, wie schwer und gross dein Partner für die wäre, wenn man dieselben körperlichen Verhältnisse anlegt, die zwischen dir und deinem Partner bestehen, nur anders herum.
+Mit diesem Rechner kannst du bestimmen, wie schwer und groß dein Partner für dich wäre, wenn man dieselben körperlichen Verhältnisse anlegt, die zwischen dir und deinem Partner bestehen, nur andersherum.
 
 XXXXX
 
-### Tabelle - mit wem trainere ich
+### Tabelle – mit wem trainiere ich?
 
 Info: Dieser Abschnitt macht tabellarisch das, was der Verhältnisrechner oben macht.
 
-Hier verwenden wir das Gewicht / Grösse, um ein Trainingsverhältnis auszudrücken. Dabei teilen wir das Gewicht des Tori durch das des Uke.
-Orientieren wir uns an den 3 möglichen Körperverhätnissen.
+Hier verwenden wir das Gewicht / die Größe, um ein Trainingsverhältnis auszudrücken. Dabei teilen wir das Gewicht des Tori durch das des Uke. Orientieren wir uns an den drei möglichen Körperverhältnissen:
 
-* Uke und Tori haben dasselbe Gewicht => Quotient = 1.0
-* Tori ist schwerer => Quotient > 1.0
-* Tori ist leichter => Quotient < 1.0
+* Uke und Tori haben dasselbe Gewicht ⇒ Quotient = 1,0
+* Tori ist schwerer ⇒ Quotient > 1,0
+* Tori ist leichter ⇒ Quotient < 1,0
 
-Die folgende Tabelle stellt dieses Verhältnis dar:
+Die folgende Tabelle stellt dieses Verhältnis dar (Zeile = Gewicht Tori, Spalte = Gewicht Uke):
 
-| Defender Weight (kg) | 49.5  | 52.9  | 56.3  | 59.9  | 63.6  | 67.4  | 71.3  | 75.3  | 79.4  | 83.7  | 88.0  |
+| Tori ↓ / Uke → (kg) | 49.5  | 52.9  | 56.3  | 59.9  | 63.6  | 67.4  | 71.3  | 75.3  | 79.4  | 83.7  | 88.0  |
 |----------------------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
 | 49.5                 | 1.000 | 0.936 | 0.879 | 0.826 | 0.778 | 0.734 | 0.694 | 0.657 | 0.623 | 0.591 | 0.563 |
 | 52.9                 | 1.069 | 1.000 | 0.940 | 0.883 | 0.832 | 0.785 | 0.742 | 0.703 | 0.666 | 0.632 | 0.601 |
@@ -126,71 +125,64 @@ Die folgende Tabelle stellt dieses Verhältnis dar:
 
 Die Tabelle wird wie folgt gelesen:
 
-* Ausgangpunkt:
-  * du wiegst ca. 60 kg
-  * dein Partner wiegst ca. 70 kg
-* Dein Gewichtsquotient (60 kg)
-  * gustu Zeile 59.9, Spalte 71.3
-  * => Gewichtsquotient zum Partner 0.840
-  * 0.795 < 1 => körperlich unterlegen
-* Gewichtsquotient Des Partners (71.3 kg)
-  * gustu Zeile 71.3, Spalte 59.9
-  * => Gewichtsquotient zum Partner 1.190
-  * 1.190 > 1 => körperlich überlegen
+* Ausgangspunkt:
+    * Du wiegst ca. 60 kg.
+    * Dein Partner wiegt ca. 70 kg.
+* Dein Gewichtsquotient (60 kg):
+    * siehe Zeile 59.9, Spalte 71.3
+    * ⇒ Gewichtsquotient zum Partner 0.840
+    * 0.840 < 1 ⇒ körperlich unterlegen
+* Gewichtsquotient des Partners (71.3 kg):
+    * siehe Zeile 71.3, Spalte 59.9
+    * ⇒ Gewichtsquotient zum Partner 1.190
+    * 1.190 > 1 ⇒ körperlich überlegen
 
-**Was wäre, wenn du der andere wärst**: Wie schwer wäre Dein Partner, wenn Du der andere (hier: der Überlegene) wärst?
+**Was wäre, wenn du der andere wärst?** Wie schwer wäre dein Partner, wenn du der andere (hier: der Überlegene) wärst?
 
-* wenn du der andere wärst, dann hättest du ja logischerweise denselben Gewichtsquotienten wie dein Partner
-* Gewichtsquotient **deines Partners** Partners = 1.190 (s. o.)
-* Gehe zur Zeile 59.9 => Dein Gewicht
-* Suche in deiner Gewichtszeile die ungeführen Wert 1.190, das wäre 1.210
-* Die Überschrift der Tabellenspalte bei 1.210 gibt das Gewicht das gedachten Partners an, wenn DU der andere wärst, also 49.5 kg
-* **Fazit wenn dein**
-  * wenn dein Partner an Dir Techniken anwendet, würde dich das für dich so anfühlen, als würdet du mit einem 50 kg schweren Partner trainieren
-  * => absolut easy
+* Wenn du der andere wärst, hättest du logischerweise denselben Gewichtsquotienten wie dein Partner.
+* Gewichtsquotient **deines Partners** = 1.190 (s. o.)
+* Gehe zur Zeile 59.9 ⇒ dein Gewicht.
+* Suche in deiner Gewichtszeile den ungefähren Wert 1.190, das wäre 1.210.
+* Die Überschrift der Tabellenspalte bei 1.210 gibt das Gewicht des gedachten Partners an, wenn DU der andere wärst, also 49.5 kg.
+* **Fazit:**
+    * Wenn dein Partner an dir Techniken anwendet, würde sich das für dich so anfühlen, als würdest du mit einem 50 kg schweren Partner trainieren.
+    * ⇒ absolut easy
 
-**Was wäre, wenn du der andere wärst**: Wie schwer wärst du für deinen Partner, wenn der andere Du (hier: der Unterlegene) wäre?
+**Was wäre, wenn du der andere wärst?** Wie schwer wärst du für deinen Partner, wenn er du (hier: der Unterlegene) wäre?
 
-* wenn du der amdere wärst, dann hättest du ja logischerweise denselben Gewichtsquotienten wie dein Partner
-* Gewichtsquotient **deines Partners** Partners = 0.840 (s. o.)
-* Gehe zur Zeile 71.5 => Gewicht deines Partners
-* Suche in deiner Gewichtszeile die ungeführen Wert 0.840, das wäre 0.852
-* Die Überschrift der Tabellenspalte bei 0.852 gibt das Gewicht das gedachten Partners an, wenn DU der andere wärst, also 83.7 kg
-* **Fazit wenn dein**
-  * wenn dein Partner du wäre, würde sich dies für ihn so anfühlen, als würdest Du 83.7 kg wiegen
-  * => ziemlich mühsam für den Partner
+* Wenn er du wäre, hätte er logischerweise denselben Gewichtsquotienten wie du.
+* Gewichtsquotient **von dir** = 0.840 (s. o.)
+* Gehe zur Zeile 71.3 ⇒ Gewicht deines Partners.
+* Suche in dieser Gewichtszeile den ungefähren Wert 0.840, das wäre 0.852.
+* Die Überschrift der Tabellenspalte bei 0.852 gibt das Gewicht des gedachten Partners an, wenn DU der andere wärst, also 83.7 kg.
+* **Fazit:**
+    * Wenn dein Partner du wäre, würde sich das für ihn so anfühlen, als würdest du 83.7 kg wiegen.
+    * ⇒ ziemlich mühsam für den Partner
 
 ### Fazit
 
-Über die Berechnung des Quotienten und des anschliessend angenommenen Gwichts des Partners, erreicht man die Einsicht, dass Körperverhältnisse verschieden sind.
-Und massgeblich daszu beitragen, ob eine Technik gelingt oder nicht.                   
+Über die Berechnung des Quotienten und des anschließend angenommenen Gewichts des Partners gelangt man zu der Einsicht, dass Körperverhältnisse verschieden sind und maßgeblich dazu beitragen, ob eine Technik gelingt oder nicht.
 
-## klein - was tun ...
+## Klein – was tun …
 
-Klein sein, leicht sein, Frau sein im Kampfsport  ... kann ziemlich scheisse sein.
+Klein sein, leicht sein, Frau sein im Kampfsport … kann ziemlich scheiße sein.
 
-Was du  kleiner Mensch im Kampfsport bisweilen zu ertragen hat, hat oft nichts mit Sportlichkeit zu tun. dies sind Oft gehörte Sprüche, meist aus dem Munde von Menschen, die ihrer Lebtag noch nie einen körperlich wesentlich überlegenem
-Gegener gegenüberstanden:
+Was du als kleiner Mensch im Kampfsport bisweilen zu ertragen hast, hat oft nichts mit Sportlichkeit zu tun. Das sind oft gehörte Sprüche, meist aus dem Munde von Menschen, die ihr Lebtag noch nie einem körperlich wesentlich überlegenen Gegner gegenüberstanden:
 
-* "Du musst die Technik nur sauber durchführen ..."
-* "Weisst du, was den Schulterwurf betrifft, hast du eigentlich einen Vorteil." <= wie bitte?!
-* blankes Auslachen des kleineren Partners durch den körperlich überlegenen "Partner", weil er es für "lustig" hält
-* viele Techniken, die gezeigt werden, sind für ein ungleiches Körperverhältnis so nicht ausführbar
+* „Du musst die Technik nur sauber durchführen …“
+* „Weißt du, was den Schulterwurf betrifft, hast du eigentlich einen Vorteil.“ ⇐ Wie bitte?!
+* blankes Auslachen des kleineren Partners durch den körperlich überlegenen „Partner“, weil er es für „lustig“ hält
+* Viele Techniken, die gezeigt werden, sind bei einem ungleichen Körperverhältnis so nicht ausführbar.
 
 Wie man sieht, bekommt man eine gute Mischung aus Irrtümern und Respektlosigkeit zu spüren.
 
-als gegenmassnahmen bietet es sich an
+Als Gegenmaßnahmen bieten sich an:
 
-* trainer rufen und problem konkret benennen: gewichtsdifferenz, schulterhöhendifferenz, distanz und nach technik-details fragen
-* den partner nach tipps fragen
+* Trainer rufen und das Problem konkret benennen: Gewichtsdifferenz, Schulterhöhendifferenz, Distanz – und nach Technikdetails fragen
+* den Partner nach Tipps fragen
 
+Konkret fragen: XXXXX
 
-konkret fragen: XXXXX
+Maßnahmen XXXXX??
 
-
-
-
-massnahemen XXXXX??
-
-
-übergang nächstes kapitel
+* Übergang nächstes Kapitel

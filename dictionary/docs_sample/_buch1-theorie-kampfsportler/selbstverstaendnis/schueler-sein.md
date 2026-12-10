@@ -1,6 +1,6 @@
 # Schüler sein
 
-## Wieder Schüler - wie ungewohnt
+## Wieder Schüler – wie ungewohnt
 
 Wenn du noch zur Schule gehst, ist es für dich nichts Neues, Schüler zu sein. Wenn du aber schon älter bist, kann es ungewohnt sein, wieder in die Rolle eines Schülers zu gehen.
 
@@ -32,9 +32,9 @@ Kennen heißt nicht Können.
 
 Mancher Anfänger überschätzt sich und unterschätzt die Technik. Um eine Technik sicher ausführen zu können, muss ein Mensch sie sehr oft wiederholen. Oft versteht man das erst später, wenn man mehr Erfahrung hat.
 
-um eine Technik zu erlernen braucht es eine gewisse Wiederholungszahl. ich gehe von **11.000 Wiederholungen** aus. 11.000 Schläge in die Luft 11.000 hüftwürfe 11000 jab-punch-Schlagkombination, 11.000 mal Fallen 11.000 mal anders fallen. woher die Zahl 11.000 kommt, weiß ich nicht mehr, aber richte dich auf eine lange einübungszeit ein. dann kann die Technik die in Mark und Blut bzw. in das Muskelgedächtnis überführt werden. wenn das Muskelgedächtnis aktiv ist hat dein Gehirn Zeit, Strategien zu arbeiten.
+Um eine Technik zu erlernen, braucht es eine gewisse Zahl an Wiederholungen. Ich gehe von **11.000 Wiederholungen** aus: 11.000 Schläge in die Luft, 11.000 Hüftwürfe, 11.000 Jab-Punch-Kombinationen, 11.000-mal fallen, 11.000-mal anders fallen. Woher die Zahl 11.000 kommt, weiß ich nicht mehr, aber richte dich auf eine lange Einübungszeit ein. Dann kann die Technik in Fleisch und Blut bzw. in das Muskelgedächtnis übergehen. Wenn das Muskelgedächtnis übernimmt, hat dein Gehirn Zeit, Strategien zu erarbeiten.
 
-wie kriegst du 11.000 Wiederholung zusammen? angenommen du machst die Jab-Punch-Kombination 100 mal in einem Training (das geht schnell). du trainierst zweimal die Woche, also etwa 100 Mal im Jahr dann hast du noch einem Jahr die 11.000 voll.
+Wie kriegst du 11.000 Wiederholungen zusammen? Angenommen, du machst die Jab-Punch-Kombination 100-mal in einem Training (das geht schnell). Du trainierst zweimal die Woche, also etwa 100-mal im Jahr. Dann hast du nach gut einem Jahr die 11.000 voll.
 
 Sei geduldig mit dir. Wichtig ist nicht, dass du eine Technik irgendwann einmal gesehen hast. Wichtig ist, dass du sie sauber und wiederholbar ausführen kannst.
 
@@ -89,4 +89,4 @@ Geh einen Schritt zurück und schau dir genau an, mit wem du es zu tun hast.
 
 Es sind alles nur Menschen. Und Menschen haben Fehler.
 
-**Beispiel 2**: der Trainer meines Trainers war mal zu Besuch. er hat dabei erzählt, dass er sein Dojo aufgelöst hat, weil der Staat zu viel Geld verlange. eher (über 60 Jahre alt) meinte er ist zu jung wie man sich fühlt und würde gerne eine 30-jährige Freundin haben. dass er japanisch könne und dass er aus einem Lehrgang weggegangen sei, weil die die Schüler und die anderen Referenten so schlecht gewesen sein, er aber so gut, 5000 EUR referentengeld habe er ausgeschlagen, so viel wert ist ihm seine Kampfsportart! außerdem sei die japanische Urkunde gekauft gewesen . er ist ja so ein toller, guter Mensch! er macht nie Fehler! alle anderen sind kacke! diese selbstbeweihung nahm zweieinhalb Stunden in Anspruch! 
+**Beispiel 2:** Der Trainer meines Trainers war einmal zu Besuch. Er erzählte, dass er sein Dojo aufgelöst habe, weil der Staat zu viel Geld verlange. Er (über 60 Jahre alt) meinte, man sei so jung, wie man sich fühle, und er hätte gerne eine 30-jährige Freundin. Außerdem erzählte er, dass er Japanisch könne und dass er einen Lehrgang verlassen habe, weil die Schüler und die anderen Referenten so schlecht gewesen seien, er aber so gut. 5.000 EUR Referentenhonorar habe er ausgeschlagen, so viel sei ihm seine Kampfsportart wert! Außerdem sei die japanische Urkunde gekauft gewesen. Er ist ja so ein toller, guter Mensch! Er macht nie Fehler! Alle anderen sind kacke! Diese Selbstbeweihräucherung nahm zweieinhalb Stunden in Anspruch! 

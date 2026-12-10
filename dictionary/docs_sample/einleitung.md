@@ -1,8 +1,5 @@
 # Einleitung
 
-## willkommen
+## Willkommen
 
-## wie du diese buch lesen kannst
-
-
-
+## Wie du dieses Buch lesen kannst

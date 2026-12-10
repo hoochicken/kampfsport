@@ -1,342 +1,338 @@
 # Verteidigung
 
-was ist wichtiger als Gewinnen? die Antwort ist klar: nicht verlieren.
+Was ist wichtiger als Gewinnen? Die Antwort ist klar: nicht verlieren.
 
-was ist der Unterschied zwischen gewinnen und nicht verlieren?
+Was ist der Unterschied zwischen Gewinnen und Nicht-Verlieren?
 
-verlieren heißt: du bist vielleicht verletzt oder schwer verletzt. und da du gesund bleiben willst sollte das immer deine Prämisse sein : ich will gesund aus diesem Kampf hervorgehen. ob du gewinnst oder nicht ist meines Erachtens sekundär.
+Verlieren heißt: Du bist vielleicht verletzt oder schwer verletzt. Und da du gesund bleiben willst, sollte das immer deine Prämisse sein: Ich will gesund aus diesem Kampf hervorgehen. Ob du gewinnst oder nicht, ist meines Erachtens sekundär.
 
-die folgenden Techniken und ich nahen Weise helfen dir dabei, ein optimale Verteidigung zu haben, damit du gesund bleibst und dein Lieblingssport ganz ganz lange ausführen kannst.
+Die folgenden Techniken und Hinweise helfen dir dabei, eine optimale Verteidigung zu haben, damit du gesund bleibst und deinen Lieblingssport ganz, ganz lange ausüben kannst.
 
-und vielleicht auch, um bei dem Gegner bei möglichst viel für möglichst viel frust zu sorgen:-D die folgenden Verteidigungsmöglichkeiten sind geordnet wieder nach ihrer Distanz von der weites möglichen Distanz bis hin zur größten Nähe
+Und vielleicht auch, um beim Gegner für möglichst viel Frust zu sorgen :-D Die folgenden Verteidigungsmöglichkeiten sind wieder nach ihrer Distanz geordnet, von der weitestmöglichen Distanz bis hin zur größten Nähe.
 
-Hinweis: dieses Kapitel ist mal wieder etwas ausführlicher geraten. greife dir ein Aspekt heraus, den du verbessern möchtest Punkt überfordere ich nicht. mache nicht tausend Sachen 10-prozentig, sondern lieber eine Sache richtig.
+Hinweis: Dieses Kapitel ist mal wieder etwas ausführlicher geraten. Greif dir einen Aspekt heraus, den du verbessern möchtest. Überfordere dich nicht. Mach nicht tausend Sachen zu 10 Prozent, sondern lieber eine Sache richtig.
 
-## bewegung, bewegung, bewegung
+## Bewegung, Bewegung, Bewegung
 
-in einem Kampf ist Bewegung jeglicher Art von immenser Wichtigkeit in einem Typ zusammengefasst: nach einem Angriff sei es eine artemis-technik oder ein Wurfversuch für unbedingt eine verteidigungsbewegung auf aus dadurch wird dem Gegner erschwert
+In einem Kampf ist Bewegung jeglicher Art von immenser Wichtigkeit. In einem Tipp zusammengefasst: Führe nach einem Angriff, sei es eine Atemi-Technik oder ein Wurfversuch, unbedingt eine Verteidigungsbewegung aus. Dadurch wird dem Gegner erschwert … [YYYYY]
 
-durch die Bewegung zur Seite wird zusätzlich der Gegner irritiert. denn sein Ziel ist nicht mehr statisch sondern bewegt sich. dadurch können geplante Schläge nicht mehr so treffen, wie der es sich eigentlich wünscht. die angriffsarbeit des Gegners wird dadurch erschwert
+Durch die Bewegung zur Seite wird der Gegner zusätzlich irritiert. Denn sein Ziel ist nicht mehr statisch, sondern bewegt sich. Dadurch können geplante Schläge nicht mehr so treffen, wie er es sich eigentlich wünscht. Die Angriffsarbeit des Gegners wird dadurch erschwert.
 
-alle diese verteidigungsübungen lohnt es sich daher, sie auch zwischendurch im Kampf ohne Anlass durchzuführen. beispielsweise kannst du dir vornehmen, nach jedem deiner eigenen Angriffe, eine Verteidigungs handlung durchzuführen.
+Es lohnt sich daher, alle diese Verteidigungsübungen auch zwischendurch im Kampf ohne Anlass durchzuführen. Beispielsweise kannst du dir vornehmen, nach jedem deiner eigenen Angriffe eine Verteidigungshandlung durchzuführen.
 
-## blickausrichtung
+## Blickausrichtung
 
-bei einer Auseinandersetzung muss man den Gegner im Blick behalten. am geschicktesten ist es etwa auf die Höhe der Schlüsselbeine zu schauen.   dadurch siehst du:
+Bei einer Auseinandersetzung muss man den Gegner im Blick behalten. Am geschicktesten ist es, etwa auf Höhe der Schlüsselbeine zu schauen. Dadurch siehst du:
 
-*  schulterbewegungen, die Angriffe mit den Armen vorbereiten
-* Gewichtsverlagerungen, Angriffe mit den Beinen vorbereiten
+* Schulterbewegungen, die Angriffe mit den Armen vorbereiten
+* Gewichtsverlagerungen, die Angriffe mit den Beinen vorbereiten
 
-aber den Gegner nicht in die Augen. die Augen des Gegners können Lügen. er schaut nach unten schlägt nach oben er schaut nach oben und nach deinen Logik. seine Augen lügen. schaue nur auf Brustbein und Schlüsselbein. dann hast du den gesamten Körper des Gegners im Blick
+Schau dem Gegner aber nicht in die Augen. Die Augen des Gegners können lügen. Er schaut nach unten und schlägt nach oben, er schaut nach oben und macht einen Lowkick. Seine Augen lügen. Schau nur auf Brustbein und Schlüsselbein. Dann hast du den gesamten Körper des Gegners im Blick.
 
-und nun zu der Herausforderung:
+Und nun zur Herausforderung:
 
-wenn man angegriffen wird ist es die natürlichste Reaktion des Körpers, den Kopf zu senken, die Arme vor das Gesicht zu halten zum Schutz. der Körper schützt automatisch, das was am wichtigsten ist Gehirn und Gesicht, oder auch die Organe. durch das Einrollen der Schultern und vielleicht der ganzen Wirbelsäule rutscht der Blick automatisch nach unten. wenn der Blick unten ist, nicht mehr was dagegen macht.
+Wenn man angegriffen wird, ist es die natürlichste Reaktion des Körpers, den Kopf zu senken und die Arme zum Schutz vor das Gesicht zu halten. Der Körper schützt automatisch das, was am wichtigsten ist: Gehirn und Gesicht oder auch die Organe. Durch das Einrollen der Schultern und vielleicht der ganzen Wirbelsäule rutscht der Blick automatisch nach unten. Wenn der Blick unten ist, sieht man nicht mehr, was der Gegner macht.
 
-wenn man nun effektiv kämpfen will, muss man diese natürliche Reaktion des Körpers umprogrammieren. und das ist natürlich eine Herausforderung. ein Programm das über Millionen von Jahren geschrieben wurde, dass dazu beiträgt dass du überlebst . das musst du nun überschreiben.
+Wenn man nun effektiv kämpfen will, muss man diese natürliche Reaktion des Körpers umprogrammieren. Und das ist natürlich eine Herausforderung: ein Programm, das über Millionen von Jahren geschrieben wurde und dazu beiträgt, dass du überlebst. Das musst du nun überschreiben.
 
-dieser reichst du, durch folgende Maßnahmen
+Das erreichst du durch folgende Maßnahmen:
 
-* solotraining: lasse den Blick nach vorn, stelle dir den Gegner vor dir wirklich vor. auch wenn Du beispielsweise in den Doppelblock gehst
-* pratzenTraining achte hier auf deine Blicke Richtung Punkt bitte deinen Partner auf deine Blickrichtung zu achten Punkt er soll dir sagen wo du den Blick abwendest
-* sparring: bitte den Partner, oben sanft zu schlagen. erkläre ihm dass du immer nach unten schaust und dass du dies gezielt abtrainieren möchtest
+* **Solotraining:** Lass den Blick nach vorne gerichtet, stell dir den Gegner vor dir wirklich vor. Auch wenn du beispielsweise in den Doppelblock gehst.
+* **Pratzentraining:** Achte hier auf deine Blickrichtung. Bitte deinen Partner, auf deine Blickrichtung zu achten. Er soll dir sagen, wann du den Blick abwendest.
+* **Sparring:** Bitte den Partner, oben sanft zu schlagen. Erkläre ihm, dass du immer nach unten schaust und dass du dir das gezielt abtrainieren möchtest.
 
-**geschichte**: wenn ich mit einem Partner trainiere dann Blick immer abwendet, erkläre ich in kurz und bündig dass er auf mein Schlüsselbein schauen soll, und dass er mich anlächeln soll. dadurch Grinsen wir uns die ganze Zeit und Sparring oder im Pratzentraining ab dadurch Grinsen wir uns die ganze Zeit und Sparring oder im Pratzentraining. das macht Laune
+**Geschichte:** Wenn ich mit einem Partner trainiere, der den Blick immer abwendet, erkläre ich ihm kurz und bündig, dass er auf mein Schlüsselbein schauen und mich anlächeln soll. Dadurch grinsen wir uns im Sparring oder im Pratzentraining die ganze Zeit an. Das macht Laune.
 
-## ausweichrichtungen
+## Ausweichrichtungen
 
-grundsätzlich gibt es folgende Bewegungsrichtungen beim Ausweichen:
+Grundsätzlich gibt es folgende Bewegungsrichtungen beim Ausweichen:
 
 * nach hinten
 * zur Seite
 * nach unten
 * Kombinationen aus diesen Richtungen
 
-eine ausweich Richtung nach vorne ist auch denkbar, um z.B einen langen Cross zu unterlaufen und in den Nahdistanz zu kommen . wird aber eher dieselben Sicherheit sein
+Eine Ausweichrichtung nach vorne ist auch denkbar, um z. B. einen langen Cross zu unterlaufen und in die Nahdistanz zu kommen. Das wird aber eher die Seltenheit sein.
 
-**übung**
+**Übung**
 
-der schulterbreit in kampfstellung, lasse deine Beine stehen, bewege nur den Oberkörper habe die Deckung
+Steh schulterbreit in Kampfstellung, lass deine Beine stehen, bewege nur den Oberkörper, halte die Deckung oben.
 
-* kreise den Oberkörper 5x nach rechts und 5x nach Links
-* weiche mit dem Oberkörper 5x nach links und Federe schnell zurück; dann 5x nach rechts
-* mache dasselbe in der anderen Auslage
+* Kreise den Oberkörper 5 × nach rechts und 5 × nach links.
+* Weiche mit dem Oberkörper 5 × nach links aus und federe schnell zurück; dann 5 × nach rechts.
+* Mach dasselbe in der anderen Auslage.
 
-der Blick immer nach vorne bleibt und die Rumpfmuskulatur angespannt
+Der Blick bleibt immer nach vorne gerichtet und die Rumpfmuskulatur angespannt.
 
-## ausweicharten
+## Ausweicharten
 
-beim Ausweichen kann man sich folgender Bewegungsarten bedienen:
+Beim Ausweichen kann man sich folgender Bewegungsarten bedienen:
 
-* nur mit dem Oberkörper, der aufrecht verbleibt oder der gebeugt wird
-* drehung
-* Schritt in die ausweichrichtung - Gleitschritt oder Übersetzschritt
-* beifußige Sprung in die ausweichrichtung = federn
+* nur mit dem Oberkörper, der aufrecht bleibt oder gebeugt wird
+* Drehung
+* Schritt in die Ausweichrichtung: Gleitschritt oder Übersetzschritt
+* beidfüßiger Sprung in die Ausweichrichtung = Federn
 
-schau dir die Liste noch einmal an überlege dir Komma warum diese ausweicharten genau dieser Reihenfolge aufgeführt sind und nicht in einer anderen.
+Schau dir die Liste noch einmal an und überlege dir, warum diese Ausweicharten genau in dieser Reihenfolge aufgeführt sind und nicht in einer anderen.
 
-## ausweichen nach hinten
+## Ausweichen nach hinten
 
-nach hinten auszuweichen ist die einfachste und natürliche Art sich vor Gefahr zu schützen. durch Umdrehen ermöglicht sich dann auch die Flucht.
+Nach hinten auszuweichen ist die einfachste und natürlichste Art, sich vor Gefahr zu schützen. Durch Umdrehen ermöglicht sich dann auch die Flucht.
 
-befindest du dich in einem Ring, so ist der Raum natürlich begrenzt. das heißt du kannst nicht ewig nach hinten ausweichen. es ist eine Notlösung, die dich schützt. aber keine nachhaltige Strategie
+Befindest du dich in einem Ring, ist der Raum natürlich begrenzt. Das heißt, du kannst nicht ewig nach hinten ausweichen. Es ist eine Notlösung, die dich schützt, aber keine nachhaltige Strategie.
 
-Nachteil ist, dass man dann zumeist ein so großen Abstand hat, dass ein eigener Angriff nicht möglich ist. außerdem wird der Gegner im Kampf nachsetzen . das heißt dann reicht mal wieder aus und es entsteht eine Art rückwärtsflucht.
+Nachteil ist, dass man dann zumeist einen so großen Abstand hat, dass ein eigener Angriff nicht möglich ist. Außerdem wird der Gegner im Kampf nachsetzen. Das heißt, dann weicht man wieder aus, und es entsteht eine Art Rückwärtsflucht.
 
-Hintergrund ist der , dass man in diesem Moment in der angriffslinie des Gegners bleibt . der Gegner hat einen Plan der in seiner angriffslinie liegt und den kann er ungehindert weiter verfolgen . dadurch unterstützt man du den Gegner dabei , dass man selbst unter Druck gesetzt wird man kann
+Hintergrund ist, dass man in diesem Moment in der Angriffslinie des Gegners bleibt. Der Gegner hat einen Plan, der in seiner Angriffslinie liegt, und den kann er ungehindert weiterverfolgen. Dadurch unterstützt man den Gegner dabei, einen selbst unter Druck zu setzen.
 
-dieses Phänomen auch dafür nutzen dass man den Gegner quasi lockt / pullt . das heisst du gibst dich absichtlich passiv  und im richtigen Moment eine Technik ausführt, in der der Gegner in seine Vorwärtsbewegung komplett reinrennt. z.B einen backgrounders Kick nach einem kleinen Schrittchen zur Seite
+Man kann dieses Phänomen aber auch dafür nutzen, den Gegner quasi zu locken („pullen“). Das heißt, du gibst dich absichtlich passiv und führst im richtigen Moment eine Technik aus, in die der Gegner mit seiner Vorwärtsbewegung komplett hineinrennt, z. B. einen Back-Roundhouse-Kick nach einem kleinen Schrittchen zur Seite.
 
-mit anderen Worten: bewusst kannst du den Gegner locken, um eine Kontertechnik vorzubereiten, wie dieses Beispiel dir Zeit
+Mit anderen Worten: Du kannst den Gegner bewusst locken, um eine Kontertechnik vorzubereiten, wie dieses Beispiel zeigt:
 
-* du wartet bis der Gegner eine führHand bringt
-* du machst einen beidseitigen feder-Sprung zurück
-* springe der zurückgezogenen Führhand direkt hinterher und ...
-* bringe gleichzeitig einen eigenen Angriff, z. b. mit der Schlaghand auf der innenbahn
+* Du wartest, bis der Gegner eine Führhand bringt.
+* Du machst einen beidbeinigen Federsprung zurück.
+* Spring der zurückgezogenen Führhand direkt hinterher und …
+* bring gleichzeitig einen eigenen Angriff, z. B. mit der Schlaghand auf der Innenbahn.
 
-dadurch hast du einen sehr schnellen distanzwechsel, weichst der führHand aus und kann danach direkt deine eigenen Techniken bringen
+Dadurch hast du einen sehr schnellen Distanzwechsel, weichst der Führhand aus und kannst danach direkt deine eigenen Techniken bringen.
 
-**übung**
+**Übung**
 
-stehe in Kampfstellung
+Steh in Kampfstellung.
 
-* oberkörper: weiche 5x nach hinten aus, nur mit dem Oberkörper
-* mini schritt: weiche 5x nach hinten aus, mach einen Mini Schritt mit deinem hinteren Bein nach hinten und stoße dich dann wieder nach vorne ab
-* gleitschritt nach hinten, 5x, und zurück un ausgangsposition
-* springe beidseitig zurück und wieder rein
-* mache einen Doppelsprung zurück, 5x,  und springe wieder an deine Ausgangsposition
-* mache das gleiche mit dem auslagenwechsel
+* **Oberkörper:** Weiche 5 × nur mit dem Oberkörper nach hinten aus.
+* **Mini-Schritt:** Weiche 5 × nach hinten aus, mach einen Mini-Schritt mit deinem hinteren Bein nach hinten und stoß dich dann wieder nach vorne ab.
+* **Gleitschritt** nach hinten, 5 ×, und zurück in die Ausgangsposition.
+* Spring beidbeinig zurück und wieder rein.
+* Mach 5 × einen Doppelsprung zurück und spring wieder an deine Ausgangsposition.
+* Mach das Gleiche mit Auslagenwechsel.
 
-bestimme die Distanz des Schrittes oder des Sprungs so genau wie möglich. nimm dir z.B vor dass du eine matte zurückspringst und wieder hinein Punkt fordere Dich,. fordere Dich, halte den Abstand bewusst groß. später im Kampf wird er sich wahrscheinlich vehement verkleinern. die richtige Distanz zu finden ist ein bisschen eine Gratwanderung bestimme die Distanz so dass du sie noch schnell springen kannst, steigere Dich allmählich
+Bestimme die Distanz des Schrittes oder des Sprungs so genau wie möglich. Nimm dir z. B. vor, eine Matte zurückzuspringen und wieder hinein. Fordere dich, halte den Abstand bewusst groß. Später im Kampf wird er sich wahrscheinlich vehement verkleinern. Die richtige Distanz zu finden ist ein bisschen eine Gratwanderung. Bestimme die Distanz so, dass du sie noch schnell springen kannst, und steigere dich allmählich.
 
 ## Ausweichen zur Seite
 
-Ausweichbewegung zur Seite sind:
+Ausweichbewegungen zur Seite sind:
 
-* Gleitschritt mit vorderen Fuß nach außen gegebenenfalls danach Hüfte zum Gegner drehen
-* übersetzSchritt mit hinterem Fuß nach außen gegebenenfalls danach Hüfte zum Gegner
-* 90°-Drehung auf vorderen Fuß nach vorne 90°-Drehung nach hinten auf hinteren Fuß
-* beidseitiges springen nach  nach links oder rechts = "raus hoppeln"
+* Gleitschritt mit dem vorderen Fuß nach außen, gegebenenfalls danach die Hüfte zum Gegner drehen
+* Übersetzschritt mit dem hinteren Fuß nach außen, gegebenenfalls danach die Hüfte zum Gegner drehen
+* 90°-Drehung auf dem vorderen Fuß nach vorne bzw. 90°-Drehung auf dem hinteren Fuß nach hinten
+* beidbeiniges Springen nach links oder rechts = „raushoppeln“
 
-an diese grundlegende Ausweichbewegung können weitere Bewegungen angeschlossen werden, zumeist ein oder zwei. z.B das erneute Ausrichten der eigenen Position, der Kampfstellung in Richtung zum Gegner.
+An diese grundlegenden Ausweichbewegungen können weitere Bewegungen angeschlossen werden, zumeist eine oder zwei, z. B. das erneute Ausrichten der eigenen Position bzw. der Kampfstellung zum Gegner.
 
-betrachten wir noch kurz, wozu dies führt. der Gegner hat eine Angriffslinie . aus dieser bewegen wir uns hinaus, und behalten dabei eine schlagfähige Distanz ein . das heißt:
+Betrachten wir noch kurz, wozu das führt. Der Gegner hat eine Angriffslinie. Aus dieser bewegen wir uns hinaus und behalten dabei eine schlagfähige Distanz bei. Das heißt:
 
-du bist danach in der noblen Position, dass du eine oder mehrere Techniken (hatte nie, Wurf) setzen kannst. der Gegner hingegen musste dich erstmal suchen.
+Du bist danach in der noblen Position, eine oder mehrere Techniken (Atemi, Wurf) setzen zu können. Der Gegner hingegen muss dich erst mal suchen.
 
-Tipp: erfahrenen Gegnern wird es leicht fallen, dir zu folgen
+Tipp: Erfahrenen Gegnern wird es leichtfallen, dir zu folgen.
 
-* **Kombination von Ausweichbewegungen** kombiniere daher Ausweichbewegungen einfach miteinander . so erreichst du einen größeren Winkel auf die der Gegner nicht sofort eingestellt ist.
-* **blenden des gegners**:  wenn du mit dafür Hand gleichzeitig blendest, wird der Gegner der nicht sofort folgen können, weil er abgelenkt wird
+* **Kombination von Ausweichbewegungen:** Kombiniere daher Ausweichbewegungen einfach miteinander. So erreichst du einen größeren Winkel, auf den der Gegner nicht sofort eingestellt ist.
+* **Blenden des Gegners:** Wenn du gleichzeitig mit der Führhand blendest, wird der Gegner dir nicht sofort folgen können, weil er abgelenkt ist.
 
-**beachte die Ausrichtung der Kampfstellung des Gegners**
+**Beachte die Ausrichtung der Kampfstellung des Gegners**
 
-weiterhin zu bedenken ist die Tatsache, dass der Gegner selbst eine Kampfstellung hat. das heißt ein Bein steht vorne, die starke Hand ist hinten ein Bein steht vorne, die starke Hand ist hinten.
+Weiterhin ist zu bedenken, dass der Gegner selbst eine Kampfstellung hat. Das heißt, ein Bein steht vorne, die starke Hand ist hinten.
 
-es bietet sich an in Richtung der Führhand nach außen auszuweichen. dann läufst du dem Gegner in den toten Winkel hinein. mit der führHand wird es ihm schwerer fallen dich zu treffen. und mit der Schlaghand wird es ihm unmöglich sein dich zu treffen Punkt zuvor müsste er sich drehen
+Es bietet sich an, in Richtung seiner Führhand nach außen auszuweichen. Dann läufst du dem Gegner in den toten Winkel hinein. Mit der Führhand wird es ihm schwerer fallen, dich zu treffen. Und mit der Schlaghand wird es ihm unmöglich sein, dich zu treffen. Vorher müsste er sich drehen.
 
-andersrum formuliert: wenn du in Richtung seiner Schlaghand ausweichst, läufst du in seinen Fokus hinein . er kann Dich dadurch leitet leichter treffen mit Schlaghand und dem hinteren Bein hinein
+Andersherum formuliert: Wenn du in Richtung seiner Schlaghand ausweichst, läufst du in seinen Fokus hinein. Er kann dich dadurch leichter mit der Schlaghand und dem hinteren Bein treffen.
 
-das Ausweichen in Richtung dafür Hand nach außen ist eine Daumenregel. es kann durchaus sinnvoll sein auch mal in die andere Richtung zu laufen. grundsätzlich solltest du dich dieses Phänomens bewusst sein und es berücksichtigen im Sparring und im Kopf
+Das Ausweichen in Richtung seiner Führhand nach außen ist eine Daumenregel. Es kann durchaus sinnvoll sein, auch mal in die andere Richtung zu laufen. Grundsätzlich solltest du dir dieses Phänomens bewusst sein und es im Sparring und im Kopf berücksichtigen.
 
-## meiden
+## Meiden
 
-biegt sich der Oberkörper links oder rechts zur Seite ab. dadurch ist es möglich, einen geraden Schlag zu vermeiden.
+Beim Meiden biegt sich der Oberkörper nach links oder rechts zur Seite. Dadurch ist es möglich, einem geraden Schlag auszuweichen.
 
-führe diese Bewegung schnell und locker aus. dabei darauf, dass deine Deckung immer gewährleistet ist. der Blick richtet sich dabei immer zum Gegner, das ist meist nach vorne, kann aber auch mal zur Seite sein, je nachdem wohin sich der Gegner hinbewegt (hat)
+Führe diese Bewegung schnell und locker aus. Achte dabei darauf, dass deine Deckung immer gewährleistet ist. Der Blick richtet sich dabei immer zum Gegner. Das ist meist nach vorne, kann aber auch mal zur Seite sein, je nachdem, wohin sich der Gegner bewegt (hat).
 
-## ducken, slipline
+## Ducken, Slipline
 
-beim ducken, drückt man sich gerade ab . dabei werden die beine kurz eingeknickt danach schießt man wieder nach oben. es findet keine seitliche Bewegung statt. dadurch vermeidet man den Schlag, der einen genau an diesem Punkt treffen würde und taucht hinter dem Schlag wieder auf
+Beim Ducken geht man gerade nach unten. Dabei werden die Beine kurz eingeknickt, danach schießt man wieder nach oben. Es findet keine seitliche Bewegung statt. Dadurch vermeidet man den Schlag, der einen genau an diesem Punkt treffen würde, und taucht hinter dem Schlag wieder auf.
 
-## tauchen
+## Tauchen
 
-man taucht unter dem Schlag durch mit einer u-bewegung, als einer seitlichen Bewegung Punkt zuerst geht man nach unten während der Schlag über einen hinweg fährt, gegen den Schlag und taucht auf der anderen Seite des Schlages wieder auf. diese Verteidigung wird gegen Haken eingesetzt. wie alle anderen verteidigungsbewegungen eignet sie sich aber auch einfach zum beschäftigen des Gegners und zum erschweren dessen Angriffs
+Man taucht mit einer U-Bewegung unter dem Schlag durch, also mit einer seitlichen Bewegung. Zuerst geht man nach unten, während der Schlag über einen hinwegfährt, bewegt sich gegen die Schlagrichtung und taucht auf der anderen Seite des Schlages wieder auf. Diese Verteidigung wird gegen Haken eingesetzt. Wie alle anderen Verteidigungsbewegungen eignet sie sich aber auch einfach dazu, den Gegner zu beschäftigen und seinen Angriff zu erschweren.
 
-## dreieckstauchen
+## Dreieckstauchen
 
-das dreieckstauchen ist eine Variante des tauchen. statt eine Runde UBE wegen zu machen, wird daraus eine eher eckige Bewegung nach schräg links unten dann bewegt man sich nach rechts und geht wieder schräg Links nach oben
+Das Dreieckstauchen ist eine Variante des Tauchens. Statt einer runden U-Bewegung macht man eine eher eckige Bewegung: nach schräg links unten, dann nach rechts und wieder schräg links nach oben.
 
-dies ist eine sehr effektive Art der Bewegung, denn die Eckigkeit irritiert den Gegner zusätzlich Punkt es ist keine schöne biologische Bewegung, sondern eine mathematische. unbedingt als Variante zu empfehlen
+Das ist eine sehr effektive Art der Bewegung, denn die Eckigkeit irritiert den Gegner zusätzlich. Es ist keine schöne biologische Bewegung, sondern eine mathematische. Unbedingt als Variante zu empfehlen.
 
-**positionswechsel**
+**Positionswechsel**
 
-## schritt
+## Schritt
 
-auch durch einen ganz normalen Schritt kann man natürlich seine Position verändern die obigen ausweicharten kannst du also auch durch einen Gleitschritt unterstützen. dabei bewegt sich der richtungsfuß zuerst danach folgt das andere Bein.
+Auch durch einen ganz normalen Schritt kann man natürlich seine Position verändern. Die obigen Ausweicharten kannst du also auch durch einen Gleitschritt unterstützen. Dabei bewegt sich der Fuß auf der Seite der Bewegungsrichtung zuerst, danach folgt das andere Bein.
 
-eine Variante ist der übersatzschritt, also ein Hund normaler Schritt vom vorderen Bein das nach hinten geführt wird. diese Bewegungsweise ist nicht ganz stabil, aber sie ist natürlich weshalb dein Körper sie auch schnell machen
+Eine Variante ist der Übersetzschritt, also ein ganz normaler Schritt, bei dem das vordere Bein nach hinten geführt wird. Diese Bewegungsweise ist nicht ganz stabil, aber sie ist natürlich, weshalb dein Körper sie auch schnell ausführen kann.
 
-## springen
+## Springen
 
-Bewegungen können bei gleichbleibenden stand und nur mit dem Oberkörper ausgeführt werden.
+Ausweichbewegungen können bei gleichbleibendem Stand nur mit dem Oberkörper ausgeführt werden.
 
-man kann sie aber auch springend ausführen und gleichzeitig einen Ortswechsel machen. damit verwendet sich  Winkel und  Distanz für den Gegner
+Man kann sie aber auch springend ausführen und gleichzeitig einen Ortswechsel machen. Damit verändern sich Winkel und Distanz für den Gegner.
 
-durch den Ortswechsel wird der Gegner irritiert und du erhältst die Möglichkeit, eine nicht parierbare Angriff zu setzen.
+Durch den Ortswechsel wird der Gegner irritiert, und du erhältst die Möglichkeit, einen nicht parierbaren Angriff zu setzen.
 
-der Gegner wird sich natürlich mitdrehen und versuchen sich dir zuzuwenden. das ist nur natürlich und selbstverständlich. gegebenenfalls füge eine weitere Ausweichbewegung hinzu
+Der Gegner wird sich natürlich mitdrehen und versuchen, sich dir zuzuwenden. Das ist ganz natürlich und selbstverständlich. Füge gegebenenfalls eine weitere Ausweichbewegung hinzu.
 
 ## T-Schritt
 
-der T-Schritt ist eine Verbindung von Schritte rückwärts und einer Seitwärtsbewegung, sei es nach rechts oder nach links. die Seitwärtsbewegung mit dem T-schritt bewegst du dich aus der Angriffslinie des Gegners raus. der muss darauf hin seine Pläne umstrukturieren und dir folgen. dies verschafft dir einen Vorteil und die gegen einen Nachteil
+Der T-Schritt ist eine Verbindung aus einem Schritt rückwärts und einer Seitwärtsbewegung, sei es nach rechts oder nach links. Mit der Seitwärtsbewegung des T-Schritts bewegst du dich aus der Angriffslinie des Gegners heraus. Er muss daraufhin seine Pläne umstrukturieren und dir folgen. Das verschafft dir einen Vorteil und ihm einen Nachteil.
 
-## drehungen
+## Drehungen
 
-Drehungen werden immer auf einem Fuß als Achse ausgefüllt dies kann der vordere oder der hintere Fuß sein. wenn du dir dies vergegenwärtigst so wird es sicherlich gleich auffallen, dass mit einer kleinen 90° Drehung, du nicht nur eine Drehung vollführst, sondern dass du gleichzeitig aus der Angriffslinie des Angreifers herausdrehst.
+Drehungen werden immer auf einem Fuß als Achse ausgeführt. Das kann der vordere oder der hintere Fuß sein. Wenn du dir das vergegenwärtigst, wird dir sicherlich gleich auffallen, dass du mit einer kleinen 90°-Drehung nicht nur eine Drehung vollführst, sondern dich gleichzeitig aus der Angriffslinie des Angreifers herausdrehst.
 
-bei einer Drehung verändert sich ebenfalls der Winkel und deine Position massiv. durch eine Drehung erarbeitest du dir also neue Angriffsmöglichkeiten. da eine Drehung eben auch dazu führt, dass du aus der angreiferlinie heraus kommst, sag ich es wieder für eine Irritation des Gegners.
+Bei einer Drehung verändern sich ebenfalls dein Winkel und deine Position massiv. Durch eine Drehung erarbeitest du dir also neue Angriffsmöglichkeiten. Da eine Drehung eben auch dazu führt, dass du aus der Angriffslinie herauskommst, sorgt sie wieder für eine Irritation des Gegners.
 
-jede Irritation führt dazu, dass der Gegner sich an die neue Situation anpassen muss. der Angriff des Gegners verzögert sich dadurch und du hast nun mehr Möglichkeiten und kannst auch schneller eingreifen, weil du diese Positionsveränderung selbst geplant hast und natürlich auch Dich darauf vorbereitet hast
+Jede Irritation führt dazu, dass sich der Gegner an die neue Situation anpassen muss. Sein Angriff verzögert sich dadurch, und du hast nun mehr Möglichkeiten. Du kannst auch schneller eingreifen, weil du diese Positionsveränderung selbst geplant und dich natürlich auch darauf vorbereitet hast.
 
-**stopp-techniken**
+**Stopptechniken**
 
-## stoppfussstoss
+## Stoppfußstoß
 
-der stofffußstoß ist gerade Fußstoß nach vorne. dieser den primär dazu den Gegner zurückzustoßen. so wird eine Distanz zwischen sich und den Gegner erzwungen. voraussetzung dafür ist ein guter Stand (sonst stößt du dich selbst nach hinten weg)
+Der Stoppfußstoß ist ein gerader Fußstoß nach vorne. Er dient primär dazu, den Gegner zurückzustoßen. So wird eine Distanz zwischen dir und dem Gegner erzwungen. Voraussetzung dafür ist ein guter Stand (sonst stößt du dich selbst nach hinten weg).
 
-Konkretisierung zu gerade gerichteter Fußstoß: damit ist sowohl der gerade Fußstoß gemeint als auch der Sidekick. auch hier wird die Kraft gerade ausgeführt. denn Zeit geht kannst du vor allem aus der seitlichen Kampfstellung her als stockfußstoß verwenden Punkt den frontalen er aus der frontalenstellung
+Konkretisierung zu „gerade gerichteter Fußstoß“: Damit ist sowohl der gerade Fußstoß gemeint als auch der Sidekick. Auch hier wird die Kraft gerade ausgeführt. Den Sidekick kannst du vor allem aus der seitlichen Kampfstellung heraus als Stoppfußstoß verwenden, den frontalen eher aus der frontalen Stellung.
 
-diese Technik ist für folgendes gedacht: der Gegner befindet sich in einer Vorwärtsbewegung, oft in Kombination mit einer artemi-technik, also er schlägt oder versucht einen dritt anzusetzen. der stofffußstoß stoppt die Vorwärtsbewegung des Gegners abrupt und unterbricht damit dessen Angriff.
+Diese Technik ist für Folgendes gedacht: Der Gegner befindet sich in einer Vorwärtsbewegung, oft in Kombination mit einer Atemi-Technik, er schlägt also oder versucht, einen Tritt anzusetzen. Der Stoppfußstoß stoppt die Vorwärtsbewegung des Gegners abrupt und unterbricht damit seinen Angriff.
 
-## schubsen
+## Schubsen
 
-ein schubsen am Brustkorb des gegners, unterhalb des Schlüsselbeins. dort ist der Brustkorb fest. dadurch kannst du den Gegner von dir weg bewegen.
+Ein Schubsen am Brustkorb des Gegners, unterhalb des Schlüsselbeins. Dort ist der Brustkorb fest. Dadurch kannst du den Gegner von dir wegbewegen.
 
-im clinch ergibt diese Technik ebenfalls Sinn. auch hier wird der Gegner nach dem Clinch einfach weggestoßen. auch wenn du Boxhandschuhe trägst, kannst du den Gegner von dir wegstoßen. durch das schubsen ergibt sich eine Erhöhung der Distanz und du kannst danach zum Beispiel
+Auch im Clinch ergibt diese Technik Sinn. Auch hier wird der Gegner nach dem Clinch einfach weggestoßen. Auch wenn du Boxhandschuhe trägst, kannst du den Gegner von dir wegstoßen. Durch das Schubsen vergrößert sich die Distanz, und du kannst danach zum Beispiel:
 
 * mit Schlägen nachsetzen
-* ein oder mehrere Kicks bringen
-* eine Auswahl ich Bewegung nach links oder rechts ausführen und von dort aus angreifen
+* einen oder mehrere Kicks bringen
+* eine Ausweichbewegung nach links oder rechts ausführen und von dort aus angreifen
 
-nach einem Team oder um sich gerade aus einer anderen sehr engen Positionierung zu befreien, da kannst du ebenfalls das schubsen einsetzen. du kannst z.B den Gegner an den Schultern fassen und den anderen wegschubsen bzw dich selbst wegschieben . so generierst du kontrollierte Distanz. das schubsen ermöglicht dir auch das positionieren des Gegners in eine für dich vorteilhaftere Position, die dir z.B den kommenden Angriff erleichtert
+Nach einem Team [YYYYY] oder um dich aus einer anderen sehr engen Position zu befreien, kannst du ebenfalls das Schubsen einsetzen. Du kannst z. B. den Gegner an den Schultern fassen und ihn wegschubsen bzw. dich selbst wegschieben. So erzeugst du kontrolliert Distanz. Das Schubsen ermöglicht dir auch, den Gegner in eine für dich vorteilhaftere Position zu bringen, die dir z. B. den kommenden Angriff erleichtert.
 
-**blöcke und fegen**
+**Blöcke und Fegen**
 
-## block, passiv
+## Block, passiv
 
-passivblöcke zeichnen sich dadurch aus dass sie nur eine Art Schutzrahmen erzeugen es wird keine Bewegung entgegen eines bestimmten Angriffs ausgeführt sondern nur ein Schutz aufgebaut. entsprechend ist ein passiver Block in der Regel eine minimale Bewegung die einen Schutzrahmen aufbaut
+Passive Blöcke zeichnen sich dadurch aus, dass sie nur eine Art Schutzrahmen erzeugen. Es wird keine Bewegung gegen einen bestimmten Angriff ausgeführt, sondern nur ein Schutz aufgebaut. Entsprechend ist ein passiver Block in der Regel eine minimale Bewegung, die einen Schutzrahmen aufbaut.
 
-der passive Block ist die technische Weiterentwicklung der natürlichen Abwehrreaktion die bei einem Angriff erfolgt: kleine werden und irgendetwas zwischen sich und die Gefahr bringen
+Der passive Block ist die technische Weiterentwicklung der natürlichen Abwehrreaktion, die bei einem Angriff erfolgt: klein werden und irgendetwas zwischen sich und die Gefahr bringen.
 
-bei einem nahekommenden Angriff wird der Kopf leicht von der Gefahr abgewandt und der Arm zum Schutz nach oben genommen die Handfläche liegt dabei auf dem Hinterhaupt, der Ellenbogen zeigt fast nach vorne.
+Bei einem nahenden Angriff wird der Kopf leicht von der Gefahr abgewandt und der Arm zum Schutz nach oben genommen. Die Handfläche liegt dabei auf dem Hinterhaupt, der Ellenbogen zeigt fast nach vorne.
 
-damit schützt dieser Block den Kopf von der Seite. da passive Block eignet sich vor allem zur Abwehr eines zur Seite geführten Hakens, kann aber auch entsprechend abgewandelt werden, um einen frontalen Schlag abzuwehren
+Damit schützt dieser Block den Kopf von der Seite. Der passive Block eignet sich vor allem zur Abwehr eines zur Seite geführten Hakens, kann aber auch entsprechend abgewandelt werden, um einen frontalen Schlag abzuwehren.
 
-der passive Block ist die technische Verfeinerung der natürlichen Abwehrbewegung des Menschen
+Der passive Block ist die technische Verfeinerung der natürlichen Abwehrbewegung des Menschen.
 
-**übungen solo**
+**Übungen solo**
 
-**übungen partner**
+**Übungen Partner**
 
-**sparringsaufgabe**
+**Sparringsaufgabe**
 
-## helmchen (sv)
+## Helmchen (SV)
 
-eine Variante des passiven Blockes ist das Helmchen bzw das bewegte helmchen/sich durch die Haare fahren. vor allem in der Selbstverteidigung ist diese Block sinnvoll denn er schützt den Schädel vor Angriffen aus vielen verschiedenen Richtungen
+Eine Variante des passiven Blockes ist das Helmchen bzw. das bewegte Helmchen („sich durch die Haare fahren“). Vor allem in der Selbstverteidigung ist dieser Block sinnvoll, denn er schützt den Schädel vor Angriffen aus vielen verschiedenen Richtungen.
 
-ein Helmchen erhältst du, wenn du deine Arme um deinen Kopf herumfaltest. dabei lässt
+Ein Helmchen erhältst du, wenn du deine Arme um deinen Kopf herumfaltest. Dabei:
 
-* der rechten Ellenbogen zeigt nach vorne zeigwn lässt.  der ellenbogen befindet sich vor der Nase . der Unterarm wird auf dem Schädeldach abgelegt der die Handfläche greift auf Schädel Hinterhaupt. damit bilden Ellenbogen und Unterarm eine Art Überrollbügel bei einem Auto
-* die linke Hand greift dicht unterhalb des rechten Oberarms auf die rechte Schulter. der linke Ellenbogen zeigt ebenfalls nach vorne, die linke Schulter wird hochgehoben, um die Seite zu schützen.
+* zeigt der rechte Ellenbogen nach vorne. Der Ellenbogen befindet sich vor der Nase. Der Unterarm wird auf dem Schädeldach abgelegt, die Handfläche greift auf das Hinterhaupt. Damit bilden Ellenbogen und Unterarm eine Art Überrollbügel wie bei einem Auto.
+* greift die linke Hand dicht unterhalb des rechten Oberarms auf die rechte Schulter. Der linke Ellenbogen zeigt ebenfalls nach vorne, die linke Schulter wird hochgezogen, um die Seite zu schützen.
 
-platziere die Arme so, das möglichst viel von deinem Schädel unter diesem Helmchen sitzt und auch die Seiten deines Kopfes geschützt sind. achte darauf, dass du genügend Platz hast damit du auch etwas siehst. du solltest jetzt eigentlich den rechten Unterarm mit dich haben, so dass du mit den Augen links und rechts daran vorbeischauen kannst
+Platziere die Arme so, dass möglichst viel von deinem Schädel unter diesem Helmchen sitzt und auch die Seiten deines Kopfes geschützt sind. Achte darauf, dass du genügend Platz hast, damit du auch etwas siehst. Du solltest jetzt den rechten Unterarm vor dir haben, sodass du mit den Augen links und rechts daran vorbeischauen kannst.
 
-das helmchen schützt sehr gut gegen Angriffe von vorne und oben. wenn der Gegner auf die Idee kommt, aber Katze zu machen oder Knie, musst Du entsprechend anpassen.
+Das Helmchen schützt sehr gut gegen Angriffe von vorne und oben. Wenn der Gegner aber auf die Idee kommt, Uppercuts zu machen oder Knie, musst du entsprechend anpassen.
 
-## doppelblock
+## Doppelblock
 
-ein Doppelblock erreichst du, indem du vor deinem Kopf beide Unterarme zusammenführst. die Ellenbogen berühren sich und die Hände werden auf der Stirn abgelegt.
+Einen Doppelblock erreichst du, indem du vor deinem Kopf beide Unterarme zusammenführst. Die Ellenbogen berühren sich, und die Hände werden auf der Stirn abgelegt.
 
-mini-hinweis: trägst du Boxhandschuhe, lege die Fäuste Knöchel auf der Stirn ab. durch die Polsterung werden eventuelle Verletzung gemildert. trägst du keine Handschuhe, so lege die Handfläche auf der Stirn ab. sollte Dich dann jemand schlagen, schlagen Dich nicht deine eigenen Knöchel
+Mini-Hinweis: Trägst du Boxhandschuhe, lege die Knöchel der Fäuste auf der Stirn ab. Durch die Polsterung werden eventuelle Verletzungen gemildert. Trägst du keine Handschuhe, lege die Handflächen auf der Stirn ab. Sollte dich dann jemand schlagen, schlagen dich nicht deine eigenen Knöchel.
 
-die doppeldecken ist eine Deckung, die dir hilft, schnell gesichert zu sein. sie ist aber keine ideale Position. die wuchtigen Handschuhe verhindern eine ideale Sicht auf den Gegner . daher trainiere auch, wieder bis dann zum Gegner aufzubauen Punkt z.B kannst du folgendes machen
+Die Doppeldeckung ist eine Deckung, mit der du schnell gesichert bist. Sie ist aber keine ideale Position. Die wuchtigen Handschuhe verhindern eine ideale Sicht auf den Gegner. Trainiere daher auch, wieder Distanz zum Gegner aufzubauen. Z. B. kannst du Folgendes machen:
 
-* entschiedenen Schritt nach hinten dabei schlägst du mir dafür Hand nach vorne und setzt danach die Schlaghand
-* entschieden Schritt zur Seite und setzt dabei ebenfalls eine führt schlaghandkombination
-* das Anziehen des Gegners um ihn dann weg zu schubsen während du zur Seite weg gehst
+* entschiedener Schritt nach hinten, dabei schlägst du mit der Führhand nach vorne und setzt danach die Schlaghand
+* entschiedener Schritt zur Seite, dabei setzt du ebenfalls eine Führhand-Schlaghand-Kombination
+* den Gegner heranziehen, um ihn dann wegzuschubsen, während du zur Seite weggehst
 
-## haare richten (sv)
+## Haare richten (SV)
 
-dies ist eine Helmchen Variante. der Helm ist statisch und sehr nützlich. durch die Statik könnte der Gegner aber verstehen, dass es bestimmte Bereiche deine Schädels gibt dir dennoch erreichen kann. hier hilft das"Haare richten"
+Das ist eine Helmchen-Variante. Das Helmchen ist statisch und sehr nützlich. Durch die Statik könnte der Gegner aber erkennen, dass es bestimmte Bereiche deines Schädels gibt, die er dennoch erreichen kann. Hier hilft das „Haare richten“:
 
-* beim Haare richten fährst du dir mit der rechten Hand von der Stirn ab bis zum Hinterhaupt durch die Haare.
-* danach folgt direkt die linke Hand.
-* der Ellenbogen zeigt dabei immer nach vorne .
+* Beim Haare richten fährst du dir mit der rechten Hand von der Stirn bis zum Hinterhaupt durch die Haare.
+* Danach folgt direkt die linke Hand.
+* Der Ellenbogen zeigt dabei immer nach vorne.
 
-das Ergebnis ist eine Art wandelhhelmchen. die Löcher des helmchens durch die der Gegner angreifen kann, verschieben sich ständig. die Wahrscheinlichkeit, dass ein Schlag des Gegners auf einem der Arme hängen bleibt, ist sehr hoch
+Das Ergebnis ist eine Art Wandelhelmchen. Die Löcher des Helmchens, durch die der Gegner angreifen kann, verschieben sich ständig. Die Wahrscheinlichkeit, dass ein Schlag des Gegners an einem der Arme hängen bleibt, ist sehr hoch.
 
-## fegen
+## Fegen
 
-beim Fegen wischt man den Angriff des Gegners ein bisschen zur Seite. dabei berührst du mit der Hand die ankommende Faust oder Unterarm des Partners und führst diesen an deinem Gesicht vorbei.
+Beim Fegen wischt man den Angriff des Gegners ein bisschen zur Seite. Dabei berührst du mit der Hand die ankommende Faust oder den Unterarm des Partners und führst sie an deinem Gesicht vorbei.
 
-Ziel des Gegners ist es z.B dein Gesicht zu treffen. deswegen für diesen Angriff einfach ein bisschen an den Kopf vorbei.
+Ziel des Gegners ist es z. B., dein Gesicht zu treffen. Deshalb führst du diesen Angriff einfach ein bisschen an deinem Kopf vorbei.
 
-**fegezeitpunkt**  deswegen findet nicht direkt vor dem Gesicht statt, das geht nicht. es passiert schon auf halben Wege vor deinem Gesicht. das heißt, eine fegebewegung ist nicht nur eine seitwärtsbefähigung sondern auch eine Vorwärtsbewegung des Armes. man führt den eigenen wegen den Arm nach vorne, um den Angriff des Gegners möglichst früh zu erreichen
+**Fegezeitpunkt:** Das Fegen findet nicht direkt vor dem Gesicht statt, das geht nicht. Es passiert schon auf halbem Weg vor deinem Gesicht. Das heißt, eine Fegebewegung ist nicht nur eine Seitwärtsbewegung, sondern auch eine Vorwärtsbewegung des Armes. Man führt den eigenen Arm nach vorne, um den Angriff des Gegners möglichst früh zu erreichen.
 
-**minimaler fegeweg** achte hierbei auf die Effizienz diese fegebewegung muss vielleicht die angreifende Faust um 7 cm bewegen . nämlich genau an einer Hälfte deines Gesichts vorbei. die Bewegung ist also minimal. es ist also nicht sinnvoll, den Angriff des Partners bis über seine eigene Schulter hinauszuführen. dadurch verschenkst du Zeit. optimal arbeitest du wenn du das angreifende Körperteil nur genau so weit ablenkst wie es erforderlich ist
+**Minimaler Fegeweg:** Achte hierbei auf die Effizienz. Diese Fegebewegung muss die angreifende Faust vielleicht um 7 cm bewegen, nämlich genau an einer Hälfte deines Gesichts vorbei. Die Bewegung ist also minimal. Es ist also nicht sinnvoll, den Angriff des Partners bis über seine eigene Schulter hinauszuführen. Dadurch verschenkst du Zeit. Optimal arbeitest du, wenn du das angreifende Körperteil nur genau so weit ablenkst, wie es erforderlich ist.
 
-**kraftaufwand** der Kraftaufwand beim Fliegen ist minimal. denn der mit viel Kraft kommt der Angriff wird nicht gestoppt, sondern nur weitergeführt. dadurch ist fegen aus Sicht ist krafteinsatzes sehr effizient
+**Kraftaufwand:** Der Kraftaufwand beim Fegen ist minimal. Denn der mit viel Kraft kommende Angriff wird nicht gestoppt, sondern nur weitergeführt. Dadurch ist Fegen aus Sicht des Krafteinsatzes sehr effizient.
 
-**fegerichtung** wie schon oben gesagt: der Angriff des Gegners (z.B die Faust) wird einfach nur minimal nach rechts oder links abgelenkt. der Angriff sollte nicht nach unten geführt werden. indem man die Hand des Gegners nach unten führt öffnet man das angriffsfenster für seinen zweiten Arm. deshalb halte die fegerichtung horizontal so ist der zweite Angriff des Gegners mit der anderen Hand mit der bereits angreifenden Hand blockiert.
+**Fegerichtung:** Wie schon oben gesagt: Der Angriff des Gegners (z. B. die Faust) wird einfach nur minimal nach rechts oder links abgelenkt. Der Angriff sollte nicht nach unten geführt werden. Indem man die Hand des Gegners nach unten führt, öffnet man das Angriffsfenster für seinen zweiten Arm. Halte die Fegerichtung deshalb horizontal. So ist der zweite Angriff des Gegners mit der anderen Hand durch die bereits angreifende Hand blockiert.
 
-## block aktiv
+## Block, aktiv
 
-als blocken bezeichnet man das Abstoppen des feindlichen Angriffs. beispielsweise für der Gegner eine Gerade Schlaghand und du blockst mit der gleichseitigen Hand dagegen.
+Als Blocken bezeichnet man das Abstoppen des feindlichen Angriffs. Beispielsweise führt der Gegner eine gerade Schlaghand aus, und du blockst mit der gleichseitigen Hand dagegen.
 
-erinnere dich: beim Fegen findet eine richtungsablenkung statt hier hast du ein bewegungsstopp .
+Erinnere dich: Beim Fegen findet eine Richtungsablenkung statt, hier hast du einen Bewegungsstopp.
 
-das Blocken muss mit ein bisschen mehr Kraft ausgeführt werden. (es kommt natürlich auch auf die Stärke des Angriffs an. im lockeren Sparring ist ist das blocken leicht.) in ernsthaften kämpfen, kann es etwas anstrengender sein.
+Das Blocken muss mit ein bisschen mehr Kraft ausgeführt werden. (Es kommt natürlich auch auf die Stärke des Angriffs an. Im lockeren Sparring ist das Blocken leicht.) In ernsthaften Kämpfen kann es etwas anstrengender sein.
 
-blocken kannst du z.B anwenden wie folgt
+Blocken kannst du z. B. wie folgt anwenden:
 
-* gerader fauststoss - gleichseitiges blocken bitte offenen Hand von vorne
-* gerade fussstoss - gegenseitiges fegen das gegnerischen Beins nach innen, dabei mit Schritt nach außen
+* gerader Fauststoß – gleichseitiges Blocken mit der offenen Hand von vorne
+* gerader Fußstoß – gegenseitiges Fegen des gegnerischen Beins nach innen, dabei mit Schritt nach außen
 
-## atemi-kombination danach
+## Atemi-Kombination danach
 
-wenn du eine eine erfolgreich eine Verteidigung durchführst, so ist es großartig! gratulation! sei jedes Mal froh wenn dir das gelingt.
+Wenn du erfolgreich eine Verteidigung durchführst, ist das großartig! Gratulation! Sei jedes Mal froh, wenn dir das gelingt.
 
-der nächste Schritt ist es, diese Verteidigungen im Voraus zu planen. kombiniere die Verteidigung mit einer anschließenden artemitechnik. z.B
+Der nächste Schritt ist, diese Verteidigungen im Voraus zu planen. Kombiniere die Verteidigung mit einer anschließenden Atemi-Technik, z. B.:
 
-* jab, punch
-* middle kick etc.
-* lowkick
+* Jab, Punch
+* Middlekick etc.
+* Lowkick
 
-## atemi als block
+## Atemi als Block
 
-anstatt einen direkten Block zu setzen, dass du alternativ auf eine artemikomination schlagen. das hat den Vorteil, dass du ihm gleichzeitig ein Treffer setzen kannst Punkt du wirst also nicht getroffen kriegst gleichzeitig aber einen. wenn du einen Schlag in irgendeiner Weise Paris mit der offenen Hand, oder ob du eine Admin nach vorne machst: beides verhindert, dass die Fäuste des Gegners ihr Ziel finden
+Anstatt einen direkten Block zu setzen, kannst du alternativ auch eine Atemi-Kombination schlagen. Das hat den Vorteil, dass du ihm gleichzeitig einen Treffer setzen kannst. Du wirst also nicht getroffen, setzt gleichzeitig aber selbst einen Treffer. Ob du einen Schlag in irgendeiner Weise mit der offenen Hand parierst oder ob du eine Atemi nach vorne machst: Beides verhindert, dass die Fäuste des Gegners ihr Ziel finden.
 
-## ebgagierterr konzer - u.a. Gegnerfrustration
+## Engagierter Konter – u. a. Gegnerfrustration
 
-um den Gegner zu frustrieren, ist es sinnvoll jedes Mal einen Konter zu schlagen. das Wort Konter meint nichts anderes als Gegenangriff. je zeitnaher der Gegenangriff wird verfolgt, desto eher wird der Gegner aus dem Konzept gebracht.
+Um den Gegner zu frustrieren, ist es sinnvoll, jedes Mal einen Konter zu schlagen. Das Wort Konter meint nichts anderes als Gegenangriff. Je zeitnaher der Gegenangriff erfolgt, desto eher wird der Gegner aus dem Konzept gebracht.
 
-du kannst das auch auf die Spitze treiben.
+Du kannst das auch auf die Spitze treiben:
 
-* du wählst eine Kombination, die dir sehr leicht fällt das ist deine kontokombination. es kann eine ganz einfache Kombination sein, z.B Jeff Punch Lowkick.
-* jedes Mal wenn der Gegner auch nur zuckt und auch nur denkt anzureifen, bringst du diese Kombination, mit voller Härte.
+* Du wählst eine Kombination, die dir sehr leichtfällt. Das ist deine Konterkombination. Es kann eine ganz einfache Kombination sein, z. B. Jab, Punch, Lowkick.
+* Jedes Mal, wenn der Gegner auch nur zuckt und auch nur daran denkt anzugreifen, bringst du diese Kombination mit voller Härte.
 
-im Gehirn des Gegners wird dann sein eigener Angriff mit Schmerzen assoziiert. in der Folge wird dazu Grübeln anfangen: "will ich jetzt wirklich diese Person angreifen denn jedes mal an wenn ich angreife kriege ich Schmerzen."
+Im Gehirn des Gegners wird dann sein eigener Angriff mit Schmerzen assoziiert. In der Folge wird er anfangen zu grübeln: „Will ich jetzt wirklich diese Person angreifen? Denn jedes Mal, wenn ich angreife, kriege ich Schmerzen.“
 
-dadurch lebt der Gegner in permanente Angst, und diese Angst und Vorsicht bringt mit sich, dass er anfangen zu zögern. das heißt es bringt dir ein zeitverteil.
+Dadurch lebt der Gegner in permanenter Angst, und diese Angst und Vorsicht bringen mit sich, dass er anfängt zu zögern. Das heißt, es bringt dir einen Zeitvorteil.
 
-das mit dem Schmerzen ist natürlich relativ. time Sparring trotzdem entsprechend vorsichtig. ihr seid Partner keine Gegner.
+Das mit den Schmerzen ist natürlich relativ. Im Sparring trotzdem entsprechend vorsichtig sein. Ihr seid Partner, keine Gegner.
 
-## schattenboxen
+## Schattenboxen
 
-wenn du ausweichen solo, also alleine trainierst (samdsack, Schattenboxen) und Verteidigung, würde ich dir folgendes empfehlen. trainiere mit Bunkai! das heißt
+Wenn du Ausweichen und Verteidigung solo, also allein trainierst (Sandsack, Schattenboxen), würde ich dir Folgendes empfehlen: Trainiere mit Bunkai! Das heißt:
 
-* stelle dir den Gegner vor
-* welchen Angriff er genau bringt.
-* mache dann die passende Abwehr genau für diesen Angriff.
-* wiederhole dies OFT für denselben Angriff
+* Stell dir den Gegner vor
+* und welchen Angriff er genau bringt.
+* Mach dann die passende Abwehr genau für diesen Angriff.
+* Wiederhole das OFT für denselben Angriff.
 
-was dir die Vorstellung erleichtert, dass ein Gegner da ist, ist ein Gegenstand den du z.B auf den Boden legst oder ein Möbelstück. ein Stuhl im Raum repräsentiert den Stand des Gegners. bewege dich um diesen Stuhl herum.
+Was dir die Vorstellung erleichtert, dass ein Gegner da ist, ist ein Gegenstand, den du z. B. auf den Boden legst, oder ein Möbelstück. Ein Stuhl im Raum repräsentiert den Stand des Gegners. Bewege dich um diesen Stuhl herum.
 
-so hast dein Gehirn einen 3d-Bezugspunkt im raum, den er mit dem Gegner vermerken kann.
+So hat dein Gehirn einen 3D-Bezugspunkt im Raum, den es mit dem Gegner verknüpfen kann.
 
-**geschichte**: eines warings Partnerin, 30 Jahre jünger, hat mich schlichtweg jedes Mal überrannt. mit ihrer jugendlichen Schlagkraft und Schnelligkeit was sie mir einfach über. und natürlich läuft sie vorwärts schneller als ich rückwärts zurückweichen kann und natürlich läuft sie vorwärts schneller als ich rückwärts zurückweichen kann. also habe ich mir zu diesem Problem gezielt Gedanken gemacht Punkt immer wieder habe ich vor meiner regalecke geübt, dass sie ein geraden Fuß durch nach vorne setzen mit rechts den ich mit rechts pariere nach links ausweiche. immer und immer wieder. im nächsten Sparring hat er genau dieses Verhalten große Probleme bereitet. fehlt mich dann später trotzdem vermöbelt, als meine Kräfte alle waren, aber die anderthalb Minuten wo ich es geschafft habe auszuweichen haben es rausgerissen
-
-
-
-
+**Geschichte:** Eine Sparringspartnerin, 30 Jahre jünger, hat mich schlichtweg jedes Mal überrannt. Mit ihrer jugendlichen Schlagkraft und Schnelligkeit war sie mir einfach überlegen. Und natürlich läuft sie vorwärts schneller, als ich rückwärts zurückweichen kann. Also habe ich mir zu diesem Problem gezielt Gedanken gemacht. Immer wieder habe ich vor meiner Regalecke geübt, dass sie einen geraden Fauststoß mit rechts nach vorne setzt, den ich mit rechts pariere, während ich nach links ausweiche. Immer und immer wieder. Im nächsten Sparring hat ihr genau dieses Verhalten große Probleme bereitet. Sie hat mich dann später trotzdem vermöbelt, als meine Kräfte alle waren, aber die anderthalb Minuten, in denen ich es geschafft habe auszuweichen, haben es rausgerissen.

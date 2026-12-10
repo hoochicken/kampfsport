@@ -58,7 +58,7 @@ Arbeite also nicht an tausend Dingen gleichzeitig. Bleib fokussiert und schleife
 
 Damit du mich ein bisschen kennenlernen kannst, hier ein kleiner Abriss meines Lebens.
 
-Zum Zeitpunkt des Schreibens dieses Buches bin ich 47 Jahre alt. Davon habe ich ungefähr die Hälfte auf der Matte gestanden. Aber alles hat erst ziemlich spät angefangen.
+Zum Zeitpunkt des Schreibens dieses Buches bin ich 47 Jahre alt. Davon habe ich ungefähr die Hälfte auf der Matte verbracht. Aber alles hat erst ziemlich spät angefangen.
 
 Mit etwa zehn Jahren habe ich zunächst zehn Jahre lang Handball gespielt, was mir ein bisschen den Rücken ruiniert hat – wobei ich daran auch selbst nicht ganz unschuldig war.
 
@@ -75,7 +75,7 @@ Wenn ich also einen Sport betreibe, mache ich das nicht auf niedrigem Niveau. Da
 | Uhrzeit | Montag | Dienstag | Mittwoch | Donnerstag | Freitag |
 |---|---|---|---|---|---|
 | 05:30 | Aufstehen | Aufstehen | Aufstehen | Aufstehen | Aufstehen |
-| 05:45-06:30 | Kraftsport / Technik | Kraftsport / Technik | Kraftsport / Technik | Kraftsport / Technik | Kraftsport / Technik |
+| 05:45–06:30 | Kraftsport / Technik | Kraftsport / Technik | Kraftsport / Technik | Kraftsport / Technik | Kraftsport / Technik |
 | 06:30–06:45 | – | – | Joggen zum Bahnhof | Joggen zum Bahnhof | – |
 | 07:45–08:00 | – | – | Joggen zur Arbeit | Joggen zur Arbeit | – |
 | 12:00–13:00 | – | – | Mittagssport (HIIT) | – | – |
@@ -90,7 +90,7 @@ Wenn ich mir das anschaue, ist das gar nicht mal so viel, wie ich gerne machen w
 
 Insbesondere die Trainingseinheit am Morgen ist mir wichtig. Denn oft komme ich den ganzen Tag nicht dazu, irgendetwas zu machen. Da ist meine Devise: **Morgens Sport – dann muss ich mir den Tag über keine Gedanken mehr darüber machen.**
 
-Beruflich habe ich Germanistik und Musikwissenschaft studiert. Danach habe ich als Webentwicklerin angefangen. Und immer noch entwickle Websoftware und Webseiten. Schau ma mal, was die neusten KI-Entwicklungen bringen.
+Beruflich habe ich Germanistik und Musikwissenschaft studiert. Danach habe ich als Webentwicklerin angefangen. Ich entwickle immer noch Websoftware und Webseiten. Schau ma mal, was die neuesten KI-Entwicklungen bringen.
 
 Neben dem Kampfsport gehören Musik (Klavier und Querflöte), Sprachen und Wandern zu meinen großen Hobbys.
 
@@ -100,11 +100,11 @@ Neben dem Kampfsport gehören Musik (Klavier und Querflöte), Sprachen und Wande
 
 Im Kapitel **Selbstverständnis** gehst du zurück zu deinem Schülersein und bewegst dich durch die einzelnen Entwicklungsphasen eines Kampfsportlers oder Kämpfers. Hier werden dir bekannte Perspektiven vertieft und neue Perspektiven aufgezeigt.
 
-Beispielsweise soll dir das Kapitel „Schüler sein“ dabei helfen, dein eigenes Schülersein besser zu verstehen und damit umzugehen. Gleichzeitig schärft es deine Wahrnehmung, wenn du bereits als Trainer tätig bist und neue Schüler hast. Hier findest du deine Gedanken aufgeschrieben und schwarz auf weiß – auch als Bestätigung, dass deine eigenen Theorien und Gedankengänge durchaus zutreffent sind.
+Beispielsweise soll dir das Kapitel „Schüler sein“ dabei helfen, dein eigenes Schülersein besser zu verstehen und damit umzugehen. Gleichzeitig schärft es deine Wahrnehmung, wenn du bereits als Trainer tätig bist und neue Schüler hast. Hier findest du deine Gedanken aufgeschrieben und schwarz auf weiß – auch als Bestätigung, dass deine eigenen Theorien und Gedankengänge durchaus zutreffend sind.
 
 **Selbstoptimierung** bezeichnet die Einstellung, besser werden zu wollen: zum Beispiel höher springen, schneller schlagen, mehr Ausdauer haben oder mental fitter werden. Dieses Kapitel gibt dir viele **Werkzeuge** an die Hand, mit denen du deine Wünsche in konkrete Ziele umformulieren und fokussiert verfolgen kannst.
 
-Ich wünsche dir viel Spass beim Lesen!
+Ich wünsche dir viel Spaß beim Lesen!
 
-Liebe Grüsse
+Liebe Grüße  
 Mareike

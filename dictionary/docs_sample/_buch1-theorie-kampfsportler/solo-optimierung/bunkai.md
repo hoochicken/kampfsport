@@ -31,7 +31,7 @@ In diesem Verständnis trainieren viele Anfänger. Sie lernen zunächst die rein
 
 Der Fauststoß wird ausgeführt, weil der Trainer gesagt hat, dass man den Arm so bewegen soll.
 
-Die Technik besitzt Form, aber noch keine Bedeutung. Dieses oberflächliche Level heisst Omote (表).
+Die Technik besitzt Form, aber noch keine Bedeutung. Dieses oberflächliche Level heißt Omote (表).
 
 ### Mit Bunkai
 
@@ -53,16 +53,16 @@ Man versteht:
 
 Aus einer Bewegung wird eine Idee. Aus einer Idee wird eine Technik.
 
-Dieses tiefere Level heisst dann 	zunächst Ura (裏). 
+Dieses tiefere Level heißt zunächst Ura (裏).
 
-Verfeinert sich das Verständnis weiter, kommt man zum Honto (本当)	 genannten Level: der fundamentalen Bedeutung / Ausführung, die ihren Ursprung in der Regel in der oft  Selbstverteidigung hat.
+Verfeinert sich das Verständnis weiter, kommt man zum Level Honto (本当): der fundamentalen Bedeutung / Ausführung, die ihren Ursprung in der Regel in der Selbstverteidigung hat.
 
 ## Fragen des Bunkai
 
 Bunkai beantwortet unter anderem folgende Fragen:
 
 * **Was ist die exakte Trefferfläche?**
-* **Wo und wann treffe ich den Gegner?** - bzgl. Timing und Lokalität
+* **Wo und wann treffe ich den Gegner?** – bzgl. Timing und Lokalität
 * **Wo endet meine Bewegung?**
 * **Welche Wirkung hat die Technik?**
 * **Wie manipuliert die Technik den Gegner?**
@@ -84,7 +84,7 @@ Von diesem Moment an war der Stock für mich keine Übung mehr.
 
 Er war eine Waffe. Er ist meine Waffe.
 
-Von diesem Tag an beachte ich beim Stocktraining viel besser, Trefffläche, Drehmoment, Blickrichtung, Greifposition, Standfläche, Hüftrotation ...
+Von diesem Tag an achte ich beim Stocktraining viel genauer auf Trefferfläche, Drehmoment, Blickrichtung, Greifposition, Standfläche, Hüftrotation …
 
 ## Bunkai in der Kata
 
@@ -110,9 +110,9 @@ Mit jeder Erfahrung wird es größer. Mit jedem Fehler wird es genauer. Mit jede
 
 ## Das Schwert
 
-> Bunkai ist wie ein Schwert.
-> Unachtsamkeit und Faulheit lassen es stumpf werden.
-> Jede Wiederholung schärft die Klinge.
+> Bunkai ist wie ein Schwert.  
+> Unachtsamkeit und Faulheit lassen es stumpf werden.  
+> Jede Wiederholung schärft die Klinge.  
 > Beständiges Üben erhält ihre Schärfe.
 
 ## Hinweis
@@ -124,6 +124,6 @@ Es ist völlig in Ordnung, Techniken manchmal einfach nur zu wiederholen und ein
 * Stelle dir den Gegner vor.
 * Stelle dir die Wirkung vor.
 
-* Erst dann wird aus einer Bewegung Verständnis.
+Erst dann wird aus einer Bewegung Verständnis.
 
-**Frage dich**: Wie trainierst? Mit Bunkai oder ohne? Was lässt dich das Bunkai veröieren? Was lässt dich dein Bunkei wiederfinden? Wann kann es sinnvoll sein, ohne Bunkai zu trainieren (ja, auch das gibt es)? Was war dein Initialerlebnis?
+**Frage dich:** Wie trainierst du? Mit Bunkai oder ohne? Was lässt dich das Bunkai verlieren? Was lässt dich dein Bunkai wiederfinden? Wann kann es sinnvoll sein, ohne Bunkai zu trainieren (ja, auch das gibt es)? Was war dein Initialerlebnis?

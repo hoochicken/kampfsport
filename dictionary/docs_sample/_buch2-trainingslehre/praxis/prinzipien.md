@@ -29,7 +29,7 @@ Bereits bekannte Bewegungen dienen als Grundlage, um neue Techniken leichter zu 
 
 Sportler werden schrittweise an anspruchsvollere und risikoreichere Situationen herangeführt. Dadurch können sie Techniken sicher erlernen und anwenden, bevor sie unter Wettkampfbedingungen eingesetzt werden.
 
-**Beispiel**: im jujutsu gibt es beeindruckende selbst-fall-techniken. der Gegner wird quasi erklommen, dann der Kopf mit den Beinen samt Oberkörper eingeklemmt, um mit einer Rolle nach vorne den Partner mitzuwerfen die Fallhöhe beträgt etwa 2,5 meter. diese Technik sollte selbstverständlich kein Anfänger durchführen. sondern sie ist für Profis vorgesehen
+**Beispiel**: Im Jujutsu gibt es beeindruckende Selbstfalltechniken. Der Gegner wird quasi erklommen, dann werden Kopf und Oberkörper mit den Beinen eingeklemmt, um den Partner mit einer Rolle nach vorne mitzuwerfen. Die Fallhöhe beträgt etwa 2,5 Meter. Diese Technik sollte selbstverständlich kein Anfänger durchführen, sie ist für Profis vorgesehen.
 
 **Fazit**
 
@@ -37,24 +37,24 @@ Diese methodischen Prinzipien bilden die Grundlage für ein effektives und siche
 
 Durch das Vorgehen vom Einfachen zum Komplexen, vom Leichten zum Schweren, vom Bekannten zum Unbekannten und vom Sicheren zum Risikoreichen entwickeln Sportler ihre technischen, koordinativen und taktischen Fähigkeiten nachhaltig. Gleichzeitig werden Motivation, Selbstvertrauen und die Sicherheit im Training gefördert.
 
-## grobform, feinform, stabilisierung
+## Grobform, Feinform, Stabilisierung
 
-ob man eine Technik beherrscht ist kein binäres Attribut. vielmehr ist es ein Schieberegler. in der Sporttheorie unterscheidet man zwischen folgenden levels der Beherrschung einer Technik:
+Ob man eine Technik beherrscht, ist kein binäres Attribut. Vielmehr ist es ein Schieberegler. In der Sporttheorie unterscheidet man folgende Stufen der Beherrschung einer Technik:
 
-* Grobform: der Bewegungsablauf wird im Groben beherrscht, die Technik ist zu erkennen, beispielsweise kann der Hüftwurf erkannt werden 
-* feinform: die Technik kann an verschiedenen Partnern erfolgreich durchgeführt werden. der hüftwurf kann an verschiedenen Partnern durchgeführt werden, auch wenn der sich ein bisschen wert 
-* stabilisierung: die Technik wird beherrscht selbst unter widrigen Umständen, z.B am Wort eines Schiffes in einem Tornado der Windstärke 9,3 während des Angriffs eines riesenkrakens an einem schwerbewaffneten Oger
+* **Grobform:** Der Bewegungsablauf wird im Groben beherrscht, die Technik ist zu erkennen. Beispielsweise kann der Hüftwurf als solcher erkannt werden.
+* **Feinform:** Die Technik kann an verschiedenen Partnern erfolgreich durchgeführt werden. Der Hüftwurf gelingt an verschiedenen Partnern, auch wenn sich der Partner ein bisschen wehrt.
+* **Stabilisierung:** Die Technik wird selbst unter widrigen Umständen beherrscht, z. B. an Bord eines Schiffes in einem Tornado der Windstärke 9,3 während des Angriffs eines Riesenkraken an einem schwer bewaffneten Oger.
 
-Anfänger bewegen sich immer zwischen grob und feinformen. das Grube Bewegungsmuster einer Technik wird erfasst und halbwegs erfolgreich umgesetzt. durch viel Übung erreicht man schließlich die fein und stabilisierungsform erst dann beherrscht man sich ja eine hier zeigt sich wieder das wahre Wort: 
+Anfänger bewegen sich immer zwischen Grob- und Feinform. Das grobe Bewegungsmuster einer Technik wird erfasst und halbwegs erfolgreich umgesetzt. Durch viel Übung erreicht man schließlich die Fein- und die Stabilisierungsform. Erst dann beherrscht man die Technik wirklich. Hier zeigt sich wieder das wahre Wort:
 
-* "heißt nicht können" bzw 
-* "die Übung macht den Meister"
+* „Kennen heißt nicht Können“ bzw.
+* „Übung macht den Meister“
 
-als Trainer befindet man sich entsprechend in einer Zwickmühle. zumindest, was das Training bei Anfängern betrifft: wie soll man einen Anfänger so trainieren lassen? darf oder soll er wirklich alle Fehler, die er macht (alle 338 Stück, die dir spontan aufgefallen sind) in zig Wiederholungen üben?denn im Hinterkopf hat man: was man an Fehlern übt, lässt sich schwer wegtrainieren.
+Als Trainer befindet man sich entsprechend in einer Zwickmühle, zumindest was das Training mit Anfängern betrifft: Wie soll man einen Anfänger trainieren lassen? Darf oder soll er wirklich alle Fehler, die er macht (alle 338 Stück, die dir spontan aufgefallen sind), in zig Wiederholungen üben? Denn im Hinterkopf hat man: Was man an Fehlern übt, lässt sich schwer wegtrainieren.
 
-die Waage zu finden zwischen sinnvoller Korrektur und Überforderung. vorab: korrigiere immer nur eine Sache, auch wenn der 15 einfallen Punkt dies hält den Trainee motiviert und stabilisiert ihn für spätere weitere Korrekturen. 
+Es gilt, die Waage zu finden zwischen sinnvoller Korrektur und Überforderung. Vorab: Korrigiere immer nur eine Sache, auch wenn dir 15 einfallen. Das hält den Trainee motiviert und stabilisiert ihn für spätere weitere Korrekturen.
 
-wie du **Korrekturen und Lob** sinnvoll miteinander verknüpft, findest du in **Kapitel zu Kommunikation** geschrieben.
+Wie du **Korrekturen und Lob** sinnvoll miteinander verknüpfst, findest du im **Kapitel zur Kommunikation**.
 
 
 

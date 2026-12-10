@@ -1,6 +1,6 @@
-## Trainer sein
+# Trainer sein
 
-XXXX mitrsinieren im training
+XXXX Mittrainieren im Training
 
 Als Trainer bist du zunächst einmal eines: ein Vorbild.
 
@@ -19,7 +19,7 @@ Außerdem wirst du für viele Menschen zu einer Person, die man alles fragen kan
 
 Versuche, deiner Vorbildfunktion gerecht zu werden. Verbiege dich dabei aber nicht zu sehr. Es geht um Authentizität und nicht um eine Maske, die du aufsetzt.
 
-### Deine Aufgaben
+## Deine Aufgaben
 
 Als Trainer hast du Aufgaben auf und neben der Matte. Hier konzentrieren wir uns auf die Aufgaben während des Trainings.
 
@@ -35,7 +35,7 @@ Als Trainer hast du Aufgaben auf und neben der Matte. Hier konzentrieren wir uns
 
 * **Motivation:** Motiviere deine Trainees durch Lob, Anfeuern und kleine Herausforderungen. Ein Countdown vor der letzten Übung kann oft noch einmal zusätzliche Energie freisetzen.
 
-### Trainingsstil
+## Trainingsstil
 
 Im Großen und Ganzen gibt es zwei Trainingsstile: autoritär und kommunikativ.
 
@@ -56,7 +56,7 @@ Davon profitieren alle:
 
 Eine echte Win-win-win-Situation.
 
-### Fragen
+## Fragen
 
 Du wirst viele Fragen bekommen, über die du dir bisher noch nie Gedanken gemacht hast.
 
@@ -72,9 +72,9 @@ Du kannst zum Beispiel sagen:
 
 Wichtig ist nur: Mach es dann auch.
 
-### Die stille Angst eines Trainers
+## Die stille Angst eines Trainers
 
-„Ich zeige meinen Schülern niemals alles. Ich halte immer etwas zurück, damit ich die Oberhand behalte.“
+> „Ich zeige meinen Schülern niemals alles. Ich halte immer etwas zurück, damit ich die Oberhand behalte.“
 
 Diese Aussage wurde mir einmal über Facebook angezeigt. Sie war vollkommen ernst gemeint.
 
@@ -101,7 +101,7 @@ Ihre Aufgabe ist nicht, Weltmeister zu sein.
 
 Ihre Aufgabe ist es, Weltmeister hervorzubringen.
 
-### Erhaltung und Weiterbildung
+## Erhaltung und Weiterbildung
 
 Trainer verbringen viel Zeit damit, anderen beim Lernen zu helfen. Dabei darf die eigene Entwicklung nicht vergessen werden.
 
@@ -118,7 +118,7 @@ Zum Beispiel:
 
 Niemand erwartet Perfektion. Aber jeder erwartet Ehrlichkeit und die Bereitschaft, dazuzulernen.
 
-### Hinweis
+## Hinweis
 
 Trainer sein bedeutet nicht, alles zu wissen.
 

@@ -1,83 +1,80 @@
 # Finten und Täuschungen
 
-## einleitung
+## Einleitung
 
-finten sind Täuschungen, die du während des Kampfes anwendest. dabei machst du dir die Erwartungshaltung des Gegners zu Nutze. einfaches Beispiel: du machst folgende kombinationsfolge
+Finten sind Täuschungen, die du während des Kampfes anwendest. Dabei machst du dir die Erwartungshaltung des Gegners zunutze. Einfaches Beispiel: Du machst folgende Kombinationsfolge:
 
-* jab punch hook
-* jab punch hook
-* jab punch hook
-* jab, frontkick
+* Jab, Punch, Hook
+* Jab, Punch, Hook
+* Jab, Punch, Hook
+* Jab, Frontkick
 
-schauen wir uns einmal an was da Aussicht des Gegners passiert bei ihm wird sich in etwa folgendes abspielen : " Jab punch hook . eine einfache Kombination, das nächste Mal kriegt der die nicht durch . noch mal! super das nächste Mal mache ich das besser. davor habe ich doch gar keine Angst außerdem ist es wohl ein sehr schlechter Gegner wahrscheinlich kommt jetzt wieder jab punch hook."
+Schauen wir uns einmal an, was aus Sicht des Gegners passiert. Bei ihm wird sich in etwa Folgendes abspielen: „Jab, Punch, Hook. Eine einfache Kombination, das nächste Mal kriegt er die nicht durch. Noch mal! Super, das nächste Mal mache ich das besser. Davor habe ich doch gar keine Angst. Außerdem ist es wohl ein sehr schlechter Gegner. Wahrscheinlich kommt jetzt wieder Jab, Punch, Hook.“
 
-## ernst genommen werden
+## Ernst genommen werden
 
-natürlich gehört ein bisschen schauspielerisches Talent ebenfalls dazu. bringe den HUK besonders stark, jedes Mal. so dass ich im Kopf neben den Gedanken die du gerade eben gehört hast auch ein bisschen Angst und Respekt breit macht. denn das sorgt dafür, dass er Fehler machen wird der Trick an der vierten Wiederholung, an der Variante ist, dass der Gegner nun der Überzeugung ist, dass man wieder die altbekannte einfache Dreierkombination kommt und du bestätigst ihn dadurch mit der ersten Technik, den Jab. der Gegner wird aus Hochmut, dass er dich durchschaut hat, aus Angst nun versuchen den folgenden Punch und Hook abzuwehren. du aber setzt ganz klug ein Frontkick, vielleicht sogar ein bisschen Richtung Leber
+Natürlich gehört ein bisschen schauspielerisches Talent ebenfalls dazu. Bring den Hook jedes Mal besonders stark, sodass sich im Kopf des Gegners neben den Gedanken, die du gerade eben gehört hast, auch ein bisschen Angst und Respekt breitmachen. Denn das sorgt dafür, dass er Fehler machen wird. Der Trick an der vierten Wiederholung, an der Variante, ist: Der Gegner ist nun überzeugt, dass wieder die altbekannte, einfache Dreierkombination kommt, und du bestätigst ihn darin mit der ersten Technik, dem Jab. Der Gegner wird aus Hochmut, weil er dich durchschaut hat, und aus Angst nun versuchen, den folgenden Punch und Hook abzuwehren. Du aber setzt ganz klug einen Frontkick, vielleicht sogar ein bisschen Richtung Leber.
 
-## psychologie
+## Psychologie
 
-finten ist ein bisschen wie der Zauberer, der auf der Bühne steht du lässt den anderen das sehen was er sehen möchte und versteckst die Geheimnisse, die nachher zu einem Aha- bzw. Aua-Erlebnis führen
+Fintieren ist ein bisschen wie ein Zauberer, der auf der Bühne steht: Du lässt den anderen das sehen, was er sehen möchte, und versteckst die Geheimnisse, die nachher zu einem Aha- bzw. Aua-Erlebnis führen.
 
-lass uns noch mal ein bisschen darüber nachdenken, was ich im Kopf des Gegners tut. auch im Ring bist du in einer Art Kommunikation. nur halt eben nicht mit Worten, sondern mit dem Körper. wie im echten Leben kann es hier einen zum Vorteil gereichen, denn der Gegner sich für sehr schlau hält. oder andersrum gedenken gesagt, wenn er sich verklüger als Suche. wird ihm Erfolgserlebnisse hin Punkt bis er sich überlegen fühlt. achte besonders auf deine Deckung, mache vorhersagbare Angriffe. mache es ihm extrem leicht dich zu verfolgen oder sogar in die Enge zu treiben. schon Suns KriegsKunst heißt es : zeige Dich dem Gegner stark wenn du schwach bist und zeige dich schwach, wenn du stark bist. hier ein paar Ideen, wie du deinen Gegner vollkommen aus dem Konzept bringst
+Lass uns noch mal ein bisschen darüber nachdenken, was sich im Kopf des Gegners tut. Auch im Ring bist du in einer Art Kommunikation, nur eben nicht mit Worten, sondern mit dem Körper. Wie im echten Leben kann es einem zum Vorteil gereichen, wenn sich der Gegner für sehr schlau hält. Oder andersherum gesagt: wenn er sich für klüger hält als dich. Gönn ihm Erfolgserlebnisse, bis er sich überlegen fühlt. Achte besonders auf deine Deckung, mach vorhersagbare Angriffe. Mach es ihm extrem leicht, dich zu verfolgen oder sogar in die Enge zu treiben. Schon in Sunzis „Die Kunst des Krieges“ heißt es: Zeige dich dem Gegner stark, wenn du schwach bist, und zeige dich schwach, wenn du stark bist. Hier ein paar Ideen, wie du deinen Gegner vollkommen aus dem Konzept bringst:
 
-* atme bei jedem Atemi übertrieben aus, das ist laut sein lass deine Beine schwer sein dein Handy langsam, um dann nach einer Minute richtig loszulegen
-* verziehe vor Schmerzen das Gesicht, wenn es sich gar nicht getroffen hat, humple sogar ein bisschen
-* du wurdest schwer getroffen, zeige keine Reaktion, oder lächle das weg und lächelt den Gegner milde an
-* Kämpfe die erste oder die ersten zwei Runden in deiner unbeliebten Auslage, Wechsel für die nächste Runde in deine richtige ausladelage und nimmt den Gegner auseinander
-* mache ständig auslagenwechsel, bringt den Gegner zum Verzweifeln
-* wiederhole deine Kombination so wie oben und variiere sie. nach dem fünften Mal, hat es der Gegner wahrscheinlich geschnallt, würfelt und einfach alles durcheinander, und dann später mit deinen sicheren standardkombination wiederzukommen
+* Atme bei jeder Atemi übertrieben laut aus, lass deine Beine schwer sein und deine Hände langsam, um dann nach einer Minute richtig loszulegen.
+* Verziehe vor Schmerzen das Gesicht, wenn er dich gar nicht getroffen hat, humple sogar ein bisschen.
+* Du wurdest schwer getroffen: Zeig keine Reaktion oder lächle es weg und lächle den Gegner milde an.
+* Kämpfe die erste oder die ersten zwei Runden in deiner unbeliebten Auslage, wechsle für die nächste Runde in deine richtige Auslage und nimm den Gegner auseinander.
+* Mach ständig Auslagenwechsel, bring den Gegner zum Verzweifeln.
+* Wiederhole deine Kombination wie oben und variiere sie. Nach dem fünften Mal hat es der Gegner wahrscheinlich geschnallt. Würfle dann einfach alles durcheinander, um später mit deiner sicheren Standardkombination wiederzukommen.
 
-## fintierungs-arten
+## Fintierungsarten
 
-finten lassen sich bei aller Art von Techniken anbringen, z.B
+Finten lassen sich bei allen Arten von Techniken anbringen, z. B. bei:
 
-* würfe
-* schläge 
-* kicks
-* waffen
+* Würfen
+* Schlägen
+* Kicks
+* Waffen
 
-## freeze
+## Freeze
 
-der Freeze ist eine meiner absoluten Lieblings-atemi-finten. sicherlich wird es dir genauso gehen. nehmen wir wieder das Beispiel oben mit Jet punch. bringe jab punch dreimal hintereinander beim vierten Mal machst du jab Punch lässt den Punch  auf halbem wege stehen. 
+Der Freeze ist eine meiner absoluten Lieblings-Atemi-Finten. Sicherlich wird es dir genauso gehen. Nehmen wir wieder das Beispiel oben mit Jab, Punch. Bring Jab, Punch dreimal hintereinander. Beim vierten Mal machst du Jab, Punch und lässt den Punch auf halbem Wege stehen.
 
-wenn du einen Gegner hast, der sehr gut ausreichen kann, ist der Free das Mittel der Wahl. der angedeutete Punch lässt den Gegner bereits in die Ausweichbewegung verfallen. und du kannst ihn dann etwa eine halbe Sekunde später komplett abschießen. 
+Wenn du einen Gegner hast, der sehr gut ausweichen kann, ist der Freeze das Mittel der Wahl. Der angedeutete Punch lässt den Gegner bereits in die Ausweichbewegung verfallen. Und du kannst ihn dann etwa eine halbe Sekunde später komplett abschießen.
 
-**questionmark kick**: diesen kick kann man als Freeze Variante ausführen. du ziehst das Bein hoch als würdest du zum Front kicken. bevor der aber einschlägst drehst du die Hüfte ein zum roundhouse Kick.
+**Questionmark-Kick:** Diesen Kick kann man als Freeze-Variante ausführen. Du ziehst das Bein hoch, als würdest du einen Frontkick ausführen. Bevor er aber einschlägt, drehst du die Hüfte zum Roundhouse-Kick ein.
 
-## wedeln
+## Wedeln
 
-wedeln ist jetzt keine direkte finde, aber eine Ablenkung Bernd der Gegner vor dir stehst redest du z.B mit der Schlaghand ein bisschen hinter dir. es ist eine große Bewegung. 
+Wedeln ist keine direkte Finte, aber eine Ablenkung. Während der Gegner vor dir steht, wedelst du z. B. mit der Schlaghand ein bisschen hinter dir. Es ist eine große Bewegung.
 
-diese wedelbewegung zieht die Aufmerksamkeit und den Blick des Gegners auf sich. setze dann einen schnellen Frontkick oder eine schnelle Schlaghand oder eine beliebige andere Kombination. 
+Diese Wedelbewegung zieht die Aufmerksamkeit und den Blick des Gegners auf sich. Setze dann einen schnellen Frontkick, eine schnelle Schlaghand oder eine beliebige andere Kombination.
 
-in der Regel ist der Gegner so abgelenkt, dass es nicht schafft, diesen Angriff angemessen zu operieren
+In der Regel ist der Gegner so abgelenkt, dass er es nicht schafft, diesen Angriff angemessen zu parieren.
 
-## variante: falsches anzeichen
+## Variante: falsches Anzeichen
 
-das falsche anzeichen ist der übersetzungsversuch von false tell. ein tell ist die unwillentliche Ankündigung einer Technik durch ein Verhalten. 
+„Falsches Anzeichen“ ist der Übersetzungsversuch von „False Tell“. Ein Tell ist die unwillentliche Ankündigung einer Technik durch ein Verhalten.
 
-ganz typisch ist z.B, das vor der Schlaghand die Deckung z.B 10 cm nach unten fällt bevor sie nach vorne geschlagen wird. genau diese Bewegung ist der Tell = abzeichen
+Ganz typisch ist z. B., dass vor der Schlaghand die Deckung um ca. 10 cm nach unten fällt, bevor sie nach vorne geschlagen wird. Genau diese Bewegung ist der Tell = das Anzeichen.
 
-sobald die Deckung fällt weißt du: "ach jetzt bringt der wieder eine fphrhand"
+Sobald die Deckung fällt, weißt du: „Ach, jetzt bringt der wieder eine Führhand.“
 
-ein fortgeschrittenerer Gegner weiß das natürlich auch. das heisst:  du baust also bewusst einen tell mit ein. 
+Ein fortgeschrittener Gegner weiß das natürlich auch. Das heißt: Du baust bewusst einen Tell mit ein.
 
-**beispiel**: ziehe auffällig immer wieder die führHand nach unten bevor du sie schlägst. mache das so lange, bis Du sicher ist, dass der Gegner glaubt es verstanden zu haben. er wird dich für einen dummen Anfänger halten. denn du machst so einen anfängerfehler. 
+**Beispiel:** Zieh die Führhand immer wieder auffällig nach unten, bevor du sie schlägst. Mach das so lange, bis du sicher bist, dass der Gegner glaubt, es verstanden zu haben. Er wird dich für einen dummen Anfänger halten. Denn du machst so einen Anfängerfehler.
 
-nutze dies zu deinem Vorteil warte auf den perfekten Zeitpunkt. 
+Nutze das zu deinem Vorteil, warte auf den perfekten Zeitpunkt.
 
-zu diesem Zeitpunkt legst du diesen Anfängerfehler ab und schlägst plötzlich doppelt so schnell wieder Gegner ist gewohnt ist. sein Gehirn ist darauf eingestellt, dass es Zeit hat zu realisieren, dass ein Angriff kommt. genau diese Zeit nimmst du ihn weg . er wird es nicht schaffen seine Deckung nach oben zu nehmen. gehst du die Möglichkeit und parisierbare Schläge zu schlagen Punkt das gibt der Punkte und gegebenenfalls den K.o.(im sparen bitte nur spielerisch)
+Zu diesem Zeitpunkt legst du den Anfängerfehler ab und schlägst plötzlich doppelt so schnell, wie der Gegner es gewohnt ist. Sein Gehirn ist darauf eingestellt, dass es Zeit hat zu realisieren, dass ein Angriff kommt. Genau diese Zeit nimmst du ihm weg. Er wird es nicht schaffen, seine Deckung nach oben zu nehmen. Das gibt dir die Möglichkeit, unparierbare Schläge zu schlagen. Das gibt Punkte und gegebenenfalls den K. o. (im Sparring bitte nur spielerisch).
 
-## auslagenwechsel
+## Auslagenwechsel
 
-es ist kaum als Finte zu bezeichnen, passt aber dennoch gut in dieses Kapitel. hast du einen mehr ründigen Kampf vor dir, kannst du den Gegner bewusst auf eine Auslage in der ersten Runde drin. 
+Er ist kaum als Finte zu bezeichnen, passt aber dennoch gut in dieses Kapitel. Hast du einen mehrrundigen Kampf vor dir, kannst du den Gegner in der ersten Runde bewusst auf eine Auslage einstellen.
 
-Beispiel in der ersten Runde kennst Du konsequent als Rechtsausleger du machst sehr viel Druck. im Kopf des Gegners baut sich dann eine Strategie für ein Rechtsausleger zusammen. 
+**Beispiel:** In der ersten Runde kämpfst du konsequent als Rechtsausleger und machst sehr viel Druck. Im Kopf des Gegners baut sich dann eine Strategie gegen einen Rechtsausleger zusammen.
 
-in der zweiten Runde wechselst du in deine normale Linksausleger-Auslage die Strategien , die sich der Gegner im Kopf zusammengebaut hat, werden in diesem Moment und wirksam gemacht. denn der Kampf gegen einen Rechtsausleger bedingt ein anderes Bewegungsmuster als gegen einen Linksausleger
+In der zweiten Runde wechselst du in deine normale Linksausleger-Auslage. Die Strategien, die sich der Gegner im Kopf zusammengebaut hat, werden in diesem Moment unwirksam. Denn der Kampf gegen einen Rechtsausleger bedingt ein anderes Bewegungsmuster als gegen einen Linksausleger.
 
-probiere das doch einfach mal aus, wenn du dich in beiden auslagen sicher fühlst
-
-
-
+Probier das doch einfach mal aus, wenn du dich in beiden Auslagen sicher fühlst.

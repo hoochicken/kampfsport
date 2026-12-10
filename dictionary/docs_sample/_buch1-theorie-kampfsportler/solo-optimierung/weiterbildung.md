@@ -1,17 +1,17 @@
 # Weiterbildung
 
-* Medizin 
-* Sport 
-* Motivation 
+* Medizin
+* Sport
+* Motivation
 * Techniken
 
-durch
+Durch:
 
-* Training, auch unter Fremd-Trainern
-* Buch lesen 
-* Videos 
-* tiktok 
-* Lehrgänge 
-* Filme 
-* Video-Aufzeichnung von eigenem Kampf
-* Kämpfe schauen
+* Training, auch bei fremden Trainern
+* Bücher
+* Videos
+* TikTok
+* Lehrgänge
+* Filme
+* Videoaufzeichnungen eigener Kämpfe
+* Kämpfe anschauen

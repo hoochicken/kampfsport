@@ -26,18 +26,18 @@ There are no tests or linters. `test.py` at the root is empty.
 ## Content structure
 
 - `dictionary/mkdocs.yml` sets `docs_dir: docs_sample`, so every page lives under `dictionary/docs_sample/`.
-- The books are top-level folders with a leading underscore: `_buch1-theorie-kampfsportler`, `_buch2-praxis`, `_buch3-trainingslehre`. Each has an `einleitung.md`, a `zusammenfassung.md` and topic subfolders.
+- The books are top-level folders with a leading underscore: `_buch1-theorie-kampfsportler`, `_buch2-trainingslehre`, `_buch3-praxis`. Each has an `einleitung.md`, a `zusammenfassung.md` and topic subfolders.
 - `_archive/` holds old material and stays out of the nav. `assets/` holds the custom CSS/JS (MathJax, body-quotient calculator) that `extra_css`/`extra_javascript` load.
 - `uebersicht.md` is the author's planning outline of chapters. `prompts.md` files are drafting prompts, not book content.
 - File and folder names are lowercase and hyphenated, with umlauts transliterated (ä→ae, ö→oe, ü→ue, ß→ss), the same rule as `makeSafeName()` in `index.php`.
 - `markdown_include` is enabled with `base_path: docs_sample`, so `{!path!}` includes resolve relative to `docs_sample/`.
 
-### The `nav:` must mirror the folder structure 1:1
+### The `nav:` mirrors the folder structure, in reading order
 
-When files or folders are added, moved or renamed, rebuild `nav:` in `dictionary/mkdocs.yml` so it matches the tree under `docs_sample/` exactly:
-- One section per folder, using the folder name as-is (e.g. `"_buch2-praxis"` → `"kampfsport"`), nested to any depth.
-- Within each level: folders first, then files, each sorted alphabetically.
-- Page title = file name without `.md`, hyphens turned into spaces, first letter capitalised.
+When files or folders are added, moved or renamed, rebuild `nav:` in `dictionary/mkdocs.yml` so its hierarchy matches the tree under `docs_sample/`:
+- One section per folder, using the folder name as-is (e.g. `"_buch3-praxis"` → `"kampfsport"`), nested to any depth.
+- Order follows the book's reading order, which the author sets by hand (typically `einleitung` first, `zusammenfassung` last). It is not alphabetical. Keep the existing order and only slot new pages in where they belong in the content.
+- Default page title = file name without `.md`, hyphens turned into spaces, first letter capitalised. The author sometimes edits titles by hand (e.g. "Randori, Sparring"), so keep existing titles.
 - Leave out `_archive/` and `assets/`.
 
 Don't take titles from the `# heading` inside the files: many are missing or don't match their file. Afterwards, check that every nav path exists. mkdocs only warns about missing pages; it doesn't fail the build.

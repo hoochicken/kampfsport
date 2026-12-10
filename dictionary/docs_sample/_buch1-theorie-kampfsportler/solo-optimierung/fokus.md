@@ -1,78 +1,78 @@
-# Fokus 
+# Fokus
 
-## Definition 
+## Definition
 
-als Fokus bezeichnet man die gezielte Ausrichtung des des Geistes der gedanklichen Anstrengungen auf eine definierte Sachlage. der Gegenstand der Gedanken befindet sich im Zentrum der Gedanken, man ist kon"zentr"iert.
+Als Fokus bezeichnet man die gezielte Ausrichtung des Geistes und der gedanklichen Anstrengungen auf eine definierte Sachlage. Der Gegenstand der Gedanken befindet sich im Zentrum der Gedanken, man ist kon„zentr“iert.
 
-man kann in zweierlei Hinsicht fokussiert sein 
+Man kann in zweierlei Hinsicht fokussiert sein:
 
-**gegenwärtiger Fokus** / **Kampf-Fokus**: das heißt die Gedanken befinden sich im gegenwärtigen Moment im Hier und Jetzt das Seins. alles was du machst was du tust was du siehst wird von dir aufgenommen und und bewusst wahrgenommen. es gibt keine Gedanken an Dinge, die außerhalb deiner Sichtung hört es sich. du bist genau hier
+**Gegenwärtiger Fokus / Kampf-Fokus:** Die Gedanken befinden sich im gegenwärtigen Moment, im Hier und Jetzt des Seins. Alles, was du machst, was du tust, was du siehst, wird von dir aufgenommen und bewusst wahrgenommen. Es gibt keine Gedanken an Dinge, die außerhalb deiner Sicht- und Hörweite liegen. Du bist genau hier.
 
-**nachhaltiger Fokus**: der nachhaltige Fokus bedeutet , dass generell einen Weg zu beschreiten, ein Ziel zu verfolgen. nicht fünf Wege oder zehn Wege oder 300. du hast dich für den kampfsportweg entschieden also verzichtest du auf dreimal Disco die Woche und das Cannabis, du hältst dich von Alkohol fahren und stellst nicht fest, dass du morgen doch lieber den Musiker-Weg beschreiten möchtest und übermorgen lieber Radrennsportler werden möchte. du entscheidest dich für einen Weg und gehst diesen Weg
+**Nachhaltiger Fokus:** Der nachhaltige Fokus bedeutet, generell einen Weg zu beschreiten, ein Ziel zu verfolgen. Nicht fünf Wege oder zehn Wege oder 300. Du hast dich für den Kampfsportweg entschieden, also verzichtest du auf dreimal Disco die Woche und auf Cannabis, du hältst dich von Alkohol fern und stellst nicht fest, dass du morgen doch lieber den Musikerweg beschreiten und übermorgen lieber Radrennsportler werden möchtest. Du entscheidest dich für einen Weg und gehst diesen Weg.
 
-natürlich: in unserer heutigen Zeit sind wir alle ein bisschen multi-tasker. wir verdienen Geld mit einem Beruf, mit Kampfsport wahrscheinlich eher weniger. dennoch ist es wichtig, sich irgendwie grundlegend zu fokussieren und nicht tausend Sachen auf einmal zu machen und irgendwie anzufangen und alle irgendwie liegen zu lassen
+Natürlich: In unserer heutigen Zeit sind wir alle ein bisschen Multitasker. Wir verdienen Geld mit einem Beruf, mit Kampfsport wahrscheinlich eher weniger. Dennoch ist es wichtig, sich irgendwie grundlegend zu fokussieren und nicht tausend Sachen auf einmal anzufangen und dann alle irgendwie liegen zu lassen.
 
-**An die ADHSLer unter uns**
+**An die ADHSler unter uns**
 
-du gehörst zu einer der bemerkenswertesten Phänotypen. deine gedanken springen von A nach B und X und Ø. du bist Feuer und Flamme für alles was dich gerade begeistert und rennst hierhin und dorthin. oder du bist fokussiert , bist du das fokussierteste was man überhaupt finden kann, weil die dir überlegst, wie viele Panele an der Decke hängen, wril das .. na ja, das ist halt gerade interesssant für dich. wahrscheinlich bist du ein tausendsassa in vielen Dingen. Schau dass deine Projekte in der Zahl in Grenzen bleiben. 
+Du gehörst zu einem der bemerkenswertesten Phänotypen. Deine Gedanken springen von A nach B und X und Ø. Du bist Feuer und Flamme für alles, was dich gerade begeistert, und rennst hierhin und dorthin. Oder du bist fokussiert, dann bist du das Fokussierteste, was man überhaupt finden kann, weil du dir überlegst, wie viele Paneele an der Decke hängen, weil das … na ja, das ist halt gerade interessant für dich. Wahrscheinlich bist du ein Tausendsassa in vielen Dingen. Schau, dass die Zahl deiner Projekte in Grenzen bleibt.
 
-**mittel-gutes Beispiel**: ich habe mich momentan auf folgende Projekte beschränkt: stand up Kickboxen, Jujutsu Training geben, wandern, japanische Musik, irgebeine Sprache zu lernen, Rollenspiel und einen Roman anschreiben. und dieses Buch hier . wann immer wenn ich Lust habe an einem der Projekte zu arbeiten arbeite ich daran, das kann Stunden Tage oder Wochen gehen und bringe die Projekte voran. hoffentlich schliesse sich irgendwann eins ab . ich wäre natürlich viel schneller fertig machen würde, aber irgendwie ist es nicht mein Ding. immerhin bin ich den Kampfsport seit 20 Jahren treu und mache immer noch Jiu-Jitsu - immerhin! ( und dafür habe ich das professionelle Musik machen geopfert ein großes Opfer)
+**Mittelgutes Beispiel:** Ich habe mich momentan auf folgende Projekte beschränkt: Stand-up-Kickboxen, Jujutsu-Training geben, Wandern, japanische Musik, irgendeine Sprache lernen, Rollenspiel und einen Roman schreiben. Und dieses Buch hier. Wann immer ich Lust habe, an einem der Projekte zu arbeiten, arbeite ich daran – das kann Stunden, Tage oder Wochen dauern – und bringe die Projekte voran. Hoffentlich schließe ich irgendwann eins ab. Ich wäre natürlich viel schneller fertig, wenn ich eines nach dem anderen machen würde, aber irgendwie ist das nicht mein Ding. Immerhin bin ich dem Kampfsport seit 20 Jahren treu und mache immer noch Jiu-Jitsu – immerhin! (Und dafür habe ich das professionelle Musikmachen geopfert, ein großes Opfer.)
 
-mit anderen Worten: sei mit einer ADHS-Stellung im Gehirn so vernünftig wie möglich:-D
+Mit anderen Worten: Sei mit einem ADHS-Gehirn so vernünftig wie möglich :-D
 
-## Drei Fokus-Arten im traditionellen kampfsport
+## Drei Fokus-Arten im traditionellen Kampfsport
 
-die drei status im traditionellen kampfsport. Wenn in den Kampfkünsten von den drei essentiellen Zuständen des Geistes gesprochen wird, bildet Mushin zusammen mit Zanshin und Fudōshin (oder alternativ Heijōshin) eine fundamentale Triade für die mentale Meisterschaft.
+Wenn in den Kampfkünsten von den drei essenziellen Zuständen des Geistes gesprochen wird, bildet Mushin zusammen mit Zanshin und Fudōshin (oder alternativ Heijōshin) eine fundamentale Triade für die mentale Meisterschaft.
 
 ### Mushin
 
-**Mushin (無心)** bedeutet wörtlich „Leerer Geist“ oder „Geist ohne Geist“. In der klassischen Kampfkunst bezeichnet dies einen Zustand maximalen Fokus **während des kampfs**. die antrainierte, reine Intuition übernimmt die Kontrolle. dies ist vergleichbar mit dem modernen psychologischen Begriff des „Flow-Zustands“. dein verstand ist frei von Angst, Ego, Strategien oder störenden Gedanken ist.
+**Mushin (無心)** bedeutet wörtlich „leerer Geist“ oder „Geist ohne Geist“. In der klassischen Kampfkunst bezeichnet es einen Zustand maximalen Fokus **während des Kampfes**. Die antrainierte, reine Intuition übernimmt die Kontrolle. Das ist vergleichbar mit dem modernen psychologischen Begriff des „Flow-Zustands“. Dein Verstand ist frei von Angst, Ego, Strategien oder störenden Gedanken.
 
-du bist in einer Kampfsportart ausgebildet. und dein Körper reagierte blitzschnell  und vollkommen automatisch auf Angriffe. Es gibt kein Zögern. 
+Du bist in einer Kampfsportart ausgebildet, und dein Körper reagiert blitzschnell und vollkommen automatisch auf Angriffe. Es gibt kein Zögern.
 
 Vergleichend wird dieser Zustand oft als Mizu no Kokoro (Wasserherz) beschrieben: Ist das Wasser ruhig, reflektiert es die Umgebung glasklar; taucht eine Bedrohung auf, reagiert es unmittelbar und flexibel, ohne zu formen oder zu bewerten.
 
-**übung** 
+**Übung**
 
-**Mini-Meditation (3s)**: schließe deine Augen atme tief ein und atme tief aus . mit jedem Atem , lass deine Schultern fallen. lass das Gewicht des Tages, deine Gedanken einfach ableiten . dein Kopf dein Geist ist klar. dein Kopf erhebt sich leer und gegenwärtig wie aus einem Wasser. stelle dir die Bewegung vor, die du gleichwohl fühlen wirst. dein Körper ist genau im jetzt und hier. und deine Hände sind da und zu verteidigen und dann anzugreifen. du weißt genau was du tun musst. mache deine Augen und führe die Technik durch
+**Mini-Meditation (3 s):** Schließe deine Augen, atme tief ein und atme tief aus. Lass mit jedem Atemzug deine Schultern fallen. Lass das Gewicht des Tages, deine Gedanken einfach abgleiten. Dein Kopf, dein Geist ist klar. Dein Kopf erhebt sich leer und gegenwärtig wie aus einem Wasser. Stell dir die Bewegung vor, die du gleich fühlen wirst. Dein Körper ist genau im Jetzt und Hier. Deine Hände sind bereit, zu verteidigen und dann anzugreifen. Du weißt genau, was du tun musst. Öffne deine Augen und führe die Technik aus.
 
-**Analyse** vielleicht war der Partner etwas schneller oder etwas langsamer als du es beeinberechnet hast oder mit mehr Kraft.  nimm diese Information einfach auf und bereite dich auf den nächsten Angriff vor, die nächste Aktion.
+**Analyse:** Vielleicht war der Partner etwas schneller oder etwas langsamer, als du es berechnet hast, oder er hatte mehr Kraft. Nimm diese Information einfach auf und bereite dich auf den nächsten Angriff, die nächste Aktion vor.
 
 ## Verbot
 
-hiermit verbiete ich Dir, Dich zu ärgern. Ärger ist schlecht. er zieht deine Aufmerksamkeit auf etwas ab, was negativ ist. und du bist auch noch im Zentrum dieser Nähe von negativen Gedanken weil du denkst, dass du vielleicht versagt hattest. bleib im Hier und Jetzt es geht nicht um Fehler und schon Zuweisung. es geht nur darum deinen Weg zu folgen und besser zu werden. nimm dir ein konkretes Ziel vor und arbeite daran. arbeite nicht an zehn Techniken und fünf Schrittfolgen gleichzeitig sondern nimm eins nach dem anderen in Angriff. **Analysiere fühle bleibe gegenwärtig!**
+Hiermit verbiete ich dir, dich zu ärgern. Ärger ist schlecht. Er zieht deine Aufmerksamkeit auf etwas Negatives. Und du stehst auch noch im Zentrum dieser negativen Gedanken, weil du denkst, dass du vielleicht versagt hast. Bleib im Hier und Jetzt. Es geht nicht um Fehler und Schuldzuweisung. Es geht nur darum, deinem Weg zu folgen und besser zu werden. Nimm dir ein konkretes Ziel vor und arbeite daran. Arbeite nicht an zehn Techniken und fünf Schrittfolgen gleichzeitig, sondern nimm eins nach dem anderen in Angriff. **Analysiere, fühle, bleib gegenwärtig!**
 
 ### Mushin und Amygdala für den Notfall
 
-in diesem Flow Zustand macht unser Gehirn eine Besonderheit. Eindrücke werden direkt an das Hirn geliefert. dies gilt für optische Reize wie auch auditive und haptische. normalerweise ist ein Gehirnteil (Thalamus) zwischen geschaltet, dass diese Eindrücke verwaltet und Bewertet. dies ist ein automatischer Mechanismus in einer hoch Stresssituation wird diese voraus Bewertung der Eindrücke aufgehoben und stattdessen direkt das Hirn angesprochen. 
+In diesem Flow-Zustand macht unser Gehirn etwas Besonderes: Eindrücke werden direkt an das Hirn geliefert. Das gilt für optische ebenso wie für auditive und haptische Reize. Normalerweise ist ein Gehirnteil (Thalamus) zwischengeschaltet, der diese Eindrücke verwaltet und bewertet. Das ist ein automatischer Mechanismus. In einer Hochstresssituation wird diese Vorab-Bewertung der Eindrücke aufgehoben und stattdessen direkt das Hirn angesprochen.
 
-**beispiwl**: ich hatte bei einem potentiell tödlichen Fahrradunfall dieses Erlebnis. die Zeit hat sich aufgefaltet. die rettende Rolle rückwärts gefühlt 10 bis 15 Sekunden in Anspruch genommen. ich hatte alle Zeit der Welt
+**Beispiel:** Ich hatte dieses Erlebnis bei einem potenziell tödlichen Fahrradunfall. Die Zeit hat sich gedehnt. Die rettende Rolle rückwärts hat gefühlt 10 bis 15 Sekunden in Anspruch genommen. Ich hatte alle Zeit der Welt.
 
-bezeichnen wir diese besonderheit als Notfall-Mechanismus („Le-Doux-Shortcut“)
+Bezeichnen wir diese Besonderheit als Notfall-Mechanismus („LeDoux-Shortcut“).
 
-Normalerweise wandern Sinnesreize über die sensorischen Bahnen zum Thalamus (der Schaltzentrale) und von dort zur Großhirnrinde (Kortex), um dort logisch analysiert zu werden. Bei extremem Stress oder Panik greift die „direkte Standleitung“: 
+Normalerweise wandern Sinnesreize über die sensorischen Bahnen zum Thalamus (der Schaltzentrale) und von dort zur Großhirnrinde (Kortex), um dort logisch analysiert zu werden. Bei extremem Stress oder Panik greift die „direkte Standleitung“:
 
-1. Thalamus ➔ Amygdala (Der schnelle Weg): Ein ungefilterter Reiz (z.B. ein lauter Knall) springt über nur eine einzige Synapse direkt vom Thalamus zur Amygdala. Dies dauert nur Millisekunden. 
-2. Die emotionale Bewertung: Die Amygdala scannt den Reiz auf Gefahr und feuert sofort ein Alarmsignal ab – noch bevor die Großhirnrinde überhaupt weiß, was los ist. 
-3. Körperliche Sofortreaktion: Über den Hypothalamus und Hirnstamm wird blitzschnell die Fight-or-Flight-Reaktion (Kampf oder Flucht) aktiviert: Adrenalin schießt ins Blut, der Blutdruck steigt, die Atmung wird flach.
+1. **Thalamus ➔ Amygdala (der schnelle Weg):** Ein ungefilterter Reiz (z. B. ein lauter Knall) springt über nur eine einzige Synapse direkt vom Thalamus zur Amygdala. Das dauert nur Millisekunden.
+2. **Die emotionale Bewertung:** Die Amygdala scannt den Reiz auf Gefahr und feuert sofort ein Alarmsignal ab – noch bevor die Großhirnrinde überhaupt weiß, was los ist.
+3. **Körperliche Sofortreaktion:** Über den Hypothalamus und den Hirnstamm wird blitzschnell die Fight-or-Flight-Reaktion (Kampf oder Flucht) aktiviert: Adrenalin schießt ins Blut, der Blutdruck steigt, die Atmung wird flach.
 
 ### Zanshin (残心) – Der verbleibende Geist
 
-ebenso wie mushin ist zanshin eine Allgegenwärtige, wachsame Aufmerksamkeit und Präsenz. es ist der Zustand absoluter Wachsamkeit vor, während und insbesondere **nach einer Aktion**. Auch wenn der Gegner vermeintlich besiegt ist, verbleibt der Fokus auf maximalem Niveau, um sofort für unvorhergesehene Wendungen bereit zu sein. Der Geist entspannt sich nicht voreilig.
+Ebenso wie Mushin ist Zanshin eine allgegenwärtige, wachsame Aufmerksamkeit und Präsenz. Es ist der Zustand absoluter Wachsamkeit vor, während und insbesondere **nach einer Aktion**. Auch wenn der Gegner vermeintlich besiegt ist, bleibt der Fokus auf maximalem Niveau, um sofort für unvorhergesehene Wendungen bereit zu sein. Der Geist entspannt sich nicht voreilig.
 
-**beispiel**: ein Freund hatte eine Auseinandersetzung in einer Straßenbahn mit einer Person. er steigt an seiner Haltestelle aus. er hat keinen Blick zurück verschwendet. die Person hat ihn die Treppe runtergeschubst, er kann bis heute noch nicht laufen weil sein knie kaputt ist. für ihn war die Situation vorbei, der Angreifer hat einfachauf seine chance gewartet.
+**Beispiel:** Ein Freund hatte in einer Straßenbahn eine Auseinandersetzung mit einer Person. Er stieg an seiner Haltestelle aus und verschwendete keinen Blick zurück. Die Person hat ihn die Treppe hinuntergeschubst. Er kann bis heute nicht richtig laufen, weil sein Knie kaputt ist. Für ihn war die Situation vorbei, der Angreifer hat einfach auf seine Chance gewartet.
 
-**tipp**: halte immer Sicht und Blickkontakt zu der angreifenden Person. auch wenn die Situation vorbei zu sein scheint. du bist das ersten Sicherheit, wenn du zu Hause auf deinem Sofa sitzt
+**Tipp:** Halte immer Sicht- und Blickkontakt zur angreifenden Person, auch wenn die Situation vorbei zu sein scheint. Du bist erst in Sicherheit, wenn du zu Hause auf deinem Sofa sitzt.
 
-### Fudōshin (不動心) – 
- 
-Fudoshin ist der unerschütterliche Geist. Lisa Aspekt weist hinauf Emotionale Stabilität, Unbeweglichkeit und Furchtlosigkeit.
+### Fudōshin (不動心) – Der unerschütterliche Geist
 
-Der Geist lässt sich weder durch die Einschüchterungsversuche des Gegners, noch durch eigene Emotionen wie Wut, Zweifel oder Panik aus der Ruhe bringen. Es ist die mentale Festigkeit eines Berges oder das Bild eines tief verwurzelten Bambus, der sich im Sturm biegt, aber niemals bricht.
+Fudōshin ist der unerschütterliche Geist. Dieser Aspekt steht für emotionale Stabilität, Unbeweglichkeit und Furchtlosigkeit.
 
-Hinweis: In manchen traditionellen Systemen wird anstelle von Fudōshin der Zustand Heijōshin (平常心) als dritter Pfeiler genannt – dieser beschreibt den „alltäglichen, gewohnten Geist“, also die Fähigkeit, mitten im Chaos eines Kampfes dieselbe Gelassenheit und Herzfrequenz wie im normalen Alltag beizubehalten.
+Der Geist lässt sich weder durch die Einschüchterungsversuche des Gegners noch durch eigene Emotionen wie Wut, Zweifel oder Panik aus der Ruhe bringen. Es ist die mentale Festigkeit eines Berges oder das Bild eines tief verwurzelten Bambus, der sich im Sturm biegt, aber niemals bricht.
 
-## Zusammenspiel der kamof-foki 
+Hinweis: In manchen traditionellen Systemen wird anstelle von Fudōshin der Zustand Heijōshin (平常心) als dritter Pfeiler genannt. Er beschreibt den „alltäglichen, gewohnten Geist“, also die Fähigkeit, mitten im Chaos eines Kampfes dieselbe Gelassenheit und Herzfrequenz wie im normalen Alltag beizubehalten.
+
+## Zusammenspiel der Kampf-Foki
 
 Diese drei Zustände greifen während des Trainings oder Kampfes wie Zahnräder ineinander:
 
@@ -82,71 +82,68 @@ Diese drei Zustände greifen während des Trainings oder Kampfes wie Zahnräder 
 
 ## Fokus erhalten
 
-und Fokus auf eine andere Sache zu kommen gibt es grundsätzlich zwei blickwinkel zu beachten 
+Um den Fokus auf eine Sache zu richten, gibt es grundsätzlich zwei Blickwinkel:
 
-* den Gegenstand des gewünschten Fokus in den Vordergrund zu setzen 
+* den Gegenstand des gewünschten Fokus in den Vordergrund setzen
 * alles andere in den Hintergrund drängen
 
-beides kann eine Herausforderung sein. lass sie uns nacheinander anschauen
+Beides kann eine Herausforderung sein. Lass sie uns nacheinander anschauen.
 
-**etwas fokussieren** um etwas zu fokussieren, muss man zunächst bestimmen, was dieses Etwas ist.
+**Etwas fokussieren:** Um etwas zu fokussieren, muss man zunächst bestimmen, was dieses Etwas ist.
 
-um etwas zu fokussieren, hilft es, wenn der Gegenstand interessant ist. aber wir haben in unserem Leben eigentlich schon alle Gegenstände gesehen, zumindest die meisten Punkt sie sind für das Gehirn uninteressant Punkt folgende Gedankengang kann dir helfen 
+Um etwas zu fokussieren, hilft es, wenn der Gegenstand interessant ist. Aber wir haben in unserem Leben eigentlich schon alle Gegenstände gesehen, zumindest die meisten. Sie sind für das Gehirn uninteressant. Folgende Gedankengänge können dir helfen:
 
-* stell dir vor du siehst diesen Gegenstand oder dieses etwas zum allerersten Mal. wie ein Kind kannst du das untersuchen und ganz neu in dir aufnehmen
-* du kennst schon alle Dinge und Eigenheiten dieses etwas . Stelle sicher dass jeder eigenheit die du erwartest auch da ist wo hast du recht , und wo brauchst du deine Aufmerksamkeit um etwas Neues zu entdecken an diesem etwas
+* Stell dir vor, du siehst diesen Gegenstand oder dieses Etwas zum allerersten Mal. Wie ein Kind kannst du es untersuchen und ganz neu in dich aufnehmen.
+* Du kennst schon alle Eigenheiten dieses Etwas. Prüfe, ob jede Eigenheit, die du erwartest, auch da ist. Wo hast du recht, und wo brauchst du deine Aufmerksamkeit, um an diesem Etwas etwas Neues zu entdecken?
 
-**anderes verlieren** unser Geist springt oft von einem Gedanken zum nächsten Punkt unser Fokus verschwimmt. daher ist es bisweilen notwendig, sich von diesen störenden Gedanken abzuwenden. 
+**Anderes verlieren:** Unser Geist springt oft von einem Gedanken zum nächsten, unser Fokus verschwimmt. Daher ist es bisweilen notwendig, sich von diesen störenden Gedanken abzuwenden.
 
-folgende Bilder könnte helfen, Gedanken loszulassen 
+Folgende Bilder können helfen, Gedanken loszulassen:
 
-* stell dir vor , du sitzt in einem Bach. und der Bach nimmt all deine Gedanken mit
-* der Wind bläste sanft ins Gesicht. deine Gedanken werden die blasse Wolken weggeweht und verschwinden
-* atme die Gedanken aus, sie fließen mit der Luft davon
+* Stell dir vor, du sitzt in einem Bach, und der Bach nimmt all deine Gedanken mit.
+* Der Wind bläst dir sanft ins Gesicht. Deine Gedanken werden wie blasse Wolken weggeweht und verschwinden.
+* Atme die Gedanken aus, sie fließen mit der Luft davon.
 
-kehre dann einfach zu dem Gegenstand deines Fokus zurück
+Kehre dann einfach zum Gegenstand deines Fokus zurück.
 
-## völlig losgelöst 
+## Völlig losgelöst
 
-
-
-**beispiele**
+**Beispiele**
 
 **Ärger-Management**
 
-beispiele
-Meditation
-bewusster Fokus Verlust
-Wiederherstellung des Fokus
+Beispiele:
 
-jeweils übungen
+* Meditation
+* Bewusster Fokusverlust
+* Wiederherstellung des Fokus
 
+Jeweils Übungen.
 
-## Nachhaltiger Fokus - Wünsche und Ziele
+## Nachhaltiger Fokus – Wünsche und Ziele
 
-wie oben beschrieben verfolgst du mit dem nachhaltigen Fokus einen längerfristigen Plan 
+Wie oben beschrieben, verfolgst du mit dem nachhaltigen Fokus einen längerfristigen Plan.
 
-**nachhaltiger Kampfsport-fokus** hier verfolgst du einen längeren Plan. du hast z.B den Wunsch, dein Bewegungsmuster anzupassen. dann setzt du dir einzelne konkrete Ziele . halte die Ziele schriftlich fest z.B
+**Nachhaltiger Kampfsport-Fokus:** Hier verfolgst du einen längeren Plan. Du hast z. B. den Wunsch, dein Bewegungsmuster anzupassen. Dann setzt du dir einzelne konkrete Ziele. Halte die Ziele schriftlich fest, z. B.:
 
-**Beispiel: automatisiertes Ausweichen**
+**Beispiel: Automatisiertes Ausweichen**
 
-* Anlass: Mirko Langarm hat mich mind. 20 Mal schwer getroffen mit der Schlaghand, ich bin ihm immer reingerannt
-* Wunsch: toten Winkel ausnutzen
-* Ziel Mi - 08.10.: nach jeder Kombination bewege ich mich mit Analysetechnik in den toten Winkel des Partners, so bleibe ich sicher, das gilt für
+* **Anlass:** Mirko Langarm hat mich mindestens 20-mal mit der Schlaghand schwer getroffen, ich bin ihm immer reingerannt.
+* **Wunsch:** toten Winkel ausnutzen
+* **Ziel ab Mi, 08.10.:** Nach jeder Kombination bewege ich mich mit Analysetechnik in den toten Winkel des Partners. So bleibe ich sicher. Das gilt für:
     * Training, Partner mit Partner
     * Pratzentraining
     * freies Sparring
     * SANDSACK, auch beim Sandsack!!
-* Ergebnisprüfung: Sparringstreff am 11.10.: Mirko trifft mich weniger, weil ich es ihm schwerer mache
-* nächszer Step vielleicht: Oberkörper-Rollen??
+* **Ergebnisprüfung:** Sparringstreff am 11.10.: Mirko trifft mich weniger, weil ich es ihm schwerer mache.
+* **Nächster Schritt vielleicht:** Oberkörper-Rollen??
 
-**Beispiel: schnelle Beinarbeit**
+**Beispiel: Schnelle Beinarbeit**
 
-* Anlass: Nils (Trainer) hat vermehrt Bemerkungen über meinen schneckiges Tempo bei den Beinen gemacht . leider hat er recht
-* Wumsch: svhnellere beinarbeit
-* Ziel: November, täglich
-    * 5 min Seilsprungen, ggf. bis 10 steigern
-    * 7 Übungen an Koordinations-Leiter (Karten mit Übungen einpacken)
-    * nach Trainingeinheit zusätzluch 3x 10 Jump-Squats
-* Überprüfung: ich lass Nies ein Video diesen Freitag machen von meinem Sparring. und dann in vier Wochen wieder, dann kann ich das vergleichen
-    
+* **Anlass:** Nils (Trainer) hat vermehrt Bemerkungen über mein Schneckentempo bei der Beinarbeit gemacht. Leider hat er recht.
+* **Wunsch:** schnellere Beinarbeit
+* **Ziel:** November, täglich
+    * 5 min Seilspringen, ggf. auf 10 min steigern
+    * 7 Übungen an der Koordinationsleiter (Karten mit Übungen einpacken)
+    * nach jeder Trainingseinheit zusätzlich 3 × 10 Jump Squats
+* **Überprüfung:** Ich lasse Nils diesen Freitag ein Video von meinem Sparring machen. Und dann in vier Wochen wieder. Dann kann ich vergleichen.

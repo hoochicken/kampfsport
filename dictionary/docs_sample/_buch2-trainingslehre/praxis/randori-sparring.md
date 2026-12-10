@@ -1,4 +1,4 @@
-## Randori & Sparring
+# Randori & Sparring
 
 Als Sparring bezeichnet man einen Übungskampf. Man nennt ihn auch Randori. Hier kann sich der Trainee darin erproben, Techniken spontan und ohne Absprache anzuwenden.
 

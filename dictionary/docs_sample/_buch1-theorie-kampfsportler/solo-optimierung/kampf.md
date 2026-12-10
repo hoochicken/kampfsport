@@ -1,3 +1,7 @@
 # Kampf
 
-technische Vorbereitung Gewicht machen mentale Vorbereitung solodrills Sparring
+* Technische Vorbereitung
+* Gewicht machen
+* Mentale Vorbereitung
+* Solo-Drills
+* Sparring

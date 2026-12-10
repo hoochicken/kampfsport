@@ -1,394 +1,385 @@
-# Hebel 
+# Hebel
 
-## definition
+## Definition
 
-als Hebel bezeichnet man eine Technik, die ein Gelenk beansprucht. die Beanspruchung geht über die natürliche Bewegungsrichtung und Umfang des Gelenks hinaus.
+Als Hebel bezeichnet man eine Technik, die ein Gelenk beansprucht. Die Beanspruchung geht über die natürliche Bewegungsrichtung und den natürlichen Bewegungsumfang des Gelenks hinaus.
 
-**erläuterung**: ein Gelenk hat eine natürliche Bewegungsrichtung und ein natürlichen Bewegungsumfang . innerhalb dieser Richtung(en) und das dieser Umfangs kann sich das gelenk verletzungsfrei bewegen. 
+**Erläuterung:** Ein Gelenk hat eine natürliche Bewegungsrichtung und einen natürlichen Bewegungsumfang. Innerhalb dieser Richtung(en) und dieses Umfangs kann sich das Gelenk verletzungsfrei bewegen.
 
-**Beispiel**: Fingergelenke sind schon die Gelenke sie lassen sich zur Handfläche hin beugen. nicht bewegen lassen sich die Finger zur Seite oder wesentlich über den Handrücken heraus. - ein fingerhebel kann dann z.B die Finger zum Handrücken hin bewegen wollen, oder eine seitliche Verkantung erwirken. beides ist sehr schmerzhaft. warum? war das Gelenk dabei "gebrochen" würde, wenn man diese falsche Beanspruchung weiterführt
+**Beispiel:** Fingergelenke sind Scharniergelenke: Sie lassen sich zur Handfläche hin beugen. Nicht bewegen lassen sich die Finger zur Seite oder wesentlich über den Handrücken hinaus. Ein Fingerhebel kann dann z. B. die Finger zum Handrücken hin bewegen wollen oder eine seitliche Verkantung bewirken. Beides ist sehr schmerzhaft. Warum? Weil das Gelenk dabei „gebrochen“ würde, wenn man diese falsche Beanspruchung weiterführte.
 
-## Gesundheit, Abklopfen, Kommunikation ...
+## Gesundheit, Abklopfen, Kommunikation …
 
-Hebel wirken auf das feste körpergerüst des Partners(Skelett) bzw auch auf den damit verbundenen Sehnenapparat und die Muskulatur. mit einem Hebel übt man Kraft auf diese Körperstrukturen aus . sie können auch geschädigt werden. 
+Hebel wirken auf das feste Körpergerüst des Partners (Skelett) bzw. auch auf den damit verbundenen Sehnenapparat und die Muskulatur. Mit einem Hebel übt man Kraft auf diese Körperstrukturen aus. Sie können dabei auch geschädigt werden.
 
-in der Regel (aber nicht immer) kündigt sich diese Schädigung durch ein Schmerzempfinden an. daher ist beständig Kommunikation zwischen beiden Partnern grundlegend um die Gesundheit beider zu erhalten.
+In der Regel (aber nicht immer) kündigt sich diese Schädigung durch Schmerz an. Daher ist beständige Kommunikation zwischen beiden Partnern grundlegend, um die Gesundheit beider zu erhalten.
 
-**gehebelte person**
+**Gehebelte Person**
 
-die Person, die gerade gehebelt wird, muss den Partner mitteilen, wenn der Hebel "drinnen" = wirksam ist. dies kann sie über:
+Die Person, die gerade gehebelt wird, muss dem Partner mitteilen, wenn der Hebel „drin“ = wirksam ist. Das kann sie über:
 
-* tappen am Boden (laut, bitte!)
-* tappen am partner (wird sicher wahrgenommen
-* verbale äusserung wie "tap, tap", "achtung, jetzt langsam", "STOP!", "aua"
+* Tappen am Boden (laut, bitte!)
+* Tappen am Partner (wird sicher wahrgenommen)
+* verbale Äußerungen wie „Tap, tap“, „Achtung, jetzt langsam“, „STOPP!“, „Aua“
 
-"tappen" meint dabei das Klatschen mit der Hand auf den Boden oder eben am Körper des Partners. im Falle eines Kampfes bedeutet das tappen, dass man aufgibt.
+„Tappen“ meint dabei das Klatschen mit der Hand auf den Boden oder eben auf den Körper des Partners. Im Kampf bedeutet das Tappen, dass man aufgibt.
 
-das Tappen sollte dann erfolgen, wenn der Hebel sicher drin ist gleich wirksam. man muss **nicht** bis zur Schmerzgrenze abwarten. das ist sogar nicht ratsam. nimm mal an, ihr macht ein Abend langarmstrich Hebel und du bekommst hundertmal den armstrichhebel in großer Intensität gezogen. so machst du auf lange Sicht dein Ellenbogen kaputt. hier ist das ratsam, den Hebel ein vielleicht zweimal ein bisschen intensiver ziehen zu lassen, ansonsten aber in einer **schutzbeugung** zu bleiben.
+Das Tappen sollte dann erfolgen, wenn der Hebel sicher drin, also wirksam ist. Man muss **nicht** bis zur Schmerzgrenze abwarten. Das ist sogar nicht ratsam. Nimm mal an, ihr übt einen Abend lang Armstreckhebel, und du bekommst den Armstreckhebel hundertmal mit großer Intensität gezogen. So machst du dir auf lange Sicht deinen Ellenbogen kaputt. Hier ist es ratsam, den Hebel vielleicht ein- oder zweimal etwas intensiver ziehen zu lassen, ansonsten aber in einer **Schutzbeugung** zu bleiben.
 
-**aufmerksamkeit beim hebelausführenden**
+**Aufmerksamkeit beim Hebelausführenden**
 
-bei einem Hebel setzt man einen gewissen Körperteil unter Spannung. diese Spannung überträgt sich vom gehäkelten Körperteil z.B Arm auf den gesamten Körper Punkt oft ist der Partner bemüht leichte Ausweichbewegung durchzuführen, um den Hebel abzumildern. diese Spannung kannst du wahrnehmen Punkt du siehst zum Beispiel wie sich die Hüfte des Partners hebt oder ein leichtes Eindrehen der Schulter erfolgt. neben dieser Zeichen, dass der Hebel bereits wirksam ist. zieh dann also nicht voll durch, sondern frag lieber zurück: "kommt der Hebel? kommt der Hebel?"
+Bei einem Hebel setzt man ein bestimmtes Körperteil unter Spannung. Diese Spannung überträgt sich vom gehebelten Körperteil, z. B. dem Arm, auf den gesamten Körper. Oft ist der Partner bemüht, leichte Ausweichbewegungen durchzuführen, um den Hebel abzumildern. Diese Spannung kannst du wahrnehmen. Du siehst zum Beispiel, wie sich die Hüfte des Partners hebt oder wie er die Schulter leicht eindreht. Das sind Zeichen dafür, dass der Hebel bereits wirksam ist. Zieh dann also nicht voll durch, sondern frag lieber nach: „Kommt der Hebel? Kommt der Hebel?“
 
-**geschichte**: auf der submissao in Karlsruhe war es interessant, die Kämpfe schlechte spezifisch zu beobachten. auf den **frauenmatten** wurden Armstreckhebel gezogen. die Kämpferinnen sind (auch im größten Stress des Kampfes!) an diese Hebel äußerst vorsichtig herangegangen und haben sie langsam zugezogen. soweit ich mich erinnere, hat sich keine Kämpferin verletzt. alle hatten Zeit, **rechtzeitig abzuklopfen**, und tazen dies auch. auf der **männermatte** hatte ich das Gefühl, dass in jedem zweiten Kampf ein Arm gebrochen wurde. viele Leute sind von der Matte gelaufen und haben sich ihren **Ellenbogen** gehalten. ist es das Testosteron? was auch immer es ist, es ist kacke für den unterlegenen . überlege dir gut, ob du den Kampf gewinnen willst und den anderen für **ein Jahr Trainings"pause"** damit anmeldest.
+**Geschichte:** Bei der Submissão in Karlsruhe war es interessant, die Kämpfe geschlechtsspezifisch zu beobachten. Auf den **Frauenmatten** wurden Armstreckhebel gezogen. Die Kämpferinnen sind (auch im größten Stress des Kampfes!) äußerst vorsichtig an diese Hebel herangegangen und haben sie langsam zugezogen. Soweit ich mich erinnere, hat sich keine Kämpferin verletzt. Alle hatten Zeit, **rechtzeitig abzuklopfen**, und taten das auch. Auf der **Männermatte** hatte ich das Gefühl, dass in jedem zweiten Kampf ein Arm gebrochen wurde. Viele Leute sind von der Matte gelaufen und haben sich den **Ellenbogen** gehalten. Ist es das Testosteron? Was auch immer es ist, es ist kacke für den Unterlegenen. Überlege dir gut, ob du den Kampf gewinnen und den anderen damit in **ein Jahr Trainings„pause“** schicken willst.
 
-**schmerzlose hebel bis zum "knack"**
+**Schmerzlose Hebel bis zum „Knack“**
 
-besondere Vorsicht ist bei Hebel geboten, die nicht weh tun. beispielsweise bei einem Knie Drehhebel empfindet man zunächst keinen Schmerz. der Schmerz kommt erst, sobald alle Bänder gerissen sind. und dann ist das Knie so ziemlich zerstört. als Trainer: mache deine Trainees unbedingt darauf aufmerksam, dass Sie vorsichtig bei diesen Hebeln umgehen. als Trainee: über diese Techniken immer langsam und vorsichtig aus!
+Besondere Vorsicht ist bei Hebeln geboten, die nicht wehtun. Beispielsweise empfindet man bei einem Kniedrehhebel zunächst keinen Schmerz. Der Schmerz kommt erst, sobald alle Bänder gerissen sind. Und dann ist das Knie so ziemlich zerstört. Als Trainer: Mach deine Trainees unbedingt darauf aufmerksam, dass sie mit diesen Hebeln vorsichtig umgehen. Als Trainee: Übe diese Techniken immer langsam und vorsichtig!
 
 ## Drei-Punkt-Theorie
 
-ein Gelenk ist die Verbindung zwischen zwei Knochen. möchte man dieses Gelenk brechen, so gilt es beide Knochen zu kontrollieren und Armgelenk selbst Kraft auszuüben. man braucht also genau drei Punkte, um ein Gelenk zu brechen. das Einspannen der Knochen mit zwei einspann-Punkten, und einen dritten brech-punkt zur Krafteinwirkung direkt am gelenk. je weiter die einspannpunkte von Gelenk entfernt sind, um so eine größere Hebelwirkung erreicht man und umso leichter brichst du das Gelenk.
+Ein Gelenk ist die Verbindung zwischen zwei Knochen. Möchte man dieses Gelenk brechen, gilt es, beide Knochen zu kontrollieren und am Gelenk selbst Kraft auszuüben. Man braucht also genau drei Punkte, um ein Gelenk zu brechen: zwei Einspannpunkte zum Einspannen der Knochen und einen dritten Brechpunkt zur Krafteinwirkung direkt am Gelenk. Je weiter die Einspannpunkte vom Gelenk entfernt sind, umso größer ist die Hebelwirkung und umso leichter brichst du das Gelenk.
 
-**einfaches Bild**: stell dir über einen Bach vor als einfache Brücke.  sie besteht nur aus einem einzigen Brett. wenn du nun genau in der Mitte des Bretts anfängst zu springen, hast du gute Chancen dieses zu brechen. das ist eine einfache Vorstellung, verdeutlicht dir aber wie grundsätzlich ein Hebel funktioniert. dies ist aber nicht die ideale Vorstellung eines hebels. du kannst doch wesentlich besser brechen
+**Einfaches Bild:** Stell dir eine einfache Brücke über einen Bach vor. Sie besteht nur aus einem einzigen Brett. Wenn du nun genau in der Mitte des Bretts anfängst zu springen, hast du gute Chancen, es zu brechen. Das ist eine einfache Vorstellung, verdeutlicht dir aber, wie ein Hebel grundsätzlich funktioniert. Es ist aber nicht die ideale Vorstellung eines Hebels. Du kannst noch wesentlich besser brechen.
 
-durch ein bisschen Springen wirst du die obere Brücke sicherlich ein zwei bekommen. aber: es ist die einzige Möglichkeit und vor allem ist es die Glücks- und effektivste? verzeih mir, wenn ich kurz das Bild wechsle, denn jetzt befinden wir uns in McDonald's und sitzen an einem Tischchen.
+Durch ein bisschen Springen wirst du die Brücke sicherlich entzweibekommen. Aber: Ist das die einzige Möglichkeit, und vor allem, ist es die klügste und effektivste? Verzeih mir, wenn ich kurz das Bild wechsle, denn jetzt befinden wir uns bei McDonald's und sitzen an einem Tischchen.
 
-**differenzierteres Bild**: du sitzt an einem Essenstisch und vor dir ist ein Strohhalm. wie würdest du diesen Strohhalm knicken? am einfachsten ist es den Strohhalm an einem Ende auf der Tischplatte zu fixieren. mit der anderen Hand drückst du den Strohhalm in der Mitte ein. dann  führst du das freie Ende nach oben, radial um den geknickten Mittelpunkt herum. das freie Ende des Strohhalms versuchst du, auf das fixe Ende auf den Tisch abzulegen.
+**Differenzierteres Bild:** Du sitzt an einem Esstisch, und vor dir liegt ein Strohhalm. Wie würdest du diesen Strohhalm knicken? Am einfachsten ist es, den Strohhalm an einem Ende auf der Tischplatte zu fixieren. Mit der anderen Hand drückst du den Strohhalm in der Mitte ein. Dann führst du das freie Ende nach oben, radial um den geknickten Mittelpunkt herum. Das freie Ende des Strohhalms versuchst du auf das fixierte Ende auf dem Tisch abzulegen.
 
 ## Fixpunkt, Fulkrum, Hebelpunkt
 
-nun gilt es die Nomenklatur zu erklären: 
+Nun gilt es, die Nomenklatur zu erklären:
 
-* Fixpunkt: das am Tisch fixierte Ende des Strohhalms
-* Fixpart: der am Tisch fixierte Teil des Strohhalms
-* Fulkrum: der eingedrückten Punkt in der Mitte, es ist der Drehpunkt oder das Fulkrum*). um diesen herum wird der Hebelarm gedreht
-* Hebelpart: das bewegte Ende des Strohhalms . (eigentlich wollte ich es Hebelarm nennen. aber das gibt dann zu viel Verwirrung weil Arm auch ein Körperteil bezeichnet)
-* Hebelpunkt: das entfernte Ende des Strohhalms, da sich bewegt. der hebelschub. liegt möglich weit außen, damit man eine bessere (physikalische) Hebelwirkung erzeugt
-* Bruchvektor: die optimale Richtung, in welche der hebelpunkt bewegt werden muss, um Schaden am Gelenk zu erzeugen; in der Regel 90° zum Hebelpart
+* **Fixpunkt:** das am Tisch fixierte Ende des Strohhalms
+* **Fixpart:** der am Tisch fixierte Teil des Strohhalms
+* **Fulkrum:** der eingedrückte Punkt in der Mitte, also der Drehpunkt oder das Fulkrum\*). Um diesen herum wird der Hebelarm gedreht.
+* **Hebelpart:** das bewegte Ende des Strohhalms. (Eigentlich wollte ich es Hebelarm nennen. Aber das stiftet zu viel Verwirrung, weil „Arm“ auch ein Körperteil bezeichnet.)
+* **Hebelpunkt:** das entfernte Ende des Strohhalms, das sich bewegt. Der Hebelpunkt liegt möglichst weit außen, damit man eine bessere (physikalische) Hebelwirkung erzeugt.
+* **Bruchvektor:** die optimale Richtung, in die der Hebelpunkt bewegt werden muss, um Schaden am Gelenk zu erzeugen; in der Regel 90° zum Hebelpart
 
-**beispiel: armstreckhebel am boden** 
+**Beispiel: Armstreckhebel am Boden**
 
-* hebelziel: das Gliedmaß oder Körperteil, das gehäkelt werden
-* Fixpunkt: die am Boden liegende Schulter des gehebelten arms 
-* Fixpart: der Oberarm das gehäkelten arms, gegebenenfalls am Boden auflegen, wahrscheinlich eher ein bisschen in der Luft
-* Fulkrum: morgen früh das Ellenbogengelenk, im vorliegenden Fall am untersten Ende des Unterarms
-* Hebelpart: Unterarm des gehebekten armd 
-* Hebelschubpunkt: wir sind so weit unten ist das äußere Ende des geliebelten Arms  = das fixierte habdgelenk
-* Bruchvektor: die optimale Richtung, in welche der hebelpunkt bewegt werden muss, um Schaden am Gelenk zu erzeugen: in der Regel 90° zum Hebelpart abweichend der natürlichen Bewegungsrichtung des Gelenks
-* fulkrumträger: der Punkt deines Körpers, dass du am vollkommen ansetzt, um darum herum den Hebel zu führen und das hebeltziel brechen
+* **Hebelziel:** das Gliedmaß oder Körperteil, das gehebelt wird
+* **Fixpunkt:** die am Boden liegende Schulter des gehebelten Arms
+* **Fixpart:** der Oberarm des gehebelten Arms, gegebenenfalls am Boden aufliegend, wahrscheinlich eher ein bisschen in der Luft
+* **Fulkrum:** das Ellenbogengelenk, im vorliegenden Fall am untersten Ende des Unterarms
+* **Hebelpart:** Unterarm des gehebelten Arms
+* **Hebelpunkt:** möglichst weit unten, das äußere Ende des gehebelten Arms = das fixierte Handgelenk
+* **Bruchvektor:** die optimale Richtung, in die der Hebelpunkt bewegt werden muss, um Schaden am Gelenk zu erzeugen: in der Regel 90° zum Hebelpart, abweichend von der natürlichen Bewegungsrichtung des Gelenks
+* **Fulkrumträger:** der Punkt deines Körpers, den du am Fulkrum ansetzt, um darum herum den Hebel zu führen und das Hebelziel zu brechen
 
-*) "gib mir einen festen Punkt im Universum und ich bewege die Welt*, oder so ähnlich ...
+\*) „Gib mir einen festen Punkt im Universum, und ich bewege die Welt“, oder so ähnlich …
 
 ## Vektor und Verkantung
 
-Ein Gelenk ist oft nur in eine bestimmte Richtung brechbar. Daher benötigen Fix- und Hebelpunkt ebenfalls eine Vorgabe in der Richtung. Das heisst, das der Partner darf sich nicht "aus dem Hebel herauswinden" dürfen können.
+Ein Gelenk ist oft nur in eine bestimmte Richtung brechbar. Daher benötigen Fix- und Hebelpunkt ebenfalls eine Vorgabe in der Richtung. Das heißt, der Partner darf sich nicht „aus dem Hebel herauswinden“ können.
 
-Die optimale Richtung, in welche der hebelpunkt bewegt werden muss, um Schaden am Gelenk zu erzeugen: in der Regel 90° zum Hebelpart abweichend der natürlichen Bewegungsrichtung des Gelenks.
+Die optimale Richtung, in die der Hebelpunkt bewegt werden muss, um Schaden am Gelenk zu erzeugen, liegt in der Regel bei 90° zum Hebelpart, abweichend von der natürlichen Bewegungsrichtung des Gelenks.
 
-ihr seid noch erwähnen, das Hebel auf zwei Art wirken können sie können sich richten
+Hier sei noch erwähnt, dass Hebel auf zwei Arten wirken können. Sie können sich richten:
 
-* gegen das Skelett , also gegen **Knochen**, den festen, stabilen Part des Körpers => **knochenbruch** möglich
-* gegen das **Körpergewebe**, also Muskulatur, Sehnen und  Bandapparat . dadurch erfolgt eine Überbelastung des umgebenden Gewebes => Sehenabriss, Kapselriss, Muskel(ab)riss
+* gegen das Skelett, also gegen **Knochen**, den festen, stabilen Teil des Körpers ⇒ **Knochenbruch** möglich
+* gegen das **Körpergewebe**, also Muskulatur, Sehnen und Bandapparat. Dadurch wird das umgebende Gewebe überlastet ⇒ Sehnenabriss, Kapselriss, Muskel(ab)riss
 
-( hier noch mal zur Klärung: ich bin medizinischer Laie, kein Arzt oder Physio oder Ostheo . Dies ist der Versuch, Hebetechniken begreifbar zu machen und dir medizinisch näher zu bringen)
+(Hier noch mal zur Klärung: Ich bin medizinischer Laie, keine Ärztin, Physiotherapeutin oder Osteopathin. Dies ist der Versuch, Hebeltechniken begreifbar zu machen und sie dir medizinisch näherzubringen.)
 
-hier sind mehrere Fälle zu unterscheiden
+Hier sind mehrere Fälle zu unterscheiden:
 
-**beugende Hebel**
+**Beugende Hebel**
 
-beim beugenden Hebel wird ein Gelenk gebeugt. dann wird Kraft ausgeübt und das Gelenk weiter in die Richtung gebeugt, obwohl es dafür kein Spiel hat. dieser hebel bietet sich vor allem bei scharniergelenken an.
+Beim beugenden Hebel wird ein Gelenk gebeugt. Dann wird Kraft ausgeübt und das Gelenk weiter in diese Richtung gebeugt, obwohl es dafür kein Spiel hat. Dieser Hebel bietet sich vor allem bei Scharniergelenken an.
 
-**Beispiel**: Handbeugehebel. die Hand ist zur Beruhigung von etwa 90° nach innen möglich. Winkel deine rechte Hand und 90°, drücke auf den Handrücken der rechten Hand und führe diese Beugung weiter. dabei entsteht eine Spannung auf der Außenseite der Hand. diese Spannung wird allmählich zum Schmerz.
+**Beispiel:** Handbeugehebel. Die Hand lässt sich um etwa 90° nach innen beugen. Winkle deine rechte Hand um 90° an, drücke auf den Handrücken der rechten Hand und führe die Beugung weiter. Dabei entsteht eine Spannung auf der Außenseite der Hand. Diese Spannung wird allmählich zum Schmerz.
 
-**streckende hebel**
+**Streckende Hebel**
 
-beim streckenden Hebel wird ein Gelenk gestreckt. dann wird Kraft ausgeübt und das Gelenk weiter in die Richtung gestreckt. dieser hebel bietet sich vor allem bei scharniergelenken an.
+Beim streckenden Hebel wird ein Gelenk gestreckt. Dann wird Kraft ausgeübt und das Gelenk weiter in diese Richtung gestreckt. Dieser Hebel bietet sich vor allem bei Scharniergelenken an.
 
-**Beispiel**: beim armstrichhebel wird der Arm gestreckt und der Ellenbogen als vollkommen verwendet. das Scharniergelenk des Ellenbogens wird über seine natürliche 180 Grad an Winkelung hinaus beansprucht. es erfolgt ein Bruch des Ellenbogens, exakter: der Elle im Bereich des Ellenbogens.
+**Beispiel:** Beim Armstreckhebel wird der Arm gestreckt und der Ellenbogen als Fulkrum verwendet. Das Scharniergelenk des Ellenbogens wird über seine natürlichen 180 Grad Winkel hinaus beansprucht. Es erfolgt ein Bruch des Ellenbogens, genauer: der Elle im Bereich des Ellenbogens.
 
-**abweichende hebelrichtung = verkantung**
+**Abweichende Hebelrichtung = Verkantung**
 
-die abweichende Hebel Richtung bezeichnet eine Richtung, für die das Gelenk überhaupt nicht vorgesehen ist. dies ist eher Scharniergelenk möglich weniger bei bei Kugelgelenken. ein Scharniergelenk bewegt sich um eine Achse herum. eine abweichenden Bewegung zieht man den Hebel nicht um die Achse herum, sondern in Richtung der Achse. wie? Beispiel fingerhebel die Finger sind zum Handrücken und zur Handfläche hin recht beweglich. bei einer abweichenden hebelrichtung bewegst Du sie seitwärts. dies bezeichnet man auch als Verkantung. bietet sich vor allem bei scharniergelenken an.
+Die abweichende Hebelrichtung bezeichnet eine Richtung, für die das Gelenk überhaupt nicht vorgesehen ist. Das ist eher bei Scharniergelenken möglich, weniger bei Kugelgelenken. Ein Scharniergelenk bewegt sich um eine Achse herum. Bei einer abweichenden Bewegung zieht man den Hebel nicht um die Achse herum, sondern in Richtung der Achse. Wie? Beispiel Fingerhebel: Die Finger sind zum Handrücken und zur Handfläche hin recht beweglich. Bei einer abweichenden Hebelrichtung bewegst du sie seitwärts. Das bezeichnet man auch als Verkantung. Sie bietet sich vor allem bei Scharniergelenken an.
 
-diese verkantungen sind vor allem  möglich bei Fingern, Ellenbogen (aufgrund der Beweglichkeit der Schulter etwas schwer zu arrangieren) und Kniegelenk. 
+Diese Verkantungen sind vor allem bei Fingern, Ellenbogen (aufgrund der Beweglichkeit der Schulter etwas schwer zu arrangieren) und Kniegelenk möglich.
 
-**torsionshebel**
+**Torsionshebel**
 
-torsionshebel sind Hebel die man durch Drehen erwirkt. dieser hebel bietet sich vor allem bei kugel- und eigelenken an.
+Torsionshebel sind Hebel, die man durch Drehen bewirkt. Dieser Hebel bietet sich vor allem bei Kugel- und Eigelenken an.
 
-dieser Hebel sind in der Regel etwas aufwendiger. denn bei den Kugelgelenken handelt es sich um die großen Gelenke des Körpers: Schulter und Hüftgelenke. die Herausforderung liegt darin, den fixen Part zu erzeugen und den hebelbad so Einflüssen zu können, dass man eine torsionsbewegung erreicht
+Diese Hebel sind in der Regel etwas aufwendiger. Denn bei den Kugelgelenken handelt es sich um die großen Gelenke des Körpers: Schulter- und Hüftgelenke. Die Herausforderung liegt darin, den Fixpart zu erzeugen und den Hebelpart so beeinflussen zu können, dass man eine Torsionsbewegung erreicht.
 
 ## Unterschied von Hebeltechniken am Boden und im Stand
 
-**Am Boden** kann man den Partner so platzieren, dass der Boden automatisch den fixpart erzeugt. daher ist es einfach, ein armstreckhebel durchzuführen. denn ein großer Teil der Fixierung übernimmt der Boden bzw. die Schwerkraft bzw. die physikalischen beschränkungen, die 3-dimensionalen festen Körper auferlegen sind.
+**Am Boden** kann man den Partner so platzieren, dass der Boden automatisch den Fixpart erzeugt. Daher ist es einfach, einen Armstreckhebel durchzuführen. Denn einen großen Teil der Fixierung übernimmt der Boden bzw. die Schwerkraft bzw. die physikalischen Beschränkungen, die festen dreidimensionalen Körpern auferlegt sind.
 
-**im Stand** hingegen, ist es schwer einen fixpart zu erzeugen. gerade an großen Gliedmaßen ist es schwer. hier entsteht der Fixpart oft durch Schwerkraft und Trägheit der Masse. eine wirkliche Fixierung des fixparts gibt es nicht. (oft könnte sich der Partner durch einen aus dem Stand gesprungenen Flic Flac sich befreien, theoretisch!) im Stand ist es wesentlich schwerer einen Hebel durchzuführen.
+**Im Stand** hingegen ist es schwer, einen Fixpart zu erzeugen, gerade an großen Gliedmaßen. Hier entsteht der Fixpart oft durch Schwerkraft und Trägheit der Masse. Eine wirkliche Fixierung des Fixparts gibt es nicht. (Oft könnte sich der Partner durch einen aus dem Stand gesprungenen Flickflack befreien, theoretisch!) Im Stand ist es wesentlich schwerer, einen Hebel durchzuführen.
 
-## verletzungsgefahr im stand
+## Verletzungsgefahr im Stand
 
-die Verletzungsgefahr im Stand ist wesentlich größer. denn grundsätzlich gibt es die Möglichkeit, dass ein oder beide Partner fallen und der Hebel sehr unglücklich wird und ein Bruch erfolgt. hingegwn: da man im Boden (fast) nicht mehr wirklich fallen kann, gibt es diese Gefahr dort nicht oder nur sehr selten.
+Die Verletzungsgefahr im Stand ist wesentlich größer. Denn grundsätzlich besteht die Möglichkeit, dass einer oder beide Partner fallen, der Hebel sehr unglücklich wirkt und ein Bruch erfolgt. Da man am Boden hingegen (fast) nicht mehr fallen kann, gibt es diese Gefahr dort nicht oder nur sehr selten.
 
-stell dir mal vor , was ein schwerthandwurf (shionage), armstreckhebel, handdrehhebel (Kote hineri), fingerhebel an Schaden beim Partner anrichtet. wir sprechen hier von einer Verletzungspause von einem Jahr, wenn die Rotatorenmanschette zerstört ist. wenn das überhaupt mal wieder wird!
+Stell dir mal vor, was ein Schwerthandwurf (Shiho-nage), ein Armstreckhebel, ein Handdrehhebel (Kote-hineri) oder ein Fingerhebel beim Partner an Schaden anrichten kann. Wir sprechen hier von einer Verletzungspause von einem Jahr, wenn die Rotatorenmanschette zerstört ist. Wenn das überhaupt wieder wird!
 
-hinweis: hier folgt wieder der Hinweis, dass wir im Kampfsport zwar Kampf trainieren aber dennoch nur darauf bedacht sind, niemanden zu verletzen
+Hinweis: Hier folgt wieder der Hinweis, dass wir im Kampfsport zwar Kampf trainieren, aber dennoch darauf bedacht sind, niemanden zu verletzen.
 
-## hebel erarbeiten - traditionell
+## Hebel erarbeiten – traditionell
 
-traditionelle Hebetechniken vor allem im Stand sind vergleichsweise einfach zu erlangen. im traditionellen Jujitsu zum Beispiel wird der Angriff angesagt. 
+Traditionelle Hebeltechniken, vor allem im Stand, sind vergleichsweise einfach zu erlernen. Im traditionellen Jiu-Jitsu zum Beispiel wird der Angriff angesagt.
 
-**als verteidiger**: kannst du dich durch diese Formelhaftigkeit sehr gut darauf einstellen welcher Angriff kommt (z.B ein Punch) diesen abwehren und dann in einen Armstreckhebel übergehen. durch diese Formelhaftigkeit ist gesichert, dass du diese Technik gut üben kannst. 
+**Als Verteidiger** kannst du dich durch diese Formelhaftigkeit sehr gut darauf einstellen, welcher Angriff kommt (z. B. ein Punch), ihn abwehren und dann in einen Armstreckhebel übergehen. Durch diese Formelhaftigkeit ist gesichert, dass du die Technik gut üben kannst.
 
-**als angreifer** hast du die Sicherheit, welche Technik gleich kommen wird. dadurch kannst du dich auf diese Hebeltechnik einstellen und entsprechend diese Technik begleiten. so verhinderst du eine eigene Verletzung . darüber hinaus kannst Du kontrolliert gegen Techniken trainieren. (natürlich kann man sich auch einfach wehren, dass es aber verletzungsanfällig und wenn man dann hinfällt ist der Arm kaputt.)
+**Als Angreifer** hast du die Sicherheit, welche Technik gleich kommen wird. Dadurch kannst du dich auf diese Hebeltechnik einstellen und sie entsprechend begleiten. So verhinderst du eine eigene Verletzung. Darüber hinaus kannst du kontrolliert gegen Techniken trainieren. (Natürlich kann man sich auch einfach wehren, das ist aber verletzungsanfällig, und wenn man dann hinfällt, ist der Arm kaputt.)
 
-diese traditionelle Trainingsform ermöglicht es, die Hebel auch im stand kontrolliert und sicher trainieren zu können. dadurch bekommst du ein grundlegendes und äußerst wichtiges Verständnis zur Funktionsweise der Hebel. was du wahrscheinlich eher nicht lernst, ist, wie man im Freikampf in einen solchen Hebel kommt. denn das ist schier unmöglich, umindest wenn der Gegner Erfahrung in modernen, schellen Kampfsportarten hat
+Diese traditionelle Trainingsform ermöglicht es, die Hebel auch im Stand kontrolliert und sicher zu trainieren. Dadurch bekommst du ein grundlegendes und äußerst wichtiges Verständnis für die Funktionsweise der Hebel. Was du wahrscheinlich eher nicht lernst, ist, wie man im Freikampf in einen solchen Hebel kommt. Denn das ist schier unmöglich, zumindest wenn der Gegner Erfahrung in modernen, schnellen Kampfsportarten hat.
 
-**geschichte**: ein partner hat sich gefreut, dass die hebel so wunderbar klappen: bei anderen partnern würde das nicht gehen. (es ging um einen handgelenkshebel nach punch.) daraufhin habe ich mehrmals konsequent mein Arm nicht mit der 60°-Bewegung mitgedreht. da hat er erkannt, dass eine Technik nicht nur von Körper des Partners abhängig ist, sondern auch von der Bereitschaft eine Technik zuzulassen. dies hat ihn leider (glücklicherweise) auch der Illusion beraubt, dass diese Technik funktionieren könnte ... nicht einmal bei einem so schwächlichen, kleinen Partner wie mir. 
+**Geschichte:** Ein Partner hat sich gefreut, dass die Hebel bei mir so wunderbar klappen; bei anderen Partnern würde das nicht gehen. (Es ging um einen Handgelenkshebel nach einem Punch.) Daraufhin habe ich meinen Arm mehrmals konsequent nicht mit der 60°-Bewegung mitgedreht. Da hat er erkannt, dass eine Technik nicht nur vom Körper des Partners abhängt, sondern auch von der Bereitschaft, eine Technik zuzulassen. Das hat ihn leider (glücklicherweise) auch der Illusion beraubt, dass diese Technik funktionieren könnte … nicht einmal bei einer so schwächlichen, kleinen Partnerin wie mir.
 
-**WICHTIG: Verletzungsgefahr!** Hebel im Stand und im Freikampf sind gefährlich. hintergrund ist der, dass auf der Matte zwei große schwere Körper stehen die auf ein kleines Gelenk einwirken können. einmal gestolpert und einer der beiden Partner kann zwei Jahre lang nicht mehr trainieren. daher Hebel im Stand niemals bei einem Freikampf anwenden. was ihr aber machen könnt, ist folgendes: 
+**WICHTIG: Verletzungsgefahr!** Hebel im Stand und im Freikampf sind gefährlich. Hintergrund ist, dass auf der Matte zwei große, schwere Körper stehen, die auf ein kleines Gelenk einwirken können. Einmal gestolpert, und einer der beiden Partner kann zwei Jahre lang nicht mehr trainieren. Daher Hebel im Stand niemals im Freikampf anwenden. Was ihr aber machen könnt, ist Folgendes:
 
-## Henka Waza
+## Henka-Waza
 
-Henka Vasa bezeichnet den Übergang von einer Technik in die andere Technik. es ist eine Übungsform wie ein Tanz, beide Partner arbeiten hier gemeinsam. die ganze Zeit besteht Körperkontakt. und das funktioniert wie folgt
+Henka-Waza bezeichnet den Übergang von einer Technik in eine andere. Es ist eine Übungsform wie ein Tanz, beide Partner arbeiten hier gemeinsam. Die ganze Zeit besteht Körperkontakt. Das funktioniert wie folgt:
 
-übt mit ganz langsamen Angriffen im Stand und geht von einer gegentechnik in den Hebel über von dieser Gegend gegen diese Technik wieder ein gegenhebel so dass ihr eine ganz ganz langsame Technik Ausführung hat. so könnt ihr sicher und mit Spaß trainieren.
+Übt mit ganz langsamen Angriffen im Stand. Geht von einer Gegentechnik in den Hebel über, gegen diese Technik wieder in einen Gegenhebel und so weiter, sodass ihr eine ganz, ganz langsame Technikausführung habt. So könnt ihr sicher und mit Spaß trainieren.
 
-**licht aus ...**: gerne könnt ihr auch das Licht ausmachen während dieser Übung und euch ganz sanft und locker bewegen. diese Übung ist äußerst spannend weil man die Position des anderen fühlt über den Körperkontakt Punkt wenn du zum Beispiel nur den Unterarm in der Hand hast kannst du aus dem Winkel schließen und der Spannung, wo die Schulter des Partners steht und welches Verhältnis sie zum Körper hat Punkt daher weißt du auch, wie der Partner gerade steht. das ist eine super Übung für die Körperschulung und Orientierung im Raum
+**Licht aus …:** Gerne könnt ihr während dieser Übung auch das Licht ausmachen und euch ganz sanft und locker bewegen. Diese Übung ist äußerst spannend, weil man die Position des anderen über den Körperkontakt fühlt. Wenn du zum Beispiel nur den Unterarm in der Hand hast, kannst du aus dem Winkel und der Spannung schließen, wo die Schulter des Partners steht und in welchem Verhältnis sie zum Körper steht. Daher weißt du auch, wie der Partner gerade steht. Das ist eine super Übung für die Körperschulung und die Orientierung im Raum.
 
-## hebel-Prinzipien
+## Hebel-Prinzipien
 
-wenn man flexibel und anwendungsbezogen trainiert, so muss man sich jeden Hebel erarbeiten. hierbei sind die folgenden prinzipien ausschlaggebend
+Wenn man flexibel und anwendungsbezogen trainiert, muss man sich jeden Hebel erarbeiten. Dabei sind die folgenden Prinzipien ausschlaggebend.
 
-**position before submission**
+**Position before Submission**
 
-Sicherheit geht vor: zuerst wie die eigene Position sichergestellt Punkt ziel ist es, den Partner einigermaßen zu kontrollieren. erst danach denkt man darüber nach, den Partner zu besiegen.
+Sicherheit geht vor: Zuerst wird die eigene Position sichergestellt. Ziel ist es, den Partner einigermaßen zu kontrollieren. Erst danach denkt man darüber nach, den Partner zu besiegen.
 
-hintergrund: um einen Hebel zu ziehen oder eine andere submission durchzuführen, gilt es viele Details zu beachten. vor allem die Kontrolle des Körpers des Partners ist dabei wichtig. wenn man zu viel Eile hat, vergisst man wichtige Details. und jedes vergessene Detail ermöglicht eine escape. dann ist nicht nur der sicher geglaubte hebe verloren, sondern auch die Position. eine übereilte submission führt zum  Verlust der Position, und damit zu große Nachteil.
+Hintergrund: Um einen Hebel zu ziehen oder eine andere Submission durchzuführen, gilt es, viele Details zu beachten. Vor allem die Kontrolle des Körpers des Partners ist dabei wichtig. Wenn man es zu eilig hat, vergisst man wichtige Details. Und jedes vergessene Detail ermöglicht einen Escape. Dann ist nicht nur der sicher geglaubte Hebel verloren, sondern auch die Position. Eine übereilte Submission führt zum Verlust der Position und damit zu großem Nachteil.
 
-**isolation des hebelziels**
+**Isolation des Hebelziels**
 
-ein Hebel zu erarbeiten heißt ein Gliedmaß des Partners zu isolieren. diese Isolation erreicht man durch
+Einen Hebel zu erarbeiten heißt, ein Gliedmaß des Partners zu isolieren. Diese Isolation erreicht man durch:
 
 * Griffe
 * Scheinangriffe und Täuschungen
 * Blenden des Partners
-* Kontrolle anderer Gliedmassen
+* Kontrolle anderer Gliedmaßen
 
-dadurch ist es möglich, mit mehreren eigenen Gliedmaßen an dem isolierten einzelnen Gliedmaß des anderen zu arbeiten. 
+Dadurch ist es möglich, mit mehreren eigenen Gliedmaßen an dem isolierten einzelnen Gliedmaß des anderen zu arbeiten.
 
-* quantitative Übermacht: mit mehreren Gliedmaßen an einem isolierten einzelnen Gliedmaß arbeiten beispielsweise mit zwei Armen gegen einarm
-* qualitative Übermacht: mit starken Gliedmaßen an schwachen Gliedmaßen arbeiten, beispielsweise mit dem Arm gegen ein Handgelenk
+* **Quantitative Übermacht:** mit mehreren Gliedmaßen an einem isolierten einzelnen Gliedmaß arbeiten, beispielsweise mit zwei Armen gegen einen Arm
+* **Qualitative Übermacht:** mit starken Gliedmaßen an schwachen Gliedmaßen arbeiten, beispielsweise mit dem Arm gegen ein Handgelenk
 
-das ist einfache Mathematik: **2 ist stärker als 1**.
+Das ist einfache Mathematik: **2 ist stärker als 1.**
 
-**kraft durch hebel**
+**Kraft durch Hebel**
 
-je weiter außen du ein Gliedmaß greifst, umso größer ist die Kraft die Du darauf anwenden kannst. typisches Beispiel wäre ein Armstreckhebel. stell dir vor du ziehst den armba kurz über dem Ellenbogengelenk. der Gegner hat es dann sehr einfach seinen Arm zu beugen und das Gelenk zu schützen. je weiter außen du greifst, umso größer ist die Hebelwirkung, umso mehr hast Kraft hast du im Vergleich zum gegner.
+Je weiter außen du ein Gliedmaß greifst, umso größer ist die Kraft, die du darauf ausüben kannst. Typisches Beispiel ist der Armstreckhebel. Stell dir vor, du ziehst den Armbar kurz über dem Ellenbogengelenk. Der Gegner hat es dann sehr einfach, seinen Arm zu beugen und das Gelenk zu schützen. Je weiter außen du greifst, umso größer ist die Hebelwirkung und umso mehr Kraft hast du im Vergleich zum Gegner.
 
-**fulkrum setzen**
+**Fulkrum setzen**
 
-das vollkommen ist der Teil deines Körpers über den du das hebelziel = Gliedmaß des anderen brichst
+Der Fulkrumträger ist der Teil deines Körpers, über den du das Hebelziel = das Gliedmaß des anderen brichst.
 
-überlege Dir ganz genau wo dieser Punkt ist und versetze deinen fulkrumträger an die gewünschte Stelle
+Überlege dir ganz genau, wo dieser Punkt ist, und setze deinen Fulkrumträger an die gewünschte Stelle.
 
-**in den winkel drehen**
+**In den Winkel drehen**
 
-ein Winkel hat immer eine bestimmte Richtung, in der er besonders gut wird. diese Richtung liegt in der Regel dort, wohin das Gelenk nicht auf natürliche Weise gelangen kann. 
+Ein Hebel hat immer eine bestimmte Richtung, in der er besonders gut wirkt. Diese Richtung liegt in der Regel dort, wohin das Gelenk nicht auf natürliche Weise gelangen kann.
 
-um beim Beispiel des armstrecke bis zu bleiben: den Ellenbogen bis zum Anschlag bringen und dann darüber hinaus bewegen. gerade beim armstreckheber ist es leicht, zu sehen in welche Richtung du ziehen musst. in der Regel reicht es aus, Richtung kleinen Finger zu drehen, denn der kleine Finger verrät dir zumeist, wie der Ellenbogen gerade steht.
+Um beim Beispiel des Armstreckhebels zu bleiben: den Ellenbogen bis zum Anschlag bringen und dann darüber hinaus bewegen. Gerade beim Armstreckhebel ist es leicht zu sehen, in welche Richtung du ziehen musst. In der Regel reicht es aus, Richtung kleiner Finger zu drehen, denn der kleine Finger verrät dir zumeist, wie der Ellenbogen gerade steht.
 
-um Winkel sich erhalten zu können, ist es sinnvoll nicht an einem runden Part des gliedmaßes zu arbeiten. wieder am Beispiel des armstreckhebels: nicht das Handgelenk halten, sondern komplett in die Hand eingreifen. sicher, dass der Ellenbogen in eine Richtung schaut. der Partner kann ihn nicht herausdrehen zu einer Gegendtechnik
+Um den Winkel halten zu können, ist es sinnvoll, nicht an einem runden Teil des Gliedmaßes zu arbeiten. Wieder am Beispiel des Armstreckhebels: nicht das Handgelenk halten, sondern komplett in die Hand greifen. Das stellt sicher, dass der Ellenbogen in eine Richtung schaut. Der Partner kann ihn nicht für eine Gegentechnik herausdrehen.
 
 **Gelenk öffnen**
 
-um ein Gelenk optimal Hebeln zu können, ist es geschickt, es zuvor "schwach" zu machen. denn ein Gelenk hat eine natürliche schutzvorrüstvorrichtung namens muskulatur. die Muskulatur hält ein Gelenk an Ort und Stelle. schwach macht man ein Gelenk, indem man an dem Gliedmaß zieht. Beispiel handbeugehebel zunächst einmal das Handgelenk weit ziehen Punkt und erst dann Beugung ausfüllen.
+Um ein Gelenk optimal hebeln zu können, ist es geschickt, es vorher „schwach“ zu machen. Denn ein Gelenk hat eine natürliche Schutzvorrichtung namens Muskulatur. Die Muskulatur hält ein Gelenk an Ort und Stelle. Schwach macht man ein Gelenk, indem man an dem Gliedmaß zieht. Beispiel Handbeugehebel: zunächst einmal das Handgelenk weit ziehen und erst dann die Beugung ausführen.
 
-**eigentlicher hebel und gegendruck**
+**Eigentlicher Hebel und Gegendruck**
 
-ein Hebel wird durch Druck auf zwei Punkte erzeugt. 
+Ein Hebel wird durch Druck auf zwei Punkte erzeugt:
 
-* druck am hebelpunkt, radial um das fulkrum bewegt. 
-* druck am fulkrum: der fulkrum-Träger ist also nicht irgendeinen Körperteil von dir, wogegen du brichst.  es ist aktiv beteiligt an Hebel. drehe Körperteil, welches du als fulkrumträger verwendest mit einer harten und möglichst kleinen Fläche an das fulkum Punkt Spanne das gesamte Gliedmaß an 
+* **Druck am Hebelpunkt**, radial um das Fulkrum bewegt.
+* **Druck am Fulkrum:** Der Fulkrumträger ist also nicht irgendein Körperteil von dir, gegen das du brichst. Er ist aktiv am Hebel beteiligt. Drücke das Körperteil, das du als Fulkrumträger verwendest, mit einer harten und möglichst kleinen Fläche an das Fulkrum. Spanne das gesamte Gliedmaß an.
 
-**Beispiel der Prinzipien anhand armstreckhebel (ASH)**
+**Beispiel der Prinzipien anhand des Armstreckhebels (ASH)**
 
-* Ziel ist der armstreckhebel am Boden
-* position before submision: Partner auf die Seite drehen
-* isolation: mit beuden Armen, den einzelnen Arm des Partners isolieren, gegebenenfalls durchwinde oder brutale Gewalt
-* position before submission sicherstellen, dass die Schulter des Partners in den eigenen Schritt rutscht beim fallen nach hinten, erzeugt gleichzeitig eine qualitative und quantitative übermacht
-* kraft durch hebel: das hebelziel möglichst weit außenpacken, also am Handgelenk desto hebelnden arms
-* fulkrumträger setzen: im Falle des armstrickhebes kannst du den Oberschenkel als vollkommen Träger anwenden. dazu musst du das Bein leicht anwinkeln. 
-* in den winkel drehen: die optimale Richtung zum Ziehen des armstrickhefes ist in der Regel identisch mit der Ausrichtung des kleinen Fingers. drehe daher am Handgelenk die Hand so, dass der Kleine Finger in Richtung des Oberschenkels zeigt. in der Regel 90° zum Hebelpart abweichend der natürlichen Bewegungsrichtung des Gelenksdie optimale Richtung, in welche der hebelpunkt bewegt werden muss, um Schaden am Gelenk zu erzeugen: in der Regel 90° zum Hebelpart abweichend der natürlichen Bewegungsrichtung des Gelenks
-* eigentlicher hebel und gegendruck: anhebepunkt und fulkrum baust du nun zwei entgegengesetzte Kräfte aus. mit dem Oberschenkel drückst du massiv gegen den Ellenbogen, gegebenenfalls unter Zuhilfenahme der Hüfte mit beiden Armen hebelst du am hebelpunkt/handgelenk des Partners und ziehst es entgegen dem Oberschenkel. das wird bei optimaler Ausführung seitlich an dir vorbei sein.
+* **Ziel:** der Armstreckhebel am Boden
+* **Position before Submission:** den Partner auf die Seite drehen
+* **Isolation:** mit beiden Armen den einzelnen Arm des Partners isolieren, gegebenenfalls durch Winden oder brutale Gewalt
+* **Position before Submission:** sicherstellen, dass die Schulter des Partners beim Fallen nach hinten in den eigenen Schritt rutscht; das erzeugt gleichzeitig eine qualitative und quantitative Übermacht
+* **Kraft durch Hebel:** das Hebelziel möglichst weit außen packen, also am Handgelenk des zu hebelnden Arms
+* **Fulkrumträger setzen:** Beim Armstreckhebel kannst du den Oberschenkel als Fulkrumträger verwenden. Dazu musst du das Bein leicht anwinkeln.
+* **In den Winkel drehen:** Die optimale Richtung zum Ziehen des Armstreckhebels ist in der Regel identisch mit der Ausrichtung des kleinen Fingers. Drehe daher die Hand am Handgelenk so, dass der kleine Finger in Richtung Oberschenkel zeigt. Die optimale Richtung, in die der Hebelpunkt bewegt werden muss, um Schaden am Gelenk zu erzeugen, liegt in der Regel bei 90° zum Hebelpart, abweichend von der natürlichen Bewegungsrichtung des Gelenks.
+* **Eigentlicher Hebel und Gegendruck:** An Hebelpunkt und Fulkrum baust du nun zwei entgegengesetzte Kräfte auf. Mit dem Oberschenkel drückst du massiv gegen den Ellenbogen, gegebenenfalls unter Zuhilfenahme der Hüfte. Mit beiden Armen hebelst du am Hebelpunkt (Handgelenk des Partners) und ziehst ihn entgegen dem Oberschenkel. Bei optimaler Ausführung geht die Bewegung seitlich an dir vorbei.
 
-## hebel-distanzlehre 
+## Hebel-Distanzlehre
 
-noch einmal möchte ich auf das  setzen das fulkrumTrägers zurückkommen.
+Noch einmal möchte ich auf das Setzen des Fulkrumträgers zurückkommen.
 
-den fulkrumträger setzt du am zu hebelenden Gelenk an, am fulkrum. da der fulkrumpunkt in der Regel stabil sein muss, ist es ratsam, deinen gesamten Körper dorthin zu bewegen. beim Hebeln eines Gliedmaß lass dich also nicht davon ablenken, den kompletten Körper des partners irgendwie zu berühren. 
+Den Fulkrumträger setzt du am zu hebelnden Gelenk an, am Fulkrum. Da der Fulkrumpunkt in der Regel stabil sein muss, ist es ratsam, deinen gesamten Körper dorthin zu bewegen. Lass dich beim Hebeln eines Gliedmaßes also nicht dazu verleiten, irgendwie den kompletten Körper des Partners zu berühren.
 
-viel mehr krabbelst du zu dem gehäkelten körperteilchen. die Endstellung eines Hebels an einem Gliedmaß ist in der Regel asymmetrisch. eigentlich klebst du dich anders zu hebelnde Gliedmaß an.
+Vielmehr krabbelst du zu dem gehebelten Körperteil. Die Endstellung eines Hebels an einem Gliedmaß ist in der Regel asymmetrisch. Eigentlich klebst du dich an das zu hebelnde Gliedmaß.
 
-und dennoch kontrollierst du dadurch die Position des Partners. indem du Fixpunkt, fulkrum, hebelpunkt geschickt einsetzt solltest du du eine Fixierung des gesamten Partners erreichen.
+Und dennoch kontrollierst du dadurch die Position des Partners. Indem du Fixpunkt, Fulkrum und Hebelpunkt geschickt einsetzt, solltest du eine Fixierung des gesamten Partners erreichen.
 
-dadurch bist du sicher und nicht musst angreifbar sein durch atemi-techniken (Schläge, Kicks) 
+Dadurch bist du sicher und nicht durch Atemi-Techniken (Schläge, Kicks) angreifbar.
 
 ## Finten etc.
 
-auch in Bezug auf Hebeltechniken, kannst du Täuschungen, finten, blenden etc. einsetzen. oft ist es sinnvoll, nicht direkt auf das Ziel (Hebel, submission) zuzusprinten, sondern ein paar blendende Köder in den Kampf zu werfen
+Auch bei Hebeltechniken kannst du Täuschungen, Finten, Blenden etc. einsetzen. Oft ist es sinnvoll, nicht direkt auf das Ziel (Hebel, Submission) zuzusprinten, sondern ein paar blendende Köder in den Kampf zu werfen.
 
-**Beispiel armstreckhebel (ASH)**
+**Beispiel Armstreckhebel (ASH)**
 
-beim armstreckhebel am Boden isolierst du z.B den Arm an dem Du hier bist. dabei setzt du ein: 
+Beim Armstreckhebel am Boden isolierst du z. B. den Arm, an dem du gerade bist. Dabei setzt du ein:
 
-* anderen Arm blockieren: Drehung des Partners auf die Seite, um den nicht zu hebelnden Arm nach unten zu brungen, dee ust dann "tot" = blockeriert
-* täuschung: am Hals angreifen, den Partner damit beschäftigen, dass er denkt, er wird durch einen Würger bedroht
-* blenden: mit den offenen Hand das Gesicht des Partners wegdrehen
-* isolation: mit beiden armen den Arm des Partners ziehen = 2 gegen 1-situation; 2 arme gegen 1 arm
-* => der Arm des Gegners ist isoliert, langgestreckt und angreifbar
+* **den anderen Arm blockieren:** Drehung des Partners auf die Seite, um den nicht zu hebelnden Arm nach unten zu bringen; der ist dann „tot“ = blockiert
+* **Täuschung:** am Hals angreifen, den Partner damit beschäftigen, dass er denkt, er werde durch einen Würger bedroht
+* **Blenden:** mit der offenen Hand das Gesicht des Partners wegdrehen
+* **Isolation:** mit beiden Armen am Arm des Partners ziehen = 2-gegen-1-Situation; 2 Arme gegen 1 Arm
+* ⇒ Der Arm des Gegners ist isoliert, lang gestreckt und angreifbar.
 
-## gegentechniken
+## Gegentechniken
 
-natürlich kann man keine gegentechnik für alles anbieten. wohl aber Prinzipien, die meistens gelten . und dies sind:
+Natürlich kann man nicht für alles eine Gegentechnik anbieten. Wohl aber Prinzipien, die meistens gelten. Diese sind:
 
-* gliedmassen eng halten, keinen großen Hebel anbieten
-* gliedmass nicht isolieren lassen
-* frame aufbauen
+* Gliedmaßen eng halten, keinen großen Hebel anbieten
+* Gliedmaßen nicht isolieren lassen
+* Frame aufbauen
 
-## skelett und Hebel
+## Skelett und Hebel
 
-schauen wir uns zunächst das Skelett an. tendenziell wir arbeiten uns nun durch Komma und bewegen uns durch den Körper durch, anschließend kommen wir zu Hals und Wirbelsäule
+Schauen wir uns zunächst das Skelett an. Wir arbeiten uns nun tendenziell durch den Körper, anschließend kommen wir zu Hals und Wirbelsäule:
 
-* finger
-* handgelenk
-* ellenbogen
-* schulter
-* zehen
-* knie
-* hüftgelenk
-* hals
-* wirbelsäule
+* Finger
+* Handgelenk
+* Ellenbogen
+* Schulter
+* Zehen
+* Knie
+* Hüftgelenk
+* Hals
+* Wirbelsäule
 
-**regelwerke**: im Kampfsportarten gibt es viele verschiedene Regelwerke diese erlauben gewisse Techniken und verbieten andere. dieses Kapitel erklärte nicht, in welcher Kampfsportart, was gilt. dafür sind die Regelwerke auch zu fluid Punkt hier geht es rein um die technischen Aspekte von Hebeln. informiere dich vor einem Wettkampf, wie üblich, welche Regeln genau in deinen Klassen gelten. es gibt durchaus Regel, die bei manchen Regelwerken erlaubt sind, an die aber niemand denkt. Das heißt lies dir Regelwerke genau durch. vielleicht machst du einen guten Fund, der dir dein spezialhebel durchaus erlaubt.
+**Regelwerke:** In den Kampfsportarten gibt es viele verschiedene Regelwerke. Diese erlauben gewisse Techniken und verbieten andere. Dieses Kapitel erklärt nicht, was in welcher Kampfsportart gilt. Dafür sind die Regelwerke auch zu fluide. Hier geht es rein um die technischen Aspekte von Hebeln. Informiere dich, wie üblich, vor einem Wettkampf, welche Regeln genau in deiner Klasse gelten. Es gibt durchaus Techniken, die in manchen Regelwerken erlaubt sind, an die aber niemand denkt. Das heißt: Lies dir die Regelwerke genau durch. Vielleicht machst du einen guten Fund, der dir deinen Spezialhebel durchaus erlaubt.
 
 ## Finger
 
-**daumen**
+**Daumen**
 
-daumenbeugehebel, griff lösen
+Daumenbeugehebel, Griff lösen
 
-streckhebel
+Streckhebel
 
-**finger**
+**Finger**
 
-scharniergelenk, einzelne finger, mehrere finger, in richtungsüberlastung, richtungsentgegen
+Scharniergelenk, einzelne Finger, mehrere Finger, in Richtungsüberlastung, richtungsentgegen
 
-**kleiner finger** kleinster finger, mächtiger hebel, kinder, einzelner finger
+**Kleiner Finger:** kleinster Finger, mächtiger Hebel, Kinder, einzelner Finger
 
-**erarbeitung via bewegungslehre**: 
+**Erarbeitung via Bewegungslehre:**
 
 ## Handgelenk
 
-**beugehebel**
+**Beugehebel**
 
-hebelpunkt aussen, nicht zu weit aussen
+Hebelpunkt außen, nicht zu weit außen
 
-**streckhebel**
+**Streckhebel**
 
-handsperrhebel
+Handsperrhebel
 
-**verkantung** 
+**Verkantung**
 
-handseithebel
+Handseithebel
 
-**torsionshebel**
+**Torsionshebel**
 
-der torsionshebel dreht das Handgelenk entgegen seiner Ei-Richtung. im jiu jitsu Ausführungen zum Beispiel
+Der Torsionshebel dreht das Handgelenk entgegen seiner Ei-Richtung. Im Jiu-Jitsu sind Ausführungen zum Beispiel:
 
-* kipphandhebel, kote gaeshi
-* handdrehhebel, kote hineri
-* z-hebel, kote mawashi???
-* umgedrehter z-hebel, kuzure kote mawashi???
+* Kipphandhebel, Kote-gaeshi
+* Handdrehhebel, Kote-hineri
+* Z-Hebel, Kote-mawashi???
+* umgedrehter Z-Hebel, Kuzure-kote-mawashi???
 
-schauen wir uns nun einfach mal den kipphandel als Beispiel an
+Schauen wir uns nun einfach mal den Kipphandhebel als Beispiel an.
 
-**kipphandhebel**
+**Kipphandhebel**
 
-beim kipphandhebel greifst du das Handgelenk des Partners gleichseitig und führst dann dessen Handfläche zu seinem Gesicht ( als würdest due ihn in ein Spiegel gucken lassen)  und dann nach außen weg.
+Beim Kipphandhebel greifst du das Handgelenk des Partners gleichseitig und führst dann seine Handfläche zu seinem Gesicht (als würdest du ihn in einen Spiegel gucken lassen) und dann nach außen weg.
 
-der Hebel funktioniert über eine abweichende Hebel Richtung. das Handgelenk ist ein eigelenk. es ist kegelartig beweglich aber nicht drehbar. der kipphandhebel rotiert das Handgelenk. dadurch wird eine Ausweichbewegung erwirkt. in gewissem Maße können kann die Beweglichkeit zwischen Elle und Speiche dieser Rotation abfangen. aber nur bis zu einem gewissen Grad. danach bricht entweder das Handgelenk oder der Halteapparat von Elle und Speiche geht kaputt.
+Der Hebel funktioniert über eine abweichende Hebelrichtung. Das Handgelenk ist ein Eigelenk. Es ist kegelartig beweglich, aber nicht drehbar. Der Kipphandhebel rotiert das Handgelenk. Dadurch wird eine Ausweichbewegung bewirkt. In gewissem Maße kann die Beweglichkeit zwischen Elle und Speiche diese Rotation abfangen. Aber nur bis zu einem gewissen Grad. Danach bricht entweder das Handgelenk, oder der Halteapparat von Elle und Speiche geht kaputt.
 
-info: der kipphandhebel ist meines erachtens einer der hebel, die man einigermaßen gefahrlos im Stand durchführen kann. die verletzungsgefahr ist erwiesenermaßen weniger gravierend, wenn man ein bisschen aufpasst. und zwar deshalb:
+Info: Der Kipphandhebel ist meines Erachtens einer der Hebel, die man einigermaßen gefahrlos im Stand durchführen kann. Die Verletzungsgefahr ist erwiesenermaßen weniger gravierend, wenn man ein bisschen aufpasst. Und zwar aus folgendem Grund:
 
-der kipphandhebel hat im Stand das Manko, dass es keinen fixspart gibt. die Schulter des Partners kann ausweichen und somit eine Verletzung im Bereich des Handgelenks verhindern. dieses ausweichen muss er aber Richtung Boden ausführen. und dadurch hast du einen take-down.ä!
+Der Kipphandhebel hat im Stand das Manko, dass es keinen Fixpart gibt. Die Schulter des Partners kann ausweichen und somit eine Verletzung im Bereich des Handgelenks verhindern. Dieses Ausweichen muss er aber Richtung Boden ausführen. Und dadurch hast du einen Takedown!
 
-**geschichte: stand** auf der "Damenwahl" durfte ich in der offenen Klasse gegen eine körperlich wesentlich überlegene Gegnerin angetreten. Anfängerin zwar, aber schlichtweg 40 Kilogranm schwerer. sie hat noch im Stand getappt. (Mann war ich froh, dass ich nicht auf den Boden musste! das wäre nicht gut gegangen:-D)
+**Geschichte: Stand.** Bei der „Damenwahl“ durfte ich in der offenen Klasse gegen eine körperlich wesentlich überlegene Gegnerin antreten. Anfängerin zwar, aber schlichtweg 40 Kilogramm schwerer. Sie hat noch im Stand getappt. (Mann, war ich froh, dass ich nicht auf den Boden musste! Das wäre nicht gut gegangen :-D)
 
-**kipphandhebel am boden - nach "missglücktem" armbar**: kipphandhebel und armbar bilden aus Sicht des Gegners eine Symbiose des Grauens.  wir sprechen hier vom hundsnormalen Armbar, mit dem Partner in der Rückenlage. der Armbar funktioniert, indem du den Ellenbogen über den Oberschenkel versuchst zu brechen. oft klappt der Gegner als gegentechnik den Ellenbogen ein. dadurch entgeht er dem Armbar ... aaaber dies ermöglicht dir gleichzeitig den kippandhebel. dieser kommt für den Gegner überraschend. 
+**Kipphandhebel am Boden – nach „missglücktem“ Armbar:** Kipphandhebel und Armbar bilden aus Sicht des Gegners eine Symbiose des Grauens. Wir sprechen hier vom hundsnormalen Armbar mit dem Partner in Rückenlage. Der Armbar funktioniert, indem du versuchst, den Ellenbogen über den Oberschenkel zu brechen. Oft klappt der Gegner als Gegentechnik den Ellenbogen ein. Dadurch entgeht er dem Armbar … aaaber das ermöglicht dir gleichzeitig den Kipphandhebel. Dieser kommt für den Gegner überraschend.
 
-**geschichte: boden**: bei einer deutschen judo-Meisterschaft (u16 UND U21) hat ein junges Mädchen (16 j.) alte Hasen reihenweise getappt, u. a. mit dieser Technik . in einem kampf zieht sie den armbar. die gegnerin beugt als gegentechnik ihren arm . das junge Mädel zieht weiter, nur eben als kipphandhebel. ( am Boden hat der kipphandel durchaus einen Fixpart => am Boden ist der kipphandhebel desaströs!) so schnell konnte die gegnerin gar nicht tappen ... hat das die junge Dame super gemacht. sie heisst 
-Jolina Reinhold;-)
+**Geschichte: Boden.** Bei einer deutschen Judo-Meisterschaft (U16 UND U21) hat ein junges Mädchen (16 J.) reihenweise alte Hasen zum Tappen gebracht, u. a. mit dieser Technik. In einem Kampf zieht sie den Armbar. Die Gegnerin beugt als Gegentechnik ihren Arm. Das junge Mädel zieht weiter, nur eben als Kipphandhebel. (Am Boden hat der Kipphandhebel durchaus einen Fixpart ⇒ Am Boden ist der Kipphandhebel desaströs!) So schnell konnte die Gegnerin gar nicht tappen … Das hat die junge Dame super gemacht. Sie heißt Jolina Reinhold ;-)
 
-## ellenbogen
+## Ellenbogen
 
-**streckhebel**
+**Streckhebel**
 
-**varianten**
+**Varianten**
 
-**beugehebel**
+**Beugehebel**
 
-**varianten**
+**Varianten**
 
-**torsionshebel**: torsiononshebel sind am Ellenbogengelenk kaum möglich. denn sowohl Schulter als auch Handgelenk sind drehbare Gelenke. es gibt kaum eine Möglichkeit einer der Elemente(Unterarm oder Oberarm) als fixpart in eine Art zu fixieren, dass eine Drehung später ein Schaden am Ellenbogengelenk hinterlassen wird.
+**Torsionshebel:** Torsionshebel sind am Ellenbogengelenk kaum möglich. Denn sowohl Schulter als auch Handgelenk sind drehbare Gelenke. Es gibt kaum eine Möglichkeit, eines der Elemente (Unterarm oder Oberarm) als Fixpart so zu fixieren, dass eine Drehung später einen Schaden am Ellenbogengelenk hinterlässt.
 
-## schulter
+## Schulter
 
-**überbeanspruchung nach hinten oben** verschiedene kreuzfessel, schulterhebel
+**Überbeanspruchung nach hinten oben:** verschiedene Kreuzfesseln, Schulterhebel
 
+**Torsionshebel:** rechte Winkel
 
+**Nomenklatur Armbeugehebel:** Hebel an der Schulter fallen traditionell in die Familie der Armbeugehebel. Hintergrund ist, dass bei der Ausführung eines Schulterhebels in der Regel auch der Arm gebeugt ist, zumindest bei manchen Varianten. Ich finde den Ausdruck „Armbeugehebel“ aus dem genannten Grund ein bisschen unglücklich.
 
-**torsionshebel** rechte winkel
+**Kreuzfessel**
 
-nomenklatur: armbeugehebel: hebel an der Schulter fallen traditionell 7n die familie der Armbeugehebel . hintergrund ist, dass bei der Ausführung eine schulterhebels in der Regel auch der Arm gebeugt ist, zumindest bei manchen Varianten. ich finde den Ausdruck Armbeuge Hebel aus dem genannten Grund ein bisschen unglücklich
+## Zehen
 
+Socken, Schuhe
 
+**Beugehebel**
 
-**kreuzfessel**
+**Streckhebel**
 
-## zehen
+**Torsionshebel:**
 
-socken, schuhe
+## Knie
 
-**beugehebel**
+**Kniestreckhebel**
 
-**streckhebel**
+**Kniebeuge-/Sprenghebel??**
 
-**torsionshebel**: 
+**Torsionshebel**
 
-## knie
+## Hüftgelenk
 
-**kniestreckhebel**
+**Überbeanspruchung zur Seite**
 
-**kniebeuge-/sprenghebel**??
+Bananasplit
 
+**Überbeanspruchung nach vorne/hinten**
 
-**torsionshebel**
+## Hals
 
-## hüftgelenk
+**Beugehebel**
 
-**überbeanspruchung nach seitlich** 
+**Varianten**
 
-bananasplit
+**Streckhebel**
 
-**überbeanspruchung nach vorne hinten**
+**Torsionshebel**
 
-## hals
+**Kombinationen**
 
-**beugehebel**
+## Wirbelsäule
 
-**varianten**
+**Twister**
 
-**streckhebel**
-
-**torsionshebel**
-
-**kombinationen**
-
-## wirbelsäule
-
-**twister**
-
-**weitere ws-hebel**
-
-
-
+**Weitere WS-Hebel**

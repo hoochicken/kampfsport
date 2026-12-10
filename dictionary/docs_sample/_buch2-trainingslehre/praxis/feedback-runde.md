@@ -1,11 +1,11 @@
-ist in kommun7katipn # Feedback-Runde
+# Feedback-Runde
 
-eine Feedbackrunde besteht darin, dass ich nach dem Training alle im Kreis zusammensetzen. dann können Fragen zu dem Training erläutert werden. passende Fragen sind z.B
+> Notiz: ist in Kommunikation
 
-welche Technik bzw dwelcher Aspekt war  dir heute am wichtigsten war in diesem Training?
+Bei einer Feedback-Runde setzen sich nach dem Training alle im Kreis zusammen. Dann können Fragen zum Training besprochen werden. Eine passende Frage ist z. B.:
 
-es geht also nicht darum, dein Training zu bewerten, sondern zu repetieren was was im Training durchgenommen wurde. jeder Training wird wahrscheinlich einen kleinen anderen Aspekt im Training nennen. dadurch wird allen noch einmal vor Augen geführt, was innerhalb des Trainings beigebracht wurde. es ist immer sehr spannend zu sehen, was genau den Trainees in Erinnerung bleibt
+*Welche Technik bzw. welcher Aspekt war dir in diesem Training am wichtigsten?*
 
-oft erwähnt die Trainings dann auch, was Ihnen besonders gut gefallen hat, und was weniger. dadurch erhältst du auch eine gute Rückmeldung, wie die Trainees dein Training aufgenommen so kannst du deine zukünftigen Trainings besser auf die Bedürfnisse deiner Gruppe abstimmen
+Es geht also nicht darum, dein Training zu bewerten, sondern zu wiederholen, was im Training durchgenommen wurde. Jeder Trainee wird wahrscheinlich einen etwas anderen Aspekt nennen. Dadurch wird allen noch einmal vor Augen geführt, was im Training vermittelt wurde. Es ist immer sehr spannend zu sehen, was genau den Trainees in Erinnerung bleibt.
 
-
+Oft erwähnen die Trainees dann auch, was ihnen besonders gut gefallen hat und was weniger. Dadurch erhältst du eine gute Rückmeldung, wie die Trainees dein Training aufgenommen haben. So kannst du deine zukünftigen Trainings besser auf die Bedürfnisse deiner Gruppe abstimmen.

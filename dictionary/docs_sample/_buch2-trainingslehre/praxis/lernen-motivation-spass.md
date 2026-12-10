@@ -1,1 +1,1 @@
-# Lernen, Motivation, Spass
+# Lernen, Motivation, Spaß

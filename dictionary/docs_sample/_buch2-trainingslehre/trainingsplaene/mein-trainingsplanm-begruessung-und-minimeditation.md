@@ -1,188 +1,185 @@
-# Trainingsplan - Praxisbeispiel
+# Trainingsplan – Praxisbeispiel
 
-in diesem kapitel geht es darum, wie man eine technikeinheit gestalten kann. dies bedingt dass ich ein wenig weiter aushole und die erkläre , welchen Herausforderungen sich ein jiujitsu-Trainer entgegen sieht
+In diesem Kapitel geht es darum, wie man eine Technikeinheit gestalten kann. Das bedingt, dass ich ein wenig weiter aushole und dir erkläre, welchen Herausforderungen sich ein Jiu-Jitsu-Trainer gegenübersieht.
 
-## herausforderungen
+## Herausforderungen
 
-die erste Herausforderung liegt darin, dass Jutsu eine spezielle Kampfsportart ist sie ist ein Konglomerat aus Aikido Karate Judo bjj MMA und Waffen-Kampf. und natürlich auch für Selbstverteidigung geeignet behauptet sie von sich . folglich zeichnet sich Ju-Jutsu durch einen sehr großen technikreichtum auszeichnet. es ist  eine große Herausforderung, diese Breite an Techniken einen Trainee nachhaltig beizubringen, ohne dass der 30 Jahre trainieren muss.
+Die erste Herausforderung liegt darin, dass Ju-Jutsu eine spezielle Kampfsportart ist. Sie ist ein Konglomerat aus Aikido, Karate, Judo, BJJ, MMA und Waffenkampf. Und natürlich ist sie auch für Selbstverteidigung geeignet, behauptet sie von sich. Folglich zeichnet sich Ju-Jutsu durch einen sehr großen Technikreichtum aus. Es ist eine große Herausforderung, einem Trainee diese Breite an Techniken nachhaltig beizubringen, ohne dass er 30 Jahre trainieren muss.
 
-die zweite Herausforderung besteht darin , jiujitsu als eine funktionale Kampfsportart zu unterrichten. jiujitsu ist in der Tradition gewachsen , beinhaltet viele traditionelle Techniken aus kampfkünsten . der traditionelle Unterricht besteht darin, dass eine in der Regel sehr umfangreiche Kombination gezeigt wird die dann nachgemacht wird, während der Partner eher wenig Gegenwehr ausübt. dieses ist nicht sehr praxisnah . 
+Die zweite Herausforderung besteht darin, Jiu-Jitsu als funktionale Kampfsportart zu unterrichten. Jiu-Jitsu ist in der Tradition gewachsen und beinhaltet viele traditionelle Techniken aus den Kampfkünsten. Der traditionelle Unterricht besteht darin, dass eine in der Regel sehr umfangreiche Kombination gezeigt wird, die dann nachgemacht wird, während der Partner eher wenig Gegenwehr leistet. Das ist nicht sehr praxisnah.
 
-daher entschied ich mich, den traditionellen trainings-Weg zu verlassen, und die Technik Anwendungen für die spontane Anwendung passende zu machen. 
+Daher entschied ich mich, den traditionellen Trainingsweg zu verlassen und die Techniken für die spontane Anwendung passend zu machen.
 
-das Hauptaugenmerk gehen also zu anwendbaren Techniken hin. diese sollen auch im faustkampf einsetzbar sein und im randori anwendbar . alles in allem rutschte damit Ju-Jutsu er in Richtung MMA, unter gleichzeitig auf beachtung einige ausgesuchte traditioneller Techniken.
+Das Hauptaugenmerk geht also hin zu anwendbaren Techniken. Diese sollen auch im Faustkampf einsetzbar und im Randori anwendbar sein. Alles in allem rückte Ju-Jutsu damit in Richtung MMA, unter gleichzeitiger Beachtung einiger ausgesuchter traditioneller Techniken.
 
-insgesamt sind folgende Merkmale meine Leitlinien beim Aufbau einer übungseinheit:
- 
-* Konzentration auf wenige Techniken 
-* große wiederholungszahl
+Insgesamt sind folgende Merkmale meine Leitlinien beim Aufbau einer Übungseinheit:
+
+* Konzentration auf wenige Techniken
+* große Wiederholungszahl
 * Qualität statt Quantität
-* für alle trainies nachvollziehbar 
-* zu jeder Technik gibt es eine gegentechnik 
-* randori als anwendungserfahrung
+* für alle Trainees nachvollziehbar
+* zu jeder Technik gibt es eine Gegentechnik
+* Randori als Anwendungserfahrung
 
-## die gruppe
+## Die Gruppe
 
-die Verwertung des Trainingsplans ist selbstverständlich auch abhängig von der Trainingsgruppe, daher möchte ich meine Trainingsgruppe ein bisschen vorstellen. 
+Die Umsetzung des Trainingsplans hängt selbstverständlich auch von der Trainingsgruppe ab. Daher möchte ich meine Trainingsgruppe ein bisschen vorstellen.
 
-die Trainingsgruppe besteht aus  bis zu 15 Leuten, wenn dann mal alle zusammen auf der Matte werden. die meisten Teilnehmer sind jüngeren Alters zwischen 16 und 25. der älteste ist etwa 40.  der Männeranteil überwiegt. 
+Die Trainingsgruppe besteht aus bis zu 15 Leuten, wenn mal alle zusammen auf der Matte sind. Die meisten Teilnehmer sind jünger, zwischen 16 und 25. Der Älteste ist etwa 40. Der Männeranteil überwiegt.
 
-alle in der Gruppe lieben es, sich zu bewegen und Neues zu lernen. alle sind total heiß auf Randori.
+Alle in der Gruppe lieben es, sich zu bewegen und Neues zu lernen. Alle sind total heiß auf Randori.
 
-das Niveau ist sehr gemischt. es gibt Schwarzgurte genauso wie es weiß gute gibt. 
+Das Niveau ist sehr gemischt. Es gibt Schwarzgurte genauso wie Weißgurte.
 
-die Gruppe ist es gewohnt, dass ich sie absichtsvoll durchmische und farbgurte mit weißgurten trainieren lasse. dadurch profitieren sowohl die weißgurte, weil sie von einem erfahrenen Partner Rückmeldung bekommen, als auch die farbgurte, weil sie selbst ihre Techniken reflektieren müssen.
+Die Gruppe ist es gewohnt, dass ich sie absichtsvoll durchmische und Farbgurte mit Weißgurten trainieren lasse. Dadurch profitieren sowohl die Weißgurte, weil sie von einem erfahrenen Partner Rückmeldung bekommen, als auch die Farbgurte, weil sie ihre Techniken selbst reflektieren müssen.
 
-der Unterricht findet auf Augenhöhe. daher trauen sich alle Fragen zu stellen ( es gibt viele Fragen). die Beteiligung und die Kommunikation untereinander ist groß. alle helfen sich untereinander gerne weiter.
+Der Unterricht findet auf Augenhöhe statt. Daher trauen sich alle, Fragen zu stellen (es gibt viele Fragen). Die Beteiligung und die Kommunikation untereinander sind groß. Alle helfen sich gerne gegenseitig weiter.
 
-## Konzeptionen dieser trainingseinheit
+## Konzeption dieser Trainingseinheit
 
-heute gehe ich wesentlich anders an die Konzeption einer Trainingseinheit heran, als ich dies früher als Neuling tat. wenn man halt noch so grün hinter den Ohren ist, dass man nicht mal weiß dass man nichts weiß, dann übersieht man einfach auch grundlegend Dinge Punkt erst später findet man heraus, dass manche Aktionen tief greifen
+Heute gehe ich wesentlich anders an die Konzeption einer Trainingseinheit heran als früher als Neuling. Wenn man noch so grün hinter den Ohren ist, dass man nicht mal weiß, dass man nichts weiß, übersieht man einfach auch grundlegende Dinge. Erst später findet man heraus, dass manche Aktionen tief greifen.
 
-früher habe ich bei der Konstruktion einer Trainingseinheit einfach nur Kombinationen ausgedacht. dieser habe ich den trainees vorgestellt. sie durften sie nachmachen.
+Früher habe ich mir bei der Konstruktion einer Trainingseinheit einfach nur Kombinationen ausgedacht. Diese habe ich den Trainees vorgestellt, und sie durften sie nachmachen.
 
-die Konzeption beginnt bei dem zentralen Element der Einheit: der sogenannten **fokustechnik**. dies ist die Technik von der ich möchte, dass sie am Ende der Trainingseinheit beherrscht wird. es ist in der Regel ein Bewegungsablauf . dieser findet sich in jedem part der Trainingseinheit wieder. die Technik (und deren gegentechnik dazu) wird durch diese Mechanik in großer Wiederholungszahl geübt .
+Heute beginnt die Konzeption beim zentralen Element der Einheit: der sogenannten **Fokustechnik**. Das ist die Technik, von der ich möchte, dass sie am Ende der Trainingseinheit beherrscht wird. Es ist in der Regel ein Bewegungsablauf. Dieser findet sich in jedem Teil der Trainingseinheit wieder. Die Technik (und die dazugehörige Gegentechnik) wird durch diese Mechanik in großer Wiederholungszahl geübt.
 
-bei uns laufen die Einheiten über 1,5 Stunden. der Einfachheit halber umfasst ein Trainingsabschnitt 15 Minuten. (es kommt übrigens öfter vor, dass ich dann doch eine Übung rausschmeißen muss, weil es mit der Zeit nicht hinhaut :-D) 
+Bei uns laufen die Einheiten über 1,5 Stunden. Der Einfachheit halber umfasst ein Trainingsabschnitt 15 Minuten. (Es kommt übrigens öfter vor, dass ich dann doch eine Übung rausschmeißen muss, weil es mit der Zeit nicht hinhaut :-D)
 
-entsprechend ist die Reihenfolge der Konzeption der einzelnen Bestandteile wie folgt:
+Entsprechend ist die Reihenfolge der Konzeption der einzelnen Bestandteile wie folgt:
 
-1. die fokustechnik wird als erstes entschieden
-2. eine passende traditionelle Technik finden, welche die fokustechnik aufgreift
-3. zwei Technik Abfolgen finden, die diese fokustechnik beinhaltet
-4. aufwärm-übungen bestimmen, die den Körper auf die fokustechnik vorbereiten
-5. passende Randori-Varianten überlegen
+1. Die Fokustechnik wird als Erstes festgelegt.
+2. Eine passende traditionelle Technik finden, die die Fokustechnik aufgreift.
+3. Zwei Technikabfolgen finden, die diese Fokustechnik beinhalten.
+4. Aufwärmübungen bestimmen, die den Körper auf die Fokustechnik vorbereiten.
+5. Passende Randori-Varianten überlegen.
 
-im Folgenden findest du eine komplette Übungseinheit dargestellt. werden durch ein praktisches Beispiel abgerundet. ich hoffe, du findest etwas passendes, was Du vielleicht in deinem Training integrieren kannst.
+Im Folgenden findest du eine komplette Übungseinheit, abgerundet durch ein praktisches Beispiel. Ich hoffe, du findest etwas Passendes, das du vielleicht in dein Training integrieren kannst.
 
-eine Einheit von 1,5 Stunden besteht aus sechs mal 15 Minuten Blöcken. nach der Aufwärmphase erfolgt immer die fokustechnik.
+Eine Einheit von 1,5 Stunden besteht aus sechs 15-Minuten-Blöcken. Nach der Aufwärmphase folgt immer die Fokustechnik.
 
-dieser Trainingsplan hat folgende fokustechnik: **triangle-Choke aus der Top-Mount** bzw.  . die gesamte Einheit ist und diese zentrale Technik herumgebaut. nach dieser Einheit sollen alle Trainings diese Technik in Grobform beherrschen können.
+Dieser Trainingsplan hat folgende Fokustechnik: **Triangle Choke aus dem Top Mount** bzw. Sankaku-jime aus der Reiterstellung oben. Die gesamte Einheit ist um diese zentrale Technik herumgebaut. Nach dieser Einheit sollen alle Trainees diese Technik in der Grobform beherrschen.
 
-## Begrüssung und aufwärmen (15min)
+## Begrüßung und Aufwärmen (15 min)
 
-Trainingseinheit beginnt mit der **Begrüßung** und einer kleinen Meditation. 
+Die Trainingseinheit beginnt mit der **Begrüßung** und einer kleinen Meditation.
 
-die mit japanischen Begriffen eingeleitete **Meditation** und fast nur das Augen schließen und ein kurzes bewusstwertes Atem. sie wird begleitet von den Sätzen atme einhalten und nun atme den ganzen Tag aus du bist hier und du bist jetzt Augen öffnen"
+Die mit japanischen Begriffen eingeleitete **Meditation** umfasst fast nur das Augenschließen und ein kurzes bewusstes Atmen. Sie wird von den Sätzen begleitet: „Atme ein, halten, und nun atme den ganzen Tag aus. Du bist hier, und du bist jetzt. Augen öffnen.“
 
-diese Meditation dient dazu Komma den Trainees ist bewusst zu machen , dass der Ärger und dr stressdes Tages dass sie nun Freude am Training haben .
+Diese Meditation dient dazu, den Trainees bewusst zu machen, dass der Ärger und der Stress des Tages vorbei sind und dass sie nun Freude am Training haben.
 
-dann beginnt die **Aufwärmphase**. in den allermeisten Fällen reicht dann allgemeines aufwärmen. z.B
+Dann beginnt die **Aufwärmphase**. In den allermeisten Fällen reicht allgemeines Aufwärmen, z. B.:
 
-* Bewegungsformen am Boden Känguru Frosch Krokodil shrimp Bär) 
-* im Kreis laufen mit verschiedenen Bewegungs befehlen, zum Boden greifen Arme schwingen Anfersen
-* einfache atemi-komination am Partner, Beispiel Jab-punch-Lowkick auf das brustbein
+* Bewegungsformen am Boden (Känguru, Frosch, Krokodil, Shrimp, Bär)
+* im Kreis laufen mit verschiedenen Bewegungsbefehlen: zum Boden greifen, Arme schwingen, Anfersen
+* einfache Atemi-Kombination am Partner, z. B. Jab-Punch-Lowkick auf das Brustbein
 
-in einer kurzen stockeinheit wird die Schläge 1-6 geübt für Anfänger und entwaffnungstechniken für die Fortgeschrittenen. auf die stockeinheit dient noch zum Aufwärmen. so wird in jeder Einheit ein bisschen Stock geübt und man wird vertrauter mit dieser Waffe
+In einer kurzen Stockeinheit werden für Anfänger die Schläge 1–6 und für Fortgeschrittene Entwaffnungstechniken geübt. Auch die Stockeinheit dient noch zum Aufwärmen. So wird in jeder Einheit ein bisschen Stock geübt, und man wird vertrauter mit dieser Waffe.
 
-## fokustechnik (15min)
+## Fokustechnik (15 min)
 
-der Abschnitt der fokustechnik unterteilt sich in zwei Phasen: 
+Der Abschnitt der Fokustechnik unterteilt sich in zwei Phasen:
 
-* **technik**: zeigen der Technik und Nachmachen durch die Trainees
-* **gegentechnik**: zeigen der die gegentechnik und Nachmachen durch die Trainees 
+* **Technik:** Zeigen der Technik und Nachmachen durch die Trainees
+* **Gegentechnik:** Zeigen der Gegentechnik und Nachmachen durch die Trainees
 
-die Technik wird umfangreich und mit klaren Worten dargestellt. die gegentechnik betrachte ich als extrem wichtiger Bestandteil dieses Abschnitts. warum? weil jede Technik nur so gut ist wie ihre gegentechnik. und es gibt für jede Technik eine gegentechnik. 
+Die Technik wird umfangreich und mit klaren Worten dargestellt. Die Gegentechnik betrachte ich als extrem wichtigen Bestandteil dieses Abschnitts. Warum? Weil jede Technik nur so gut ist wie ihre Gegentechnik. Und es gibt für jede Technik eine Gegentechnik.
 
-die **gegentechnik** ist immens wichtig zum aufbau des **Selbstvertrauens**. der Trainee bekommt nicht nur Sicherheit dadurch, dass er Macht über jemand anderer hat, sondern auch dadurch, dass er sich der Macht eines anderen entziehen kann. er wird damit vom wehrlosen Opfer zum bewussten Gegenspieler. 
+Die **Gegentechnik** ist immens wichtig für den Aufbau des **Selbstvertrauens**. Der Trainee bekommt nicht nur Sicherheit dadurch, dass er Macht über jemand anderen hat, sondern auch dadurch, dass er sich der Macht eines anderen entziehen kann. Er wird damit vom wehrlosen Opfer zum bewussten Gegenspieler.
 
-hierbei ist Augenmerk darauf zu legen, dass sie mit einem Partner trainieren. die trainees geben sich gegenseitig Tipps und Rückmeldung zu der Technik oder gegentechnik die Sie gerade lernen. daher ist die Ansage, Null Gegenwehr zu leisten.das sich-wehren ist während der Übungsphase schädlich und frustrierend.
+Hierbei ist darauf Augenmerk zu legen, dass die Trainees mit einem Partner trainieren. Sie geben sich gegenseitig Tipps und Rückmeldung zu der Technik oder Gegentechnik, die sie gerade lernen. Daher lautet die Ansage: null Gegenwehr leisten. Das Sich-Wehren ist während der Übungsphase schädlich und frustrierend.
 
-ziel ist es die Grobform zu lernen, nicht gegen Probleme zu kämpfen. die Gegenwehr wird langsam in den kommenden trainingsabschnitten gesteigert Punkt und im Randori ist sie dann auf 50 bis 100%. 
+Ziel ist es, die Grobform zu lernen, nicht gegen Probleme zu kämpfen. Die Gegenwehr wird in den kommenden Trainingsabschnitten langsam gesteigert. Im Randori liegt sie dann bei 50 bis 100 %.
 
-im falle der **triangle-Choke aus der Top-Mount** bzw. san-kaku-jime aus der Reiterstellung oben zeige ich die Technik erst in Rohform. wir beginnen direkt in Reiterstellung auf den Partner wird druck ausgeübt und dann die Triangel von oben gezogen. dabei achte ich auf klare Sprache und deutliches vorzeigen. dasselbe gilt für die gegentechnik
+Im Fall des **Triangle Choke aus dem Top Mount** bzw. Sankaku-jime aus der Reiterstellung oben zeige ich die Technik erst in Rohform. Wir beginnen direkt in der Reiterstellung, auf den Partner wird Druck ausgeübt, und dann wird das Triangle von oben gezogen. Dabei achte ich auf klare Sprache und deutliches Vorzeigen. Dasselbe gilt für die Gegentechnik.
 
-## technik 1: traditionell (15min)
+## Technik 1: traditionell (15 min)
 
-diesem Abschnitt besteht aus drei Unterabschnitten : 
+Dieser Abschnitt besteht aus drei Unterabschnitten:
 
-* blosse technik: zeigen einer technik oder technikkombination gezeigt. diese machen die trainees nach. es ist die bloße Technik ohne ein Schnickschnack drumrum. 
-* eingang in technik: anschließend wird ein Eingang in diese Technik gezeigt. 
-* gegentechnik: diese gegentechnik kann sich gegen den Eingang in die Technik oder die Technik selbst
+* **Bloße Technik:** Eine Technik oder Technikkombination wird gezeigt. Diese machen die Trainees nach. Es ist die bloße Technik ohne Schnickschnack drumherum.
+* **Eingang in die Technik:** Anschließend wird ein Eingang in diese Technik gezeigt.
+* **Gegentechnik:** Diese Gegentechnik kann sich gegen den Eingang in die Technik oder gegen die Technik selbst richten.
 
-im Falle der beispielhaften Jutsu Einheit bedeutet dies:
+Im Fall der beispielhaften Ju-Jutsu-Einheit bedeutet das:
 
-* blosse technik: Angriff mit punch-  Verteidigung mit Weiterleitung mit KippHandhebel, zu Boden bringen Komma in die Mount übergehen die fokustechnik trainieren
-* gegentechnik: weiterleiten der Kraft und selbst den die paar Tablet ansetzen, mit verweis auf henka waza 
+* **Bloße Technik:** Angriff mit Punch – Verteidigung mit Weiterleitung und Kipphandhebel, zu Boden bringen, in den Mount übergehen, die Fokustechnik trainieren
+* **Gegentechnik:** Weiterleiten der Kraft und selbst den die paar Tablet ansetzen [YYYYY], mit Verweis auf Henka-Waza
 
-ab diesem Abschnitt lasse ich auch ganz häufig einen Partnerwechsel machen dieser möglicht den Trainee eine bessere memorisierung (siehe Kapitel memorisierung)
+Ab diesem Abschnitt lasse ich auch ganz häufig die Partner wechseln. Das ermöglicht den Trainees eine bessere Memorisierung (siehe Kapitel Memorisierung).
 
-## technik 2: praxisnah (15min)
+## Technik 2: praxisnah (15 min)
 
-gleicher Aufbau wie bei Technik 1
+Gleicher Aufbau wie bei Technik 1.
 
-im Falle der beispielhaften Jutsu Einheit bedeutet dies:
+Im Fall der beispielhaften Ju-Jutsu-Einheit bedeutet das:
 
-* blosse technik: reisballenwurf, so ausgeführt, dass man in der Topmount landet, dann fokzstechnik  triangel, dann gegentechnik
-* eingang: Jab Punch  kneekick und dann reisballenwurf + fokustechnik (triangel etc.)
-* gegentechnik
-    * entweder gegen jab oder punch, dann selbst kneekick und selbst den reisballenwurf
-    * oder gegen den reisballenwurf ein abtaucher
+* **Bloße Technik:** Reisballenwurf, so ausgeführt, dass man im Top Mount landet, dann Fokustechnik Triangle, dann Gegentechnik
+* **Eingang:** Jab, Punch, Kniekick und dann Reisballenwurf + Fokustechnik (Triangle etc.)
+* **Gegentechnik:**
+    * entweder gegen Jab oder Punch, dann selbst Kniekick und selbst den Reisballenwurf
+    * oder gegen den Reisballenwurf ein Abtaucher
 
-die gegentechnik ermächtigt zum einen den Trainee, dass er Selbstvertrauen aufbaut und weiß, wie er reagieren könnte. zum anderen ist es für den Trainee ebenso eine Möglichkeit, selbst den Wurf noch einmal zu trainieren. da immer beide Partner eine Technik und der andere dann eine gegentechnik trainiert, werden beide Partner gefordert. beide trainieren aktiv gemeinsam
+Die Gegentechnik ermächtigt den Trainee zum einen, Selbstvertrauen aufzubauen, und er weiß, wie er reagieren könnte. Zum anderen ist es für den Trainee ebenso eine Möglichkeit, den Wurf selbst noch einmal zu trainieren. Da immer ein Partner eine Technik und der andere eine Gegentechnik trainiert, werden beide Partner gefordert. Beide trainieren aktiv gemeinsam.
 
-## technik 3: praxisnah (15min)
+## Technik 3: praxisnah (15 min)
 
-gleicher Aufbau wie bei Technik 1 und 2
+Gleicher Aufbau wie bei Technik 1 und 2.
 
-* blosse Technik: große Außensichel Punkt nach der außen Sichel geht der noch stehende Partner in die topMount plus Focus Technik
-* mit Eingang: frontkick, Jab Punch hook, dabei nach außen ausweichen, große außen sicher, dann Top Mount plus fokustechnik
-* gegentechnik: 
-    * entweder Feder gegen Frontkick, selbst große Außensichel, dann topmount plus focustechnik
-    * oder gegen die große außen Sichel, Absenken des Körperschwerpunkt zum tiefen Bein stellen. dann topmount plus Focus Technik
+* **Bloße Technik:** Große Außensichel. Nach der Außensichel geht der noch stehende Partner in den Top Mount plus Fokustechnik.
+* **Mit Eingang:** Frontkick, Jab, Punch, Hook, dabei nach außen ausweichen, große Außensichel, dann Top Mount plus Fokustechnik
+* **Gegentechnik:**
+    * entweder Feder gegen Frontkick [YYYYY], selbst große Außensichel, dann Top Mount plus Fokustechnik
+    * oder gegen die große Außensichel: Absenken des Körperschwerpunkts, zum tiefen Bein stellen [YYYYY], dann Top Mount plus Fokustechnik
 
-**Hinweis**: wie du siehst, wird in jedem Abschnitt die fokustechnik trainiert. dadurch erhält der Trainee Sicherheit, dass dieses Verhalten aus mehreren Situationen möglich ist. gleichzeitig erhält auch die Sicherheit, dass er sich aus so einer Lage befreien kann. und das zigmal innerhalb eines Trainings. ist selbst für ein Anfänger dieses Programm machbar
+**Hinweis:** Wie du siehst, wird in jedem Abschnitt die Fokustechnik trainiert. Dadurch erhält der Trainee die Sicherheit, dass diese Technik aus mehreren Situationen heraus möglich ist. Gleichzeitig erhält er auch die Sicherheit, dass er sich aus so einer Lage befreien kann. Und das zigmal innerhalb eines Trainings. So ist dieses Programm selbst für einen Anfänger machbar.
 
-## randori(15min)
+## Randori (15 min)
 
-als letzter Abschnitt erfolgt das Randori oder Sparring. ergibt es eigentlich immer Sinn, mit bedingtem Sparring anzufangen. das heißt: es wird nicht freigekämpft, sondern es gibt bestimmte technikvorgaben. genaueres hierzu kannst du ihm entsprechenden Kapitel nachlesen. 
+Als letzter Abschnitt folgt das Randori oder Sparring. Es ergibt eigentlich immer Sinn, mit bedingtem Sparring anzufangen. Das heißt: Es wird nicht frei gekämpft, sondern es gibt bestimmte Technikvorgaben. Genaueres dazu kannst du im entsprechenden Kapitel nachlesen.
 
-randeri bzw Sparring dürfen nur Trainees ausführen, die einen Zahnschutz haben Punkt für alle anderen ist es er empfohlen, weiterhin Drills zu trainieren.
+Randori bzw. Sparring dürfen nur Trainees ausführen, die einen Zahnschutz haben. Allen anderen wird empfohlen, weiterhin Drills zu trainieren.
 
-im falle der beispielhaften Ju-Jutsu Einheit könnte dies z.B wie folgt aussehen 
+Im Fall der beispielhaften Ju-Jutsu-Einheit könnte das z. B. wie folgt aussehen:
 
-* alle Runden gehen über 1:30
-* runde 1: der vordere Fuß der Kontrahenten muss innerhalb einer bestimmten Matte bleiben nur jab und Punch ist erlaubt gerade Angriffe, 
-* Runde zwei: vorderer Fuß verbleibt auf der Matte: bewegt euch bitte mehr 
-* Runde drei: Jab Punch und Hook erlaubt, Würfe sind auch erlaubt. 
-* Runde vier: bewegen über die ganze Fläche ist erlaubt, Schläge alles, auch alle Würfe 
-* Runde fünf: freier Kampf
+* Alle Runden gehen über 1:30 Minuten.
+* **Runde 1:** Der vordere Fuß der Kontrahenten muss innerhalb einer bestimmten Matte bleiben, nur Jab und Punch sind erlaubt (gerade Angriffe).
+* **Runde 2:** Der vordere Fuß bleibt auf der Matte: Bewegt euch bitte mehr.
+* **Runde 3:** Jab, Punch und Hook erlaubt, Würfe sind auch erlaubt.
+* **Runde 4:** Bewegen über die ganze Fläche ist erlaubt, alle Schläge, auch alle Würfe.
+* **Runde 5:** freier Kampf
 
-das randori ist der Höhepunkt eines jeden Trainings, dass jeder Trainee dabei sind. zumindest die Trainees in meiner Gruppe. alle sind gespannt darauf, wie sie nun ihre Technik und ihre Kraft Abpumpen können.
+Das Randori ist der Höhepunkt eines jeden Trainings, dass jeder Trainee dabei sind. [YYYYY] Zumindest für die Trainees in meiner Gruppe. Alle sind gespannt darauf, wie sie nun ihre Technik und ihre Kraft abrufen können.
 
-## reflektion und mini-meditation (15min)
+## Reflexion und Mini-Meditation (15 min)
 
-nach dem randori erfolgt eine Feedbackrunde oder reflektionsrunde alle setzen sich in den Kreis und wir machen eine Art Talkshow. die Grundfrage ist: 
+Nach dem Randori folgt eine Feedback- oder Reflexionsrunde. Alle setzen sich in den Kreis, und wir machen eine Art Talkshow. Die Grundfrage ist:
 
-"was ist dein greatest learning, das wichtigste was du heute gelernt hast?"
+> „Was ist dein Greatest Learning, das Wichtigste, was du heute gelernt hast?“
 
-die Aufgabe des Trainers ist es, diese Frage im Fokus zu behalten und gegebenenfalls nachfragen, wenn etwas unklar ist an der Aussage des Trainees.
+Die Aufgabe des Trainers ist es, diese Frage im Fokus zu behalten und gegebenenfalls nachzufragen, wenn an der Aussage des Trainees etwas unklar ist.
 
-Hinweis: Dieser Feedbackrunde ist nicht Bestandteil der anderthalb Stunden. solltest du aus dem Raum müssen, weil die nächste Gruppe ansteht, so lohnt es sich eine verkürzte Feedbackrunde zu machen. so kann man noch mal alle runterholen und bewusst werden lassen was sie in dieser Trainingseinheit alles gelernt haben
+Hinweis: Diese Feedback-Runde ist nicht Bestandteil der anderthalb Stunden. Solltest du aus dem Raum müssen, weil die nächste Gruppe ansteht, lohnt es sich, eine verkürzte Feedback-Runde zu machen. So kann man noch mal alle runterholen und ihnen bewusst werden lassen, was sie in dieser Trainingseinheit alles gelernt haben.
 
-die Mini Meditation schließt dann den gesamten Abend ab. atme einhalten und ausatmen, ein letztes Mal Einatmen halten und den ganzen Tag ausatmen. mokusu yame. ich wünsche euch eine wunderbare Woche
+Die Mini-Meditation schließt dann den gesamten Abend ab: „Atme ein, halten und ausatmen. Ein letztes Mal einatmen, halten und den ganzen Tag ausatmen. Mokuso yame. Ich wünsche euch eine wunderbare Woche.“
 
-## schlusswort
+## Schlusswort
 
-diesen Vorschlag zur Trainingsgestaltung bildet mein momentanes Training ab über den Aufbau habe ich mich wirklich lange Gedanken gemacht, bis ich diese Form gefunden habe zum Vorbereiten ist es meistens nervig Arbeit. die Techniken wollen gut recherchiert sein, die gegentechniken auch ausprobiert sein. 
+Dieser Vorschlag zur Trainingsgestaltung bildet mein momentanes Training ab. Über den Aufbau habe ich mir wirklich lange Gedanken gemacht, bis ich diese Form gefunden habe. Das Vorbereiten ist meistens nervige Arbeit. Die Techniken wollen gut recherchiert und die Gegentechniken auch ausprobiert sein.
 
-und natürlich: die technikrecherche gelingt nicht immer, die Zeitplanung gelingt auch nicht immer. aber das muss es nicht. wichtig ist, dass die Jamies am Ende eine hohle hohe Wiederholungszahl haben und Selbstvertrauen aufbauen könnten und ganz ganz viel Spaß hatten!
+Und natürlich: Die Technikrecherche gelingt nicht immer, die Zeitplanung gelingt auch nicht immer. Aber das muss sie nicht. Wichtig ist, dass die Trainees am Ende eine hohe Wiederholungszahl hatten, Selbstvertrauen aufbauen konnten und ganz, ganz viel Spaß hatten!
 
-natürlich gibt es auch manchmal ganz andere Trainingseinheiten: die z.B auf Kraftausdauer fokussiert ist oder selbstverteidigungseinheiten oder waffeneinheiten, in besonders Messer einhalten.
+Natürlich gibt es manchmal auch ganz andere Trainingseinheiten, die z. B. auf Kraftausdauer fokussiert sind, oder Selbstverteidigungseinheiten oder Waffeneinheiten, insbesondere Messereinheiten.
 
-es kann sein, dass ich diese Art Training zu geben irgendwann einmal verwerfe. weil sie aus viel Gründen nicht passend ist oder nicht mehr passend ist. oder weil die Gruppe anders gestaltet ist. das heißt: das ist kein fester Ablauf, sondern es wird entsprechend angepasst. 
+Es kann sein, dass ich diese Art, Training zu geben, irgendwann einmal verwerfe. Weil sie aus vielen Gründen nicht passend ist oder nicht mehr passt. Oder weil die Gruppe anders zusammengesetzt ist. Das heißt: Das ist kein fester Ablauf, sondern er wird entsprechend angepasst.
 
-und nun bist du dran mit arbeiten. stelle dir z.B folgende Fragen: 
+Und nun bist du mit Arbeiten dran. Stell dir z. B. folgende Fragen:
 
-* welchen Aufbau hat mein Training?
-* wie ist meine Gruppe gestaltet?
-* umsetzen? welcher Training hat Probleme und warum?
-* durch welche Maßnahmen kann ich mein Training effektiver gestalten?
-* wie schaffe ich es, dass Trainee XYZ eine bessere schlagoordination hat? 
-* was hilft Trainee ABC dabei, die Deckung korrekt zu halten?
-* ...
+* Welchen Aufbau hat mein Training?
+* Wie ist meine Gruppe zusammengesetzt?
+* Welcher Trainee hat Probleme beim Umsetzen und warum?
+* Durch welche Maßnahmen kann ich mein Training effektiver gestalten?
+* Wie schaffe ich es, dass Trainee XYZ eine bessere Schlagkoordination hat?
+* Was hilft Trainee ABC dabei, die Deckung korrekt zu halten?
+* …
 
-bisweilen kann es unangenehm sein, sich diesen Fragen zu stellen. denn dass sie sie ja, dass man kein perfektes Training für alle macht. schiebe dieses Unbehagen beiseite und arbeite aktiv an deiner neuen Trainingseinheit. du wirst Erfolgserlebnisse haben und vielleicht auch Rückschläge. und aus beiden kannst du lernen und deinen Trainees unterstützen. viel Spaß!
-
-
-
+Bisweilen kann es unangenehm sein, sich diesen Fragen zu stellen. Denn dabei sieht man ja, dass man kein perfektes Training für alle macht. Schiebe dieses Unbehagen beiseite und arbeite aktiv an deiner neuen Trainingseinheit. Du wirst Erfolgserlebnisse haben und vielleicht auch Rückschläge. Aus beiden kannst du lernen und deine Trainees unterstützen. Viel Spaß!

@@ -43,7 +43,7 @@ Solltest du bereits ein „Meister“ sein, helfen dir vielleicht folgende Gedan
 
 Hüte dich davor, ein Guru zu werden.
 
-In einem Kampfsportverein habe ich Dinge erlebt, die bis hin zu sexueller Belästigung gingen. über einen befreundeten Verein munkelte man, dass mancher schwarzgürtelerwerb an Prostitution grente. war nicht schön.
+In einem Kampfsportverein habe ich Dinge erlebt, die bis hin zu sexueller Belästigung gingen. Über einen befreundeten Verein munkelte man, dass mancher Erwerb eines schwarzen Gürtels an Prostitution grenzte. Das war nicht schön.
 
 Wenn du dich selbst dabei ertappst, immer mehr Regeln aufzustellen, immer mehr Kontrolle auszuüben und deine Schüler nur noch zustimmend nicken, dann halte einen Moment inne.
 
@@ -60,4 +60,4 @@ Nutze dieses Vertrauen mit Bedacht.
 
 Der Unterschied ist gewaltig.
 
-„Der schwarze Gürtel macht dich nicht zu etwas Besonderem. Er erinnert dich daran, weiter zu lernen.“
+> „Der schwarze Gürtel macht dich nicht zu etwas Besonderem. Er erinnert dich daran, weiter zu lernen.“

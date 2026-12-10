@@ -17,6 +17,6 @@ Die Liste durchläuft die Körperteile von unten nach oben, denn eine gute Techn
 * **Atemi-Bewegung:** Ist die Bewegung optimal? Folgen die beteiligten Gelenke dem gewünschten Bewegungsweg?
 * **Gegenbewegung:** Ein schwacher Schlag oder Kick geht oft auf einen schlechten Stand oder eine fehlende Gegenbewegung zurück. Kannst du insbesondere bei Schulter oder Arm eine kleine Gegenbewegung einbauen, die die Technik verbessert?
 
-wenn dir eine Technik auffällt, die du verbessern möchtest, so gehe diese Liste einfach durch. fokussiere dich auf ein Aspekt, den du besonders beachten möchtest und trainiere ihn gezielt die nächsten Tage oder Wochen. damit erreichst du eine nachhaltige Verbesserung deiner gewünschten Technik 
+Wenn dir eine Technik auffällt, die du verbessern möchtest, geh diese Liste einfach durch. Konzentriere dich auf einen Aspekt, den du besonders beachten möchtest, und trainiere ihn in den nächsten Tagen oder Wochen gezielt. Damit erreichst du eine nachhaltige Verbesserung der Technik.
 
-Übergang zum nächsten Kapitel
+* Übergang zum nächsten Kapitel

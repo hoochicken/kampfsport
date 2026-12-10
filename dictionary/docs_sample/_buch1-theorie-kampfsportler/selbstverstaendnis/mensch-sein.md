@@ -1,4 +1,4 @@
-## Mensch sein
+# Mensch sein
 
 Bei allen Rollen, die du in deinem Leben annehmen wirst – Schüler, Kampfsportler, Trainer oder Meister – bleibst du immer eines: ein Mensch.
 
@@ -26,7 +26,7 @@ Die Leistung ist wichtig, aber der Mensch ist wichtiger.
 
 Gerade in jungen Jahren ist dieser Gedanke oft schwer zu verstehen. Mit den Jahren entwickelt sich dieser Blick auf die Dinge meist ganz von allein.
 
-### Geschichte
+## Geschichte
 
 Eines Abends hatte ich einen „schlechten Trainingspartner“.
 
@@ -48,7 +48,7 @@ Wir konnten die Situation wieder einrenken. Heute würde ich anders reagieren:
 
 Manchmal braucht ein Mensch keine Kritik. Manchmal braucht er einfach etwas Verständnis.
 
-### Geschichte 2
+## Geschichte 2
 
 Beim Sparring sprach mich einmal eine junge Frau an.
 
@@ -68,7 +68,7 @@ Für mich war es ebenfalls ein Wendepunkt.
 
 Seitdem ist eines meiner wichtigsten Ziele im Training, anderen Menschen Freude zu schenken. Sie sollen das Training mit dem Gefühl verlassen, etwas Gutes geschafft zu haben.
 
-### Spiegel
+## Spiegel
 
 Wenn uns ein Trainingspartner stört, liegt das manchmal nicht an ihm.
 
@@ -92,9 +92,9 @@ Denn am Ende trainieren wir nicht nur Techniken. Wir trainieren auch den Umgang 
 
 ## Fazit
 
-am Ende des Tages sind wir alle Menschen. wir leben wir sind jung, werden älter, und dann ganz alt. welche gürtelfrage bitte trägst, welche Rolle du auch einnimmst, verhalte Dich zu respektvoll du bist Punkt wir Gegner anderen mit Freundlichkeit Verständnis, und Respekt. 
+Am Ende des Tages sind wir alle Menschen. Wir leben, wir sind jung, werden älter und dann ganz alt. Welche Gürtelfarbe du auch trägst, welche Rolle du auch einnimmst: Verhalte dich respektvoll. Begegne anderen mit Freundlichkeit, Verständnis und Respekt.
 
-du bist und bleibst immer ein Mensch.
+Du bist und bleibst immer ein Mensch.
 
 
 

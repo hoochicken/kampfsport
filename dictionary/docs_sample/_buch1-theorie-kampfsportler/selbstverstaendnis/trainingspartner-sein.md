@@ -1,6 +1,6 @@
-## Trainingspartner sein
+# Trainingspartner sein
 
-### Motivieren
+## Motivieren
 
 Im Kampfsport werden viele Übungen zu zweit ausgeführt. Folglich hat man einen Trainingspartner, mit dem man zusammenarbeitet. Das klingt selbstverständlich, bringt aber einige Besonderheiten mit sich.
 
@@ -13,7 +13,7 @@ Gehen wir einmal davon aus, dass ihr euch gegenseitig helfen wollt. Dann gehört
 * „Das wäre ein K. o. gewesen, aber du hast rechtzeitig locker gelassen. Vielen Dank.“
 * „In einem echten Kampf wäre das wahrscheinlich das Ende gewesen. Richtig stark!“
 
-### Tipps geben
+## Tipps geben
 
 Es gibt verschiedene Arten zu trainieren. Besonders wichtig finde ich zwei Modi:
 
@@ -24,7 +24,7 @@ Es bietet sich an, zunächst auf die Technik zu achten und später in den Flow �
 
 * **Korrigiere den anderen nicht zu Tode.**
 
-### Tipps bekommen
+## Tipps bekommen
 
 Tipps zu bekommen ist großartig. Gleichzeitig kann es unangenehm sein, weil es bedeutet, dass etwas noch verbessert werden kann.
 
@@ -37,9 +37,9 @@ Gerade als Erwachsener fällt es manchmal schwer, Kritik anzunehmen. Auf der Arb
 * **Sollte dich jemand ständig korrigieren, kannst du sagen:** „Heute bin ich etwas müde. Ich würde gerne etwas lockerer trainieren.“
 
 **Geschichte:**
-Die Gruppe bestand fast nur aus Männern, die größer und schwerer waren als ich. Dieser Zustand dauerte über Jahre an. Als mir der fünfte Trainingspartner dann an einem Abend dieselbe Technik erklärt wollte, wie ich die Technik machen sollte (nachdem er gespert hatte, was bei dem Gewichtsunterschied wirklich keine Kunst ist), habe ich irgendwann etwas genervt gesagt, dass ich einfach nur noch trainieren möchte. (Besser wäre es gewesen, das ruhig anzusprechen.) Der lustige Nebeneffekt: Offenbar wurde das weitererzählt. Seitdem habe ich die liebsten Trainingspartner der Welt. ihr seid aber darauf hingewiesen, dass es keineswegs Absicht war, mich nie dazu machen. es hat sich aber einfach so eingespielt gehabt
+Die Gruppe bestand fast nur aus Männern, die größer und schwerer waren als ich. Dieser Zustand dauerte über Jahre an. Als mir an einem Abend der fünfte Trainingspartner dieselbe Technik erklären wollte (nachdem er gesperrt hatte, was bei dem Gewichtsunterschied wirklich keine Kunst ist), habe ich irgendwann etwas genervt gesagt, dass ich einfach nur noch trainieren möchte. (Besser wäre es gewesen, das ruhig anzusprechen.) Der lustige Nebeneffekt: Offenbar wurde das weitererzählt. Seitdem habe ich die liebsten Trainingspartner der Welt. ihr seid aber darauf hingewiesen, dass es keineswegs Absicht war, mich nie dazu machen. [YYYYY] Es hatte sich einfach so eingespielt.
 
-### Respekt
+## Respekt
 
 Behandle deinen Partner stets mit Respekt.
 
@@ -47,7 +47,7 @@ Lache ihn nicht aus. Nimm ihn ernst. Niemand gewinnt etwas dadurch, dass andere 
 
 Ich spreche hier aus eigener Erfahrung.
 
-### Absichtlicher Nachteil
+## Absichtlicher Nachteil
 
 Manchmal trainierst du mit Personen, die technisch weniger erfahren oder körperlich deutlich unterlegen sind.
 
@@ -69,7 +69,7 @@ Möglichkeiten sind:
 
 Ziel ist es, dass ihr beide gefordert seid und Spaß am Training habt.
 
-### Sicherheit - Atemi
+## Sicherheit – Atemi
 
 Die Sicherheit des Partners und deine eigene Sicherheit stehen immer an erster Stelle.
 
@@ -81,18 +81,18 @@ Anders ausgedrückt: Stell dir vor, du würdest jemanden schwer verletzen, nur w
 
 Wenn du eine Verletzung hast, teile dies deinem Partner mit.
 
-Gibt dein Partner "ungewöhnliche" Anweisungen, frage nach. Vielleicht liegt eine Verletzung vor und der Schmerz tritt deutlich früher ein, als die Beweglichkeit des Gelenks vermuten lässt oder er kuriert gerade eine gebrochene Nase aus.
+Gibt dein Partner „ungewöhnliche“ Anweisungen, frag nach. Vielleicht liegt eine Verletzung vor und der Schmerz tritt deutlich früher ein, als die Beweglichkeit des Gelenks vermuten lässt. Oder er kuriert gerade eine gebrochene Nase aus.
 
-### Sicherheit - Lokalität
+## Sicherheit – Lokalität
 
-im Kampfsport ist man meist in einer ganzen Gruppe auf der Matte. hier kann es zwangsläufig zu Verletzungen kommen. Habe aber bei Partnerübungen immer deine Umgebung im Blick. Schaue dahin, wohin dein Partner nicht schauen kann. Warne ihn wenn Gefahr droht, z.B.:
+Im Kampfsport ist man meist mit einer ganzen Gruppe auf der Matte. Hier kann es zwangsläufig zu Verletzungen kommen. Hab bei Partnerübungen deshalb immer deine Umgebung im Blick. Schau dorthin, wohin dein Partner nicht schauen kann. Warne ihn, wenn Gefahr droht, z. B.:
 
-* verbal: "Komm zu mir, Vorsicht!"
-* visuell: die Hände hochnehmen und rückwärts laufen, als würdest du dich ergeben, dadurch ist dem Partner klar, dass er dich nicht angreifen soll, sondern dass er aufpassen muss
-* haptisch am Partner: den Partner greifen oder Clinchen und aus der Gefahr ziehen
-* haptisch an der Gefahr: die Gefahr anfassen und sanft wegschieben (nicht schubsen) und dabei sagen: "Achtung, Jungs!" oder "Geht da mal rüber, Mädels!"
+* **verbal:** „Komm zu mir, Vorsicht!“
+* **visuell:** Die Hände hochnehmen und rückwärtsgehen, als würdest du dich ergeben. Dadurch ist dem Partner klar, dass er dich nicht angreifen soll, sondern aufpassen muss.
+* **haptisch am Partner:** Den Partner greifen oder clinchen und aus der Gefahr ziehen.
+* **haptisch an der Gefahr:** Die Gefahr anfassen und sanft wegschieben (nicht schubsen) und dabei sagen: „Achtung, Jungs!“ oder „Geht da mal rüber, Mädels!“
 
-### Angst
+## Angst
 
 Mit Angst kann man nicht sinnvoll trainieren.
 
@@ -102,11 +102,11 @@ Achte bei dir und deinem Partner darauf, ob Angst entsteht. Sprich das offen an.
 
 **Beispiel:**
 
-„Ich habe gerade ein bisschen Angst. Kannst du bitte etwas langsamer machen? Dann kann ich mich besser auf die Situation einstellen. Vielleicht hast du auch einen Tipp für mich.“
+> „Ich habe gerade ein bisschen Angst. Kannst du bitte etwas langsamer machen? Dann kann ich mich besser auf die Situation einstellen. Vielleicht hast du auch einen Tipp für mich.“
 
 Oder:
 
-„Ich habe das Gefühl, dass du gerade etwas Angst hast. Ich werde nur noch zum Körper schlagen. Dein Gesicht ist sicher. Du kannst mich die ganze Zeit anschauen.“
+> „Ich habe das Gefühl, dass du gerade etwas Angst hast. Ich werde nur noch zum Körper schlagen. Dein Gesicht ist sicher. Du kannst mich die ganze Zeit anschauen.“
 
 Woran erkennst du Angst?
 
@@ -127,6 +127,6 @@ Erst als sie Handgelenksschoner holte, wurde mir klar, dass sie eine Verletzung 
 
 Ich hätte einfach nachfragen sollen.
 
-### Hinweis
+## Hinweis
 
 Partner sein ist der erste Schritt zum Trainer sein.

@@ -1,473 +1,472 @@
-# Atemi beine
+# Atemi Beine
 
-in diesem Kapitel findest du eine Zusammenstellung zu atemi-techniken, die mit dem Fuß, knie oder sonstwie lir dem Bein ausgeführt werden.
+In diesem Kapitel findest du eine Zusammenstellung von Atemi-Techniken, die mit dem Fuß, dem Knie oder sonst wie mit dem Bein ausgeführt werden.
 
-Üblicherweise nimmt ein Rechtshänder des rechte Bein nach hinten, ein Linkshänder das linke Bein.
+Üblicherweise nimmt ein Rechtshänder das rechte Bein nach hinten, ein Linkshänder das linke Bein.
 
-das dominante und damit stärkere Bein steht dann hinten Punkt das hintere Bein hat übrigens deshalb so viel Kraft, weil der ganze Körper mit in den Kik hineingelegt werden kann. dadurch vergrößert sich die "schlagmasse".
+Das dominante und damit stärkere Bein steht dann hinten. Das hintere Bein hat übrigens deshalb so viel Kraft, weil der ganze Körper mit in den Kick hineingelegt werden kann. Dadurch vergrößert sich die „Schlagmasse“.
 
-**kick-vorraussetzung** um einen Kick schnell ausführen zu können, muss das gegen die Bein leicht sein. das bedeutet dass das Standbein bereits das Gewicht trägt während das kickende Bein frei verfügbar ist also leicht anhebbar. wenn ein Kik zu langsam ist, liegt es häufig daran, dass das falsche Bein die Belastung trägt. und der Gewichtswechsel kostet Zeit. bist du diese Zeit einsparen und einen schnellen Kik machen, so untersuche deine Körperstellung vor dem Kick. denn der Kick ist wahrscheinlich bereits perfekt. aber die Stellung davor macht mindestens 50% der Stärke desk7cks.
+**Kick-Voraussetzung:** Um einen Kick schnell ausführen zu können, muss das kickende Bein leicht sein. Das bedeutet, dass das Standbein bereits das Gewicht trägt, während das kickende Bein frei verfügbar, also leicht anhebbar ist. Wenn ein Kick zu langsam ist, liegt es häufig daran, dass das falsche Bein die Belastung trägt. Und der Gewichtswechsel kostet Zeit. Willst du diese Zeit einsparen und einen schnellen Kick machen, untersuche deine Körperstellung vor dem Kick. Denn der Kick ist wahrscheinlich bereits perfekt. Aber die Stellung davor macht mindestens 50 % der Stärke des Kicks aus.
 
-**switchkicks**: jederzeit kannst du dann vorderes sein zu einem hinteren Bein machen, indem du ein Switch in der Auslage machst. das heißt ein kurzes hochspringen und den Wechsel des vorderen Beins. so kannst du auch mit dem vorderen Bein schnell und stark kicken. der Switch geht trägt natürlich dazu bei, dass ein bisschen schneller kicken kannst, kostet aber natürlich ein bisschen mehr Zeit als wenn du bereits davor den Gewichtswechsel beachtet hast(s. o.). oben
+**Switchkicks:** Du kannst jederzeit dein vorderes Bein zum hinteren Bein machen, indem du einen Switch in der Auslage machst. Das heißt: kurz hochspringen und das vordere Bein wechseln. So kannst du auch mit dem vorderen Bein schnell und stark kicken. Der Switch trägt natürlich dazu bei, dass du stärker kicken kannst, kostet aber ein bisschen mehr Zeit, als wenn du bereits vorher den Gewichtswechsel beachtet hättest (s. o.).
 
-## trefffläche
+## Trefffläche
 
-je nach Ausführung als Kik oder Stoß, bieten sich folgende Treffflächen an
+Je nach Ausführung als Kick oder Stoß bieten sich folgende Treffflächen an:
 
-* ganze Fußfläche zum Stoß oder ohrfeigenartig zum Schmerz
-* Ballen so Schmerz 
-* Fußrist zum Schmerz , gerne speziell mit dem angespannten Großzeh-Knöchel schlagen
-* Schienbein zum großen Schmerz 
-* Ferse zum Schmerz 
-* nur großer Zeh auf Weichteile, z.B zur kehle  sehr selten, der Vollständigkeit halber erwähnt
+* ganze Fußfläche: zum Stoß oder ohrfeigenartig für Schmerz
+* Ballen: für Schmerz
+* Fußrist: für Schmerz, gerne speziell mit dem angespannten Großzehenknöchel schlagen
+* Schienbein: für großen Schmerz
+* Ferse: für Schmerz
+* nur großer Zeh: auf Weichteile, z. B. zur Kehle; sehr selten, der Vollständigkeit halber erwähnt
 
-auch hier gilt: 
+Auch hier gilt:
 
-* kleine Trefffläche je kleiner die Trefffläche, umso größer der im Park und Schmerz. hier sind sogenannte cuts das heißt Platzwunden möglich. 
-* grosse trefffläche: je größer die Trefffläche, umso leichter kannst du den anderen wegstoßen. böse dient der Distanzkontrolle
+* **Kleine Trefffläche:** Je kleiner die Trefffläche, umso größer Impact und Schmerz. Hier sind sogenannte Cuts, das heißt Platzwunden, möglich.
+* **Große Trefffläche:** Je größer die Trefffläche, umso leichter kannst du den anderen wegstoßen. Sie dient der Distanzkontrolle.
 
-## sicherer stand und weitere grundregeln
+## Sicherer Stand und weitere Grundregeln
 
-mehr als bei allen anderen Techniken ist der sichere Stand nach einem Kick schwer zu erreichen der Kick geht oft gegen den Körper des Gegners. es ist kaum berechenbar, ob der ausweichen wird gegen Kraft geben wird. mit anderen Worten das Verhalten nach dem Krieg ist ein bisschen unsicher. trainiere daher massiv nach den Kick, dass du schnell in eine sichere (Kampf)stellung zurückkehrst. folgende Aspekte helfen dir dabei
+Mehr als bei allen anderen Techniken ist der sichere Stand nach einem Kick schwer zu erreichen. Der Kick geht oft gegen den Körper des Gegners. Es ist kaum berechenbar, ob er ausweichen oder Gegenkraft geben wird. Mit anderen Worten: Das Verhalten nach dem Kick ist ein bisschen unsicher. Trainiere daher massiv, nach dem Kick schnell in eine sichere (Kampf-)Stellung zurückzukehren. Folgende Aspekte helfen dir dabei:
 
-* breiter stand: eine breite Standfläche trägt dazu bei, dass du sicher stehst. wenn du z.B bei einem dreckig dein Fuß direkt neben dem Standbein absetzt, hast du eine kleine Abstandsfläche. besonders bei drehkicks achte auf einen breiteren stand. 
-* framing der Gliedmaßen am Körper: behalte deine Hände Ellenbogen Beine relativ nah am Körper, lasse die Beine auch gebeugt. dies trägt dazu bei dass der Schwerpunkt deines physikalischen Körpers besser kontrolliert werden können. je weiter du Gliedmaßen (insbesondere schwere Beine) führst, weißt du du instabiler wirst du. beachte dies insbesondere bei gedrehten Kicks, dass du deine Beine wieder rechtzeitig hin zum Körperschwerpunkt zurückziehst
-* blickfokus: blicke bei Keks immer auf das Schlüsselbein des Partners. richte den Blick nicht auf die Stelle, wohin du kicken möchtest. denn das verrät dem Gegner dein Ziel.(natürlich kannst du damit auch ventieren, mache das also bewusst und nicht unbewusst
-* Blickrichtung: Blicke soweit es geht immer zum Gegner. richte dein Gesicht nach dem Partner aus, beobachte ihn bei ab Ausweichbewegungen aus dem Augenwinkel heraus. sie nicht nur auf den Boden, beuge nicht dein Haupt. halte dies ein besonders in Clinch, denn dein Kopf ist gefährdet wenn du nach unten bringst (wegen dr knee kicks). insbesondere beigetreten Kicks gilt: blicke immer zuerst zum Gegner bevor du kickst. dadurch stellst du sicher dass doch wirklich ins Ziel treffen kannst
+* **Breiter Stand:** Eine breite Standfläche trägt dazu bei, dass du sicher stehst. Wenn du z. B. bei einem Drehkick deinen Fuß direkt neben dem Standbein absetzt, hast du eine kleine Standfläche. Achte besonders bei Drehkicks auf einen breiteren Stand.
+* **Framing der Gliedmaßen am Körper:** Behalte Hände, Ellenbogen und Beine relativ nah am Körper, lass auch die Beine gebeugt. Das trägt dazu bei, dass du den Schwerpunkt deines Körpers besser kontrollieren kannst. Je weiter du die Gliedmaßen (insbesondere die schweren Beine) vom Körper wegführst, desto instabiler wirst du. Beachte insbesondere bei gedrehten Kicks, deine Beine rechtzeitig wieder zum Körperschwerpunkt zurückzuziehen.
+* **Blickfokus:** Blicke bei Kicks immer auf das Schlüsselbein des Partners. Richte den Blick nicht auf die Stelle, wohin du kicken möchtest. Denn das verrät dem Gegner dein Ziel. (Natürlich kannst du damit auch fintieren. Mach das also bewusst und nicht unbewusst.)
+* **Blickrichtung:** Blicke, soweit es geht, immer zum Gegner. Richte dein Gesicht zum Partner aus, beobachte ihn bei Ausweichbewegungen aus dem Augenwinkel heraus. Sieh nicht nur auf den Boden, beuge nicht dein Haupt. Halte das besonders im Clinch ein, denn dein Kopf ist gefährdet, wenn du ihn nach unten bringst (wegen der Kneekicks). Insbesondere bei gedrehten Kicks gilt: Blicke immer zuerst zum Gegner, bevor du kickst. Dadurch stellst du sicher, dass du wirklich ins Ziel treffen kannst.
 
-## balance - nach dem kick ist vor dem kick! 
+## Balance – nach dem Kick ist vor dem Kick!
 
-beim Kampfsport haben Füße eine doppelte Aufgabe. zum einen denen sie der Fortbewegung, zum anderen zur Ausführung von vernichtenden kicks. man kann ein und dasselbe Bein zu einem Zeitpunkt aber nur für einen der beiden Aufgaben verwenden. das bedeutet, dass mit jedem Kick dein stand verunsichert wird. umso wichtiger ist es, nach dem Kick die Balance wieder zu finden.
+Im Kampfsport haben die Füße eine doppelte Aufgabe. Zum einen dienen sie der Fortbewegung, zum anderen der Ausführung vernichtender Kicks. Man kann ein und dasselbe Bein zu einem Zeitpunkt aber nur für eine der beiden Aufgaben verwenden. Das bedeutet, dass mit jedem Kick dein Stand verunsichert wird. Umso wichtiger ist es, nach dem Kick die Balance wiederzufinden.
 
-wenn wir von der Balance reden, so ist es sinnvoll sich die physikalischen Hintergründe kurz zu vergegenwärtigen. ein Körper ist stabil, wenn das Gewicht über seinem Schwerpunkt sich befindet. konkret bedeutet dies: je weiter du ein Gliedmaß (Arm, Bein) von dir wegstreckst, umso wacklige wird dein Standpunkt bei der Ausführung eines Kicks, in sonders eines Warendorf Skills, führst du sehr viel Gewicht von dir von deinem Körperschwerpunkt weg um dein Gleichgewicht wieder zu finden bringe dein Bein wieder zurück zu dir, zu deinem Körperschwerpunkt lass dein Bein also nicht fallen und kommt irgendwie auf den Boden auf, ziehe dein Bein gezielt und kontrolliert zurück. so kannst du es dort absetzen wo du es absetzen möchtest, und deine Nächsten Aktionen zu planen
+Wenn wir von der Balance reden, ist es sinnvoll, sich die physikalischen Hintergründe kurz zu vergegenwärtigen. Ein Körper steht stabil, wenn sich sein Schwerpunkt über seiner Standfläche befindet. Konkret bedeutet das: Je weiter du ein Gliedmaß (Arm, Bein) von dir wegstreckst, umso wackliger wird dein Stand. Bei der Ausführung eines Kicks, insbesondere eines Roundhouse-Kicks, führst du sehr viel Gewicht von deinem Körperschwerpunkt weg. Um dein Gleichgewicht wiederzufinden, bring dein Bein wieder zurück zu dir, zu deinem Körperschwerpunkt. Lass dein Bein also nicht einfach fallen, sodass es irgendwie auf dem Boden aufkommt, sondern zieh es gezielt und kontrolliert zurück. So kannst du es dort absetzen, wo du es absetzen möchtest, und deine nächsten Aktionen planen.
 
-**übung**
+**Übung**
 
-* stehen Kampfstellung
-* ziehe ein Bein hoch
-* wie fühlt sich die Gewichtsverlagerung auf das Standbein an? 
-* wie viele Zentimeter macht diese Gewichtsverlagerung aus
-* Schwerpunkt: wie verändert sich dein Schwerpunkt?
-* Standfläche: stehst du auf der kompletten Fußfläche, auf Ballen
+* in Kampfstellung stehen
+* ein Bein hochziehen
+* Wie fühlt sich die Gewichtsverlagerung auf das Standbein an?
+* Wie viele Zentimeter macht diese Gewichtsverlagerung aus?
+* Schwerpunkt: Wie verändert sich dein Schwerpunkt?
+* Standfläche: Stehst du auf der kompletten Fußfläche oder auf dem Ballen?
 
-passe die Position im Stand so an, dass Du sicher und geschlossen (frame) stehst!
+Passe die Position im Stand so an, dass du sicher und geschlossen (Frame) stehst!
 
-stelle dir selbst Ziele: 10 Sekunden halten, 20 Sekunden halten, 30 ...
+Stell dir selbst Ziele: 10 Sekunden halten, 20 Sekunden halten, 30 …
 
-## eindrehen des Standbeins 
+## Eindrehen des Standbeins
 
-beim allen kicks kannst du durch Drehen der Hüfte noch viel länge gut machen, sicherlich 10 cm. dies bedingt unter anderem
+Bei allen Kicks kannst du durch Drehen der Hüfte noch viel Länge gutmachen, sicherlich 10 cm. Das bedingt unter anderem:
 
 * den Standfuß eindrehen
-* zum Teil so weit dass der Fuß 180° zur kickrichtung steht
-* drehfläche gering halten, am besten nur das Grundgelenk des großen Zehs
+* zum Teil so weit, dass der Fuß 180° zur Kickrichtung steht
+* die Drehfläche gering halten, am besten nur das Grundgelenk des großen Zehs
 
-je mehr welche du auf dem Boden hast, umso stabiler wird dein stand. das brauchst du beim Ausführen des Keks. je weniger Fläche du hast, umso leichter kannst du dich drehen. als drehfläche hast du mehrere Möglichkeiten
+Je mehr Fläche du auf dem Boden hast, umso stabiler wird dein Stand. Den brauchst du beim Ausführen des Kicks. Je weniger Fläche du hast, umso leichter kannst du dich drehen. Als Drehfläche hast du mehrere Möglichkeiten:
 
-* Drehung auf ballen:  ganz okay , aber immer noch schwer 
-* Drehung auf fuß grundgelenk durch leichtes anhüpfen , sehr schnelle Drehung möglich , am Knie schonen 
-* Drehung im Sprung: super easy , technisch am anspruchsvollsten, produziert nicht unbedingt den stärksten Kick, weil die Standfläche fehlt, dennoch sehr starker kick möglich
+* **Drehung auf dem Ballen:** ganz okay, aber immer noch schwer
+* **Drehung auf dem Zehengrundgelenk durch leichtes Anhüpfen:** sehr schnelle Drehung möglich, knieschonend
+* **Drehung im Sprung:** super easy, technisch am anspruchsvollsten. Sie produziert nicht unbedingt den stärksten Kick, weil die Standfläche fehlt; dennoch ist ein sehr starker Kick möglich.
 
-und: das Knie ist ein Scharniergelenk, die natürlich Bewegungsrichtung ist einachsig. darüber hinaus ist das Knie das wichtigste Gelenk beim die Vorgang. du brauchst es bis ins hohe Alter hinein
+Und: Das Knie ist ein Scharniergelenk, seine natürliche Bewegungsrichtung ist einachsig. Darüber hinaus ist das Knie das wichtigste Gelenk bei diesem Vorgang. Du brauchst es bis ins hohe Alter.
 
-## verteidigung
+## Verteidigung
 
-Kicks sind aufgrund der großen Masse des Beins und der immensen Kraftübertragung generell "gefährliche" Angriffe. ein Klick musst du immer ernst zu nehmen!  daher muss man wissen, wie man einen Kick ordentlich verteidigt. dabei gibt es verschiedene Strategien. diese sind hier nach ihrer Effektivität geordnet
+Kicks sind aufgrund der großen Masse des Beins und der immensen Kraftübertragung generell „gefährliche“ Angriffe. Einen Kick musst du immer ernst nehmen! Daher muss man wissen, wie man einen Kick ordentlich verteidigt. Dabei gibt es verschiedene Strategien. Sie sind hier nach ihrer Effektivität geordnet:
 
-* Bewegungsmuster zu haben welches dem Gegner erschwert deine Position vorauszusehen
-* frühzeitig ausweichen 
-* Blocken, Parieren, Fegen
+* ein Bewegungsmuster haben, das es dem Gegner erschwert, deine Position vorauszusehen
+* frühzeitig ausweichen
+* blocken, parieren, fegen
 
-diesen Kapitel wird massiv auf das Blocken eingegangen, das heißt die direkte Auseinandersetzung mit der atemi-technik. zu Bewegungslehre und Verteidigung gibt es jeweils ein eigenes Kapitel. dort findest du ebenfalls wichtige Informationen
+In diesem Kapitel wird massiv auf das Blocken eingegangen, das heißt auf die direkte Auseinandersetzung mit der Atemi-Technik. Zu Bewegungslehre und Verteidigung gibt es jeweils ein eigenes Kapitel. Dort findest du ebenfalls wichtige Informationen.
 
-## frontkicks
+## Frontkicks
 
-der Frontkick ist ein nach vorne ausgeführter kick. der Kik kann ausgeführt werden als 
+Der Frontkick ist ein nach vorne ausgeführter Kick. Er kann ausgeführt werden als:
 
-* Kick mit kleiner Trefffläche (großer Schmerz) 
-* Stoß mit möglichst großer trefffläche
+* Kick mit kleiner Trefffläche (großer Schmerz)
+* Stoß mit möglichst großer Trefffläche
 
-der Kick mit dem **hinteren Bein** hat besondere Stärke hier kannst du nämlich dein ganzes Gewicht reinlegen. das **vordere Bein** wird immer einen schwächeren kick produzieren. der sogenannte **SwitchKick** löst dieses Problem indem du vor dem Kick mit den vorderen Beinen einen schnellen auslagenwechsel durchführst, so wird das vordere Bein zum hinteren Bein und bekommt auch mehr Kraft.
+Der Kick mit dem **hinteren Bein** hat besondere Stärke, denn hier kannst du dein ganzes Gewicht hineinlegen. Das **vordere Bein** wird immer einen schwächeren Kick produzieren. Der sogenannte **Switchkick** löst dieses Problem: Du führst vor dem Kick mit dem vorderen Bein einen schnellen Auslagenwechsel durch. So wird das vordere Bein zum hinteren Bein und bekommt auch mehr Kraft.
 
-**beachte**: beim kick nach vorne kannst du durch Drehen der Hüfte noch viel länger gut machen, sicherlich 10 cm. dies bedingt unter anderem, dass du den Standfuß ein bisschen eindrehst, zum Teil so weit dass der Fuß 90° zur kiekrichtung steht
+**Beachte:** Beim Kick nach vorne kannst du durch Drehen der Hüfte noch viel Länge gutmachen, sicherlich 10 cm. Das bedingt unter anderem, dass du den Standfuß ein bisschen eindrehst, zum Teil so weit, dass der Fuß 90° zur Kickrichtung steht.
 
-**übung**
+**Übung**
 
-* technikübung: Kampfstellung, 5x Flamingo Stellung, 5x Flamingo Stellung und frontkick, zurück in Kampfstellung, 5x dasselbe jedes mal 3 frontkicks
-* technikübung: Kampfstellung, Flamingo Stellung,5x Flamingo Stellung und frontkick, in Kampfstellung
-* Frontkick gegen ein Gegenstand ausführen, zum Beispiel Boxsack
-* von Kik gegen die Wand, natürlich langsam, spüre wie du bewusst den die ganze Fußsohle aufsetzt oder den Ballen aufsetzt, über Druck aus gegen die Wand
-* arbeitet partnerweise, schiebe deinen Partner mit dem frontkrieg nach hinten, beginnt auf einer Seite der Matte, solange bis auf der anderen Seite ankommt. dann schieb dich der zurück
+* Technikübung: Kampfstellung, 5 × Flamingostellung, 5 × Flamingostellung und Frontkick, zurück in Kampfstellung, 5 × dasselbe mit jedes Mal 3 Frontkicks
+* Technikübung: Kampfstellung, Flamingostellung, 5 × Flamingostellung und Frontkick, in Kampfstellung
+* Frontkick gegen einen Gegenstand ausführen, zum Beispiel einen Boxsack
+* Frontkick gegen die Wand, natürlich langsam: Spüre, wie du bewusst die ganze Fußsohle oder den Ballen aufsetzt, übe Druck gegen die Wand aus.
+* Partnerweise arbeiten: Schiebe deinen Partner mit dem Frontkick nach hinten. Beginnt auf einer Seite der Matte, bis ihr auf der anderen Seite ankommt. Dann schiebt er dich zurück.
 
-**frontkick verteidigung**
+**Frontkick-Verteidigung**
 
-der Frontkick ist ein gerader Kick. daher ist die wichtigste Bewegung, nach links oder nach rechts auszuweichen.(nach hinten ausweichen geht auch, aber damit siehst du den Gegner wieder auf sich, so dass er ein weiteren Angriff starten wird. also lieber seitlich raus. insgesamt hast du folgende Möglichkeiten: 
-
-* seitlich ausweichen
-* fegen nach aussen, du bewegst dich auf die Außenbahn des Gegners 
-* fegen nach innen, du bewegst dich auf die Innenbahn des Gegners
-* seitlich ausweichen, bein des Gegners fangen
-* deines Gegners fegen, vor Absetzen des Fußes des Gegners selbst mit einem sehr tiefen lockig die Bewegung weiterführen, so den Gegner zu verbringen
-* zurückspringen um aus der Reichweite des Kicks zu gelangen, dann gleich wieder nach vorne springen mit einem Gegenangriff
-
-wenn du das Bein fängst, bieten sich diverse folgetechniken an, um z.B das Standbein des Gegners zu fegen undden Gegner zu Fall zu bringen.
-
-wenn du zeitig ausweist, verkürzt du damit auch gleichzeitig die Distanz Punkt das heißt du hast nach dem zeitlichen ausweichen die Chance, mit der Faust zu treffen
-
-**übung**
-
-Übungen sind natürlich viele Möglichkeiten, hier eine mini-auswahl. diese Übungen kannst du als Partnerübung, im Schatten Boxen oder am Sandsack trainieren. dieser aufschrieb hat folgenden Aufbau: zunächst der vorgestellte Angriff, nach dem Gedankenstrich folgt die Reaktion die du trainierst. die Beschreibung geht davon aus , dass zwei linksausleger miteinander trainieren
-
-* [angriff] - deine reaktion
-* 5x [frontkick re] - Block, seitlich nach links (aussenbahn) raus, jab, punch
-* 5x [frontkick re] - Block, seitlich nach rechts (innenbahn) raus, punch, jab
-* 5x [frontkick re] - Block, seitlich nach links (aussenbahn) raus, roundhouse kick re zu kopf oder bauch
-* 5x [frontkick re] - Block, seitlich nach rechts (innenbahn) raus, frontkick zu bauch
-
-## Sidekicks 
-
-der Sidekick ist ein sehr beliebter Kick. du kannst den zeitig als angriffskick verwenden oder auch als stopKick . denn er ist nicht nur effektiv und bezüglich der Distanz höchst variabel, sondern sieht auch sehr fancy aus nicht umsonst findet er sich auf vielen Pokalen dargestellt. den Sidekick übt man gerne vor dem Spiegel, eben weil er geil aussieht! darüber hinaus ist der technisch anspruchsvoll und man kann an vielen Details und Kleinigkeiten arbeiten
-
-**körperstellung bei kik Vorbereitung die 27**: Sidekicks irst du 90° zu deiner standrichtung aus. daher wird das seitlich üblicherweise aus der seitlichen Kampfstellung getreten. bei der Ausführung aus einer anderen kampfstellung ist entsprechend zuvor der Körper oder das Bein einzutreten so dass die Hüfte in Kik Richtung steht
-
-stellung das gegen den Bein vor dem Klick: es gibt verschiedene Varianten  wie du unmittelbar vor dem Kick stehst . zum einen kann die Ferse bereits in Richtung Gegner zeigen . dies bedingt ein starkes eindrehen der Hüfte , die Hüfte schaut dann richtungsmäßig fast 180 Grad von der kickrichtung entfernt . zum anderen kann Knie und Schienbein nach vorne zeigen Komma wobei das Schienbein vertikal gehalten wird aus dieser Stellung kann ein geschnappter sideKick erfolgen
-
-**körperstellung bei kickausführung**: während des kicks selbst ist das Standbein noch wesentlich weiter einzudrehen.  die ferse zeigt dann in Richtung zum Gegner
-
-Hintergrund: für durchschnittlich bewegliche Menschen ist es wesentlich einfacher in breitem Spagat dass der Hintern fast zum Gegner zeigt. dadurch vermeidet man die unbequeme spreizbewegung zugunsten einer gedanklichen natürlichen schrittbewegun
-
-( die spreizbewegung beim Kik geht üblicherweise mit einem Abknicken der Hüfte einher Punkt daraus resultiert ein schwacher Kick, der zudem Kacke aussieht. durch den Ausdruck Sidekick sollte man sich nicht verleiten lassen, während des Kicks die Hüfte seitlich stehen zu lassen. die hüfthaltung vor den Kick ist seitlich, die hüfthaltung während des Keks ist so dass der Hintern zum Gegner zeigt)
-
-**Körperhaltung** während des Kicks kannst du aufrecht verbleiben oder schrög verbleiben . ich persönlich bevorzuge die aufrechte Haltung. Spanne dabei die Rumpfmuskulatur dann hast du einen stabilen Stand
-
-**deckung**: halte die Deckung oben, beide Arme zeigen entweder zum Gegner oder du hast sie passiv an deinen Kopf angelegt. deine Deckung soll kein Ergebnis eines Zufalls sein, sondern fphre sie bewusst und kontrolliert aus.
-
-**trefffläche**: du triffst entweder mit der ganzen Fußsohle, der Ferse oder der Fußaussenkante. ästhetisch am schönsten ist die fussaussenkante
-
-**Lieblingsvariante**: es gibt zahlreiche Varianten die. stelle dir deine lieblingsvariante zusammen Punkt meine persönliche ist zum Beispiel Doppelpunkt eindrehen des standbeins auf 180 Grad, Arschbacke das geht beins zeigt zum Gegner, Ferse visiert Gegner an Körper aufrecht Deckung oben, Kickmit dwr Fuß Außenkante ausgeführt. wie sieht dein optimaler Sidekick aus?
-
-**distanzlehre** 
-
-the Sidekick ist bezüglich der Distanz der variabel. du kannst ihn wie folgt ausführen
-
-* **statisch**: direkt aus der seitlichen Kampfstellung. das hintere Bein bleibt stehen, während das vordere kickt
-* **invasiv** / voranpreschend: der Gegner befindet sich außerhalb deiner kick- Tanz. diese Distanz überwindest du durch einen step-schritt, ein hineingleiten , ein Sprung mit Kik
-* **evasiv** / ausweichend: der Gegner befindet sich zu nah, z.B weil er gerade auf dich zuläuft, du musst also Distanz erzeugen zwischen den Gegner und dir also machst du einen Step Schritt vom Partner weg, gleitet vom Partner, oder springst sogar vom Partner weg.
-
-**übung**
-
-und vorab wieder der psychologische Trick: auf beiden Seiten kannst du den Kick stark ausführen. denn entweder ist ein dominantes Bein das Standbein, oder der dominantes Bein ist das kickbein . in beiden Fällen führt es zu einem starken Kik.
-
-* technikübung: Kampfstellung, 5x pipihund Stellung,5x pipihund Stellung und frontkick, zurück in Kampfstellung
-* technikübung: Kampfstellung, pipihund Stellung,5x pipihund Stellung und frontkick, in Kampfstellung
-* sidekick gegen ein Gegenstand ausführen, zum Beispiel Boxsack
-* sideKik gegen die Wand, natürlich langsam, spüre wie du bewusst den die ferse oder die fusskante aufsetzt, über Druck aus gegen die Wand
-* distanz-konzentration: dir in unterschiedlichen Distanzen zur Bratze (oder allein gegen Boxsack)
-    * 5x genau in Kik Distanz 
-    * 5x zu nah, so dass du nach hinten ausweichen und kicken musst 
-    * 5x entfernt, der Partner läuft auf dich zu du musst nach hinten ausweichen und kicken 
-* außerhalb der Distanz
-    * 5x außerhalb der Distanz: von ferne Anstetten 
-    * 5x außerhalb der Distanz von ferne anspringen 
-    * 5x außerhalb der Distanz von ferne Angleiten bei einigen dieser Übungen langsam aus. 
-* aus der bodenlage: iegen auf der linken Seite, 5x Kicks rechts; dann seitenwechsel
-* dehnen: stell Dich seitlich vor deinen Partner, Harke dein rechtes vorderes Bein an seinen Nacken ein halte dich mit deiner rechten Hand an deiner Diagonalen Hand fest, Dreh deine Hüfte ein, so dass deine rechte Arschbacke Richtung Partner steht, bleibe aufrecht halte diese Position 30 Sekunden
-
-viele dieser Übungen kannst du langsam und kontrolliert ausführen. sie bieten sich daher auch zum auch zum Netflix Training an, du kannst also dabei glotzen. um die Schwierigkeitsstufe zu steigern, ergänze Gewichte an den Knöcheln oder ein Theraband
-
-**sidekick - verteidigung**
-
-front kick und sidekick sind beide gerade Kicks. die Verteidigung ist daher identisch 
+Der Frontkick ist ein gerader Kick. Daher ist die wichtigste Bewegung, nach links oder nach rechts auszuweichen. (Nach hinten ausweichen geht auch, aber damit ziehst du den Gegner wieder auf dich, sodass er einen weiteren Angriff starten wird. Also lieber seitlich raus.) Insgesamt hast du folgende Möglichkeiten:
 
 * seitlich ausweichen
-* fegen nach aussen, du bewegst dich auf die Außenbahn des Gegners 
-* fegen nach innen, du bewegst dich auf die Innenbahn des Gegners
-* seitlich ausweichen, bein des Gegners fangen
-* deines Gegners fegen, vor Absetzen des Fußes des Gegners selbst mit einem sehr tiefen lockig die Bewegung weiterführen, so den Gegner zu verbringen
-* zurückspringen um aus der Reichweite des Kicks zu gelangen, dann gleich wieder nach vorne springen mit einem Gegenangriff
+* nach außen fegen, du bewegst dich auf die Außenbahn des Gegners
+* nach innen fegen, du bewegst dich auf die Innenbahn des Gegners
+* seitlich ausweichen, Bein des Gegners fangen
+* Bein des Gegners fegen: vor dem Absetzen seines Fußes selbst mit einem sehr tiefen Lowkick die Bewegung weiterführen und den Gegner so zu Fall bringen
+* zurückspringen, um aus der Reichweite des Kicks zu gelangen, dann gleich wieder mit einem Gegenangriff nach vorne springen
 
-der Unterschied zwischen Verteidigung und Frontkick liegt in den möglichen folgetechniken. der Körper des Gegners ist ja um 90 Grad versetzt. wenn du nach außen ausweichst, hast du daher nur noch den Rücken zum Angriff und das ist in den meisten Regelwerken zurecht verboten. auch ist der Bauch von außen schwerer erreichbar.
+Wenn du das Bein fängst, bieten sich diverse Folgetechniken an, um z. B. das Standbein des Gegners zu fegen und ihn zu Fall zu bringen.
 
-**übung**
+Wenn du seitlich ausweichst, verkürzt du damit gleichzeitig auch die Distanz. Das heißt, du hast nach dem seitlichen Ausweichen die Chance, mit der Faust zu treffen.
 
-* [angriff] - deine reaktion
-* 5x [sidekick re] - Block, seitlich nach links (aussenbahn) raus, jab, punch
-* 5x [sidekick re] - Block, seitlich nach rechts (innenbahn) raus, punch, jab
-* 5x [sidekick re] - Block, seitlich nach links (aussenbahn) raus, lowkick UNTER knöchelhöhe, fegen 45° nach vorne-rechts aus sicht des gegners
-* 5x [sidekick re] - seitlich nach rechts (innenbahn) raus, fangen mit links, hüfte an hüfte, grosse aussensichel 
+**Übung**
 
-## roundhouse kicks
+Übungen gibt es natürlich viele, hier eine Mini-Auswahl. Diese Übungen kannst du als Partnerübung, beim Schattenboxen oder am Sandsack trainieren. Der Aufschrieb hat folgenden Aufbau: zunächst der vorgestellte Angriff, nach dem Gedankenstrich folgt die Reaktion, die du trainierst. Die Beschreibung geht davon aus, dass zwei Linksausleger miteinander trainieren.
 
-round of Kicks oder mawashi-kicks sind Kicks die in einer Kreisbewegung ausgeführt werden. der ganze Körper steht auf einem Standbein, auf dem man sich dreht. dadurch wird dieser Kick mit der gesamten Körpermasse unterstrichen. sound of Kicks sind also sehr starke Kicks
+* [Angriff] – deine Reaktion
+* 5 × [Frontkick re] – Block, seitlich nach links (Außenbahn) raus, Jab, Punch
+* 5 × [Frontkick re] – Block, seitlich nach rechts (Innenbahn) raus, Punch, Jab
+* 5 × [Frontkick re] – Block, seitlich nach links (Außenbahn) raus, Roundhouse-Kick re zu Kopf oder Bauch
+* 5 × [Frontkick re] – Block, seitlich nach rechts (Innenbahn) raus, Frontkick zum Bauch
 
-**standbein eindrehen**: 
+## Sidekicks
 
-noch mal vorab: dreh dein Standbein ein! das ist wichtig für einen kraftvollen Kik, der gesund für dein Knie trotzdem ist. das Knie ist ein Scharniergelenk. jede Bewegung in eine andere Richtung als die biologisch gedachte fügt deinem Knieschaden zu. und da du dein Knie noch ein paar Jahre lang brauchst (die durchschnittliche Lebenserwartung liegt bei 105 Jahren momentan), pass auf dein Knie entsprechend auf.
+Der Sidekick ist ein sehr beliebter Kick. Du kannst ihn sowohl als Angriffskick als auch als Stoppkick verwenden. Denn er ist nicht nur effektiv und bezüglich der Distanz höchst variabel, sondern sieht auch sehr fancy aus. Nicht umsonst findet er sich auf vielen Pokalen dargestellt. Den Sidekick übt man gerne vor dem Spiegel, eben weil er geil aussieht! Darüber hinaus ist er technisch anspruchsvoll, und man kann an vielen Details und Kleinigkeiten arbeiten.
 
-während der Ausführung des wird das Standbein zum Teil bis auf 180 Grad drei eingedreht so dass die Ferse zum Gegner zeigt.
+**Körperstellung bei der Kickvorbereitung:** Sidekicks führst du 90° zu deiner Standrichtung aus. Daher wird der Sidekick üblicherweise aus der seitlichen Kampfstellung getreten. Bei der Ausführung aus einer anderen Kampfstellung ist zuvor entsprechend der Körper oder das Bein einzudrehen, sodass die Hüfte in Kickrichtung steht.
 
-**standfläche**
+**Stellung des kickenden Beins vor dem Kick:** Es gibt verschiedene Varianten, wie du unmittelbar vor dem Kick stehst. Zum einen kann die Ferse bereits in Richtung Gegner zeigen. Das bedingt ein starkes Eindrehen der Hüfte, die Hüfte ist dann fast 180 Grad von der Kickrichtung weggedreht. Zum anderen können Knie und Schienbein nach vorne zeigen, wobei das Schienbein vertikal gehalten wird. Aus dieser Stellung kann ein geschnappter Sidekick erfolgen.
 
-um eine schnelle und reibungslose Drehung zu erreichen, verringere deine Standfläche, indem du auf den Ballen gehst oder sogar das großer-zeh-Grundgelenk verwendest
+**Körperstellung bei der Kickausführung:** Während des Kicks selbst ist das Standbein noch wesentlich weiter einzudrehen. Die Ferse zeigt dann in Richtung Gegner.
 
-**trefffläche und -höhe**
+Hintergrund: Für durchschnittlich bewegliche Menschen ist es wesentlich einfacher, so zu kicken, dass der Hintern fast zum Gegner zeigt, als im breiten Spagat. Dadurch vermeidet man die unbequeme Spreizbewegung zugunsten einer natürlichen Schrittbewegung.
 
-der mawashi Geri kann in verschiedenen Höhen ausgeführt werden. je nach Ebene bieten sich andere trefffächen an. bei einem erst gleich groß angenommenen Gegner üblich sind folgende Ebenen
+(Die Spreizbewegung beim Kick geht üblicherweise mit einem Abknicken der Hüfte einher. Daraus resultiert ein schwacher Kick, der zudem kacke aussieht. Vom Ausdruck „Sidekick“ sollte man sich nicht dazu verleiten lassen, die Hüfte während des Kicks seitlich stehen zu lassen. Die Hüfthaltung vor dem Kick ist seitlich, die Hüfthaltung während des Kicks ist so, dass der Hintern zum Gegner zeigt.)
 
-**lowkick**: der Logik zählt auf den Oberschenkel des Gegners ab. idealerweise wird der Muskelansatz des großen vorderen Oberschenkelmuskels angestrebt. der Fläche ist ein Schienbein. das bedeutet, dass du mit etwas sehr hartem (deinem Schienbeinknochen das bedeutet, dass du mit etwas sehr hartem (deinem Schienbeinknochen) auf etwas weiches Verletzliches (muskelgewebe).
+**Körperhaltung:** Während des Kicks kannst du aufrecht oder schräg bleiben. Ich persönlich bevorzuge die aufrechte Haltung. Spanne dabei die Rumpfmuskulatur an, dann hast du einen stabilen Stand.
 
-der Lowkick ist sehr schmerzhaft . auf den innschenkel ausgeführt ist er sogar sehr schmerzhaft.
+**Deckung:** Halte die Deckung oben. Beide Arme zeigen entweder zum Gegner, oder du hast sie passiv an deinen Kopf angelegt. Deine Deckung soll kein Ergebnis des Zufalls sein, sondern führe sie bewusst und kontrolliert aus.
 
-**beugung und gegenkraft** der lowkick kann ein Knie auch zerstören. wird der lowkick auf ein gestrecktes Bein aufgeführt, kann dies zu einer massiven Verletzung des Knies führen. achte bei deinem Partner immer darauf, dass er ein gebeugtes Knie hat. insbesondere beim **Pratzen**halten muss das Knie hinter der Bratze gebeugt sein und Gegenkraft geben!
+**Trefffläche:** Du triffst entweder mit der ganzen Fußsohle, der Ferse oder der Fußaußenkante. Ästhetisch am schönsten ist die Fußaußenkante.
 
-**middlekick**: der mittelkick wird auf die kurzen Rippen des Partners ausgeführt Punkt Rippen können leicht brechen Komma sei also im Training durchaus vorsichtig damit . trefflächen ist in der Regel das Schienbein
+**Lieblingsvariante:** Es gibt zahlreiche Varianten. Stell dir deine Lieblingsvariante zusammen. Meine persönliche ist zum Beispiel: Eindrehen des Standbeins auf 180 Grad, die Arschbacke des Kickbeins zeigt zum Gegner, die Ferse visiert den Gegner an, Körper aufrecht, Deckung oben, Kick mit der Fußaußenkante ausgeführt. Wie sieht dein optimaler Sidekick aus?
 
-**high-kick**: der eigentlich wird in der Regel zum Kopf ausgeführt. in der Regel führt man diesen Kick mit dem Rest aus (bitte anspannen) oder mit dem angespannten Fußballen
+**Distanzlehre**
 
-**fegekick**: der fegetick ist ein sehr tief ausgeführter Kick , unterhalb des knöchels . Treff ist die weiche angespannte fußsohle . das Bein des Partners wird zu 45 ° nach vorne außen weggefegt . idealerweise fühlt man diese Bewegung aus , wenn das Bein einigermaßen entlastet ist , also kurz vor dem aufsetzen des weines oder beim abheben des Beines Punkt (nicht auf das bein drauf Holzen , dass das komplette Gewicht trägt . das funktioniert erstens nicht und zweitens ist es verletzungsgefährlich.)
+Der Sidekick ist bezüglich der Distanz sehr variabel. Du kannst ihn wie folgt ausführen:
 
-alle rundkicks/mawashi geris sind komplexe Techniken. du benötigst hierzu eine ordentliche Portion Balance und Koordination. 
+* **statisch:** direkt aus der seitlichen Kampfstellung. Das hintere Bein bleibt stehen, während das vordere kickt.
+* **invasiv / vorpreschend:** Der Gegner befindet sich außerhalb deiner Kickdistanz. Diese Distanz überwindest du durch einen Stepschritt, ein Hineingleiten oder einen Sprung mit Kick.
+* **evasiv / ausweichend:** Der Gegner befindet sich zu nah, z. B. weil er gerade auf dich zuläuft. Du musst also Distanz zwischen dem Gegner und dir erzeugen. Also machst du einen Stepschritt vom Partner weg, gleitest vom Partner weg oder springst sogar vom Partner weg.
 
-**varianten**: mawashi / rundkicks gaben unzählige Varianten. hier findest du ganz grob die verschiedenen mir bekannten Varianten fixiert.
+**Übung**
 
-* gestrecktes bein: die Bewegung wird ausgeführt mit fast gestrecktem Bein, dadurch ist die Bewegung langsam, aber sehr sehr kraftvoll
-* aus der flamingostellung: das Bein wird angezogen, das Knie steht vor der Brust, Schienbein senkrecht. von hier erfolgt eine Hüftdrehung und anschließender kick; dies ist ein schneller Kick, zumal den Gegner erst sehr spät offenbar wird, ob ein gerader kick folgt oder ein gedrehter
-* aus der pipihundstellung: das Knie wird nach vorne gebracht, das Schienbein steht horizontal, aus dieser Stellung wird der Kick gebracht
-* mit Unterstützung der Schwerkraft: begonnen wird in der flamingostellung, der das Bein wird nach oben ausgestreckt und danach unten in das Ziel fallen gelassen. zumeist findet die Verwendung bei locis ist es leicht nach unten zu kicken); bei einem großen Höhenunterschied kann der größere Partner durchaus auch einen vernichtenden Kick nach unten zum Kopf machen
-* **questionmark kick**: dieser Kick ist genau genommen eine finte. du siehst das Bein hoch als würdest du zum Front gekicken bevor der aber einschlägst drehst du die Hüfte zum woanders Kick.
+Und vorab wieder der psychologische Trick: Auf beiden Seiten kannst du den Kick stark ausführen. Denn entweder ist dein dominantes Bein das Standbein, oder das dominante Bein ist das Kickbein. In beiden Fällen führt es zu einem starken Kick.
 
-**übungen**
+* Technikübung: Kampfstellung, 5 × Pipihund-Stellung, 5 × Pipihund-Stellung und Sidekick, zurück in Kampfstellung
+* Technikübung: Kampfstellung, Pipihund-Stellung, 5 × Pipihund-Stellung und Sidekick, in Kampfstellung
+* Sidekick gegen einen Gegenstand ausführen, zum Beispiel einen Boxsack
+* Sidekick gegen die Wand, natürlich langsam: Spüre, wie du bewusst die Ferse oder die Fußkante aufsetzt, übe Druck gegen die Wand aus.
+* Distanz-Konzentration: Kicke in unterschiedlichen Distanzen zur Pratze (oder allein gegen den Boxsack).
+    * 5 × genau in Kickdistanz
+    * 5 × zu nah, sodass du nach hinten ausweichen und kicken musst
+    * 5 × entfernt, der Partner läuft auf dich zu, du musst nach hinten ausweichen und kicken
+* außerhalb der Distanz:
+    * 5 × außerhalb der Distanz: von fern mit Stepschritt
+    * 5 × außerhalb der Distanz: von fern anspringen
+    * 5 × außerhalb der Distanz: von fern angleiten
+    * Führe einige dieser Übungen langsam aus.
+* Aus der Bodenlage: Lieg auf der linken Seite, 5 × Kicks rechts; dann Seitenwechsel.
+* Dehnen: Stell dich seitlich vor deinen Partner, hake dein rechtes vorderes Bein an seinem Nacken ein, halte dich mit deiner rechten Hand an deiner Diagonalen Hand fest [YYYYY], dreh deine Hüfte ein, sodass deine rechte Arschbacke Richtung Partner zeigt, bleib aufrecht und halte diese Position 30 Sekunden.
 
-* Kik aus den verschiedenen Ausgangsstellungen, langsame und kontrollierte Ausführung, auf das eindrehende Standbeins achten
-    * 10x flamingo
-    * 10x pipihund 
-* variante
-    * 3x gestrecktes bein
-    * 3x direkt zum ziel
-    * 3x nach unten
-    * beide beide
-* 10x Kik gegen die Bratze oder Boxsack. achte auf die Trefffläche 
-* 10x roundhouse(high)Kick an die Wand, langsam, tritt dabei mit dem Ballen zu das ist übrigens ein ulkiges Gefühl, und diese Übung ist extrem zu empfehlen
-* 6er-Kick = sechs kicks in folge: rechtes Bein hallo Mädel high, linkes Bein low middle high
+Viele dieser Übungen kannst du langsam und kontrolliert ausführen. Sie bieten sich daher auch zum Netflix-Training an, du kannst also dabei glotzen. Um die Schwierigkeit zu steigern, ergänze Gewichte an den Knöcheln oder ein Theraband.
 
-**low kIcks blocken**
+**Sidekick-Verteidigung**
 
-* nach hinten ausweichen 
-* Gegenkraft durch Beugung des angezielten Beines
-* wegdrehen vom Kik so dass der Kick auf den stabil Gluteus Maximus (dein Arsch abgeklappt
-* Schienbein Block( nur mit entsprechender Schutzausrüstung, andernfalls massive schmerzwirkung oder sogar schwere Verletzung)
+Frontkick und Sidekick sind beide gerade Kicks. Die Verteidigung ist daher identisch:
 
-**gebeugtes bein!**: wenn der Gegner ein Lowkick macht ist es ganz ganz wichtig, dass dein Bein gebeugt ist, wenn der Kick einschlägt. das sollte normalerweise kein Problem sein, weil wir immer mit gebeugten Beinen in der Kampfstellung dastehen. achte aber besonders darauf dass dein knie wirklich gebeugt ist. andernfalls kann es zu einer massiven Verletzung kommen . denn ein lowkick auf ein gestrecktes bein/knie, bedeutet, dass eventuell das Knie in seinem Halteapparat zerstört wird. (aussenbänder, innenbänder, Miniskus, such dir was aus. das kann alles kaputt gehen.) das heißt: **beuge dein Bein!**
+* seitlich ausweichen
+* nach außen fegen, du bewegst dich auf die Außenbahn des Gegners
+* nach innen fegen, du bewegst dich auf die Innenbahn des Gegners
+* seitlich ausweichen, Bein des Gegners fangen
+* Bein des Gegners fegen: vor dem Absetzen seines Fußes selbst mit einem sehr tiefen Lowkick die Bewegung weiterführen und den Gegner so zu Fall bringen
+* zurückspringen, um aus der Reichweite des Kicks zu gelangen, dann gleich wieder mit einem Gegenangriff nach vorne springen
 
-**sparring? schütze den unwissenden**: manchmal kommt es vor, dass im Sparring einer der Partner nicht mehr richtig stehen kann. infolgedessen ist sein bein gestreckt. er humpelt dann so ein bisschen rum. ich persönlich gehe in so einem Fall sofort dazwischen, und erkläre diese Runde für beendet. es bringt nichts, sich für eine dämliche sparringsrunde das Knie zu ruinieren und für ein Jahr stillgelegt zu sein.
+Der Unterschied zur Frontkick-Verteidigung liegt in den möglichen Folgetechniken. Der Körper des Gegners ist ja um 90 Grad versetzt. Wenn du nach außen ausweichst, hast du daher nur noch den Rücken als Angriffsziel, und der ist in den meisten Regelwerken zu Recht verboten. Auch ist der Bauch von außen schwerer erreichbar.
 
-**middle roundhouse kIcks blocken**
+**Übung**
 
-* nach hinten ausweichen 
-* nach hinten bauch zurückpendeln
-* weiterleiten des Kicks mit gegenseitigem Arm, gleichseitiger Abend verbleibt als passiver Block am Kopf
-* seitliches einlaufen auf die Innenbahn fangen des Kicks 
-* Schienbein Block( nur mit entsprechender Schutzausrüstung, andernfalls massive schmerzwirkung oder sogar schwere Verletzinf
+* [Angriff] – deine Reaktion
+* 5 × [Sidekick re] – Block, seitlich nach links (Außenbahn) raus, Jab, Punch
+* 5 × [Sidekick re] – Block, seitlich nach rechts (Innenbahn) raus, Punch, Jab
+* 5 × [Sidekick re] – Block, seitlich nach links (Außenbahn) raus, Lowkick UNTER Knöchelhöhe, fegen 45° nach vorne rechts aus Sicht des Gegners
+* 5 × [Sidekick re] – seitlich nach rechts (Innenbahn) raus, fangen mit links, Hüfte an Hüfte, große Außensichel
 
-**high roundhouse kIcks blocken**
+## Roundhouse-Kicks
 
-* nach hinten ausweichen 
+Roundhouse-Kicks oder Mawashi-Kicks sind Kicks, die in einer Kreisbewegung ausgeführt werden. Der ganze Körper steht auf einem Standbein, auf dem man sich dreht. Dadurch wird dieser Kick von der gesamten Körpermasse unterstützt. Roundhouse-Kicks sind also sehr starke Kicks.
+
+**Standbein eindrehen**
+
+Noch mal vorab: Dreh dein Standbein ein! Das ist wichtig für einen kraftvollen Kick, der trotzdem gesund für dein Knie ist. Das Knie ist ein Scharniergelenk. Jede Bewegung in eine andere Richtung als die biologisch vorgesehene fügt deinem Knie Schaden zu. Und da du dein Knie noch ein paar Jahre lang brauchst (die durchschnittliche Lebenserwartung liegt momentan bei 105 Jahren), pass entsprechend auf dein Knie auf.
+
+Während der Ausführung des Kicks wird das Standbein zum Teil bis auf 180 Grad eingedreht, sodass die Ferse zum Gegner zeigt.
+
+**Standfläche**
+
+Um eine schnelle und reibungslose Drehung zu erreichen, verringere deine Standfläche, indem du auf den Ballen gehst oder sogar nur das Großzehengrundgelenk verwendest.
+
+**Trefffläche und -höhe**
+
+Der Mawashi-Geri kann in verschiedenen Höhen ausgeführt werden. Je nach Ebene bieten sich andere Treffflächen an. Bei einem als gleich groß angenommenen Gegner sind folgende Ebenen üblich:
+
+**Lowkick:** Der Lowkick zielt auf den Oberschenkel des Gegners ab. Idealerweise wird der Muskelansatz des großen vorderen Oberschenkelmuskels angestrebt. Die Trefffläche ist das Schienbein. Das bedeutet, dass du mit etwas sehr Hartem (deinem Schienbeinknochen) auf etwas Weiches, Verletzliches (Muskelgewebe) triffst.
+
+Der Lowkick ist sehr schmerzhaft. Auf den Innenschenkel ausgeführt, ist er sogar extrem schmerzhaft.
+
+**Beugung und Gegenkraft:** Der Lowkick kann ein Knie auch zerstören. Wird der Lowkick auf ein gestrecktes Bein ausgeführt, kann das zu einer massiven Verletzung des Knies führen. Achte bei deinem Partner immer darauf, dass er ein gebeugtes Knie hat. Insbesondere beim **Pratzenhalten** muss das Knie hinter der Pratze gebeugt sein und Gegenkraft geben!
+
+**Middlekick:** Der Middlekick wird auf die kurzen Rippen des Partners ausgeführt. Rippen können leicht brechen, sei im Training also durchaus vorsichtig damit. Trefffläche ist in der Regel das Schienbein.
+
+**Highkick:** Der Highkick wird in der Regel zum Kopf ausgeführt. Man führt diesen Kick in der Regel mit dem Rist (bitte anspannen) oder mit dem angespannten Fußballen aus.
+
+**Fegekick:** Der Fegekick ist ein sehr tief ausgeführter Kick unterhalb des Knöchels. Trefffläche ist die weiche, angespannte Fußsohle. Das Bein des Partners wird im 45°-Winkel nach vorne außen weggefegt. Idealerweise führt man diese Bewegung aus, wenn das Bein einigermaßen entlastet ist, also kurz vor dem Aufsetzen oder beim Abheben des Beines. (Nicht auf das Bein draufholzen, das das komplette Gewicht trägt. Das funktioniert erstens nicht, und zweitens ist es verletzungsgefährlich.)
+
+Alle Rundkicks bzw. Mawashi-Geris sind komplexe Techniken. Du benötigst dafür eine ordentliche Portion Balance und Koordination.
+
+**Varianten:** Mawashi- bzw. Rundkicks haben unzählige Varianten. Hier findest du ganz grob die mir bekannten Varianten skizziert:
+
+* **gestrecktes Bein:** Die Bewegung wird mit fast gestrecktem Bein ausgeführt. Dadurch ist sie langsam, aber sehr, sehr kraftvoll.
+* **aus der Flamingostellung:** Das Bein wird angezogen, das Knie steht vor der Brust, das Schienbein senkrecht. Von hier erfolgen eine Hüftdrehung und anschließend der Kick. Das ist ein schneller Kick, zumal dem Gegner erst sehr spät offenbar wird, ob ein gerader oder ein gedrehter Kick folgt.
+* **aus der Pipihund-Stellung:** Das Knie wird nach vorne gebracht, das Schienbein steht horizontal. Aus dieser Stellung wird der Kick ausgeführt.
+* **mit Unterstützung der Schwerkraft:** Begonnen wird in der Flamingostellung, das Bein wird nach oben ausgestreckt und danach nach unten in das Ziel fallen gelassen. Zumeist findet das bei Lowkicks Verwendung (da ist es leicht, nach unten zu kicken). Bei einem großen Höhenunterschied kann der größere Partner durchaus auch einen vernichtenden Kick nach unten zum Kopf machen.
+* **Questionmark-Kick:** Dieser Kick ist genau genommen eine Finte. Du ziehst das Bein hoch, als würdest du einen Frontkick ausführen. Bevor er aber einschlägt, drehst du die Hüfte und kickst woandershin.
+
+**Übungen**
+
+* Kick aus den verschiedenen Ausgangsstellungen, langsame und kontrollierte Ausführung, auf das eindrehende Standbein achten:
+    * 10 × Flamingo
+    * 10 × Pipihund
+* Varianten:
+    * 3 × gestrecktes Bein
+    * 3 × direkt zum Ziel
+    * 3 × nach unten
+    * beide Beine
+* 10 × Kick gegen die Pratze oder den Boxsack. Achte auf die Trefffläche.
+* 10 × Roundhouse-(High-)Kick an die Wand, langsam, tritt dabei mit dem Ballen zu. Das ist übrigens ein ulkiges Gefühl, und diese Übung ist extrem zu empfehlen.
+* 6er-Kick = sechs Kicks in Folge: rechtes Bein low, middle, high, linkes Bein low, middle, high
+
+**Lowkicks blocken**
+
+* nach hinten ausweichen
+* Gegenkraft durch Beugung des anvisierten Beines
+* vom Kick wegdrehen, sodass der Kick am stabilen Gluteus maximus (deinem Arsch) abprallt
+* Schienbeinblock (nur mit entsprechender Schutzausrüstung, andernfalls massive Schmerzwirkung oder sogar schwere Verletzung)
+
+**Gebeugtes Bein!** Wenn der Gegner einen Lowkick macht, ist es ganz, ganz wichtig, dass dein Bein gebeugt ist, wenn der Kick einschlägt. Das sollte normalerweise kein Problem sein, weil wir in der Kampfstellung immer mit gebeugten Beinen dastehen. Achte aber besonders darauf, dass dein Knie wirklich gebeugt ist. Andernfalls kann es zu einer massiven Verletzung kommen. Denn ein Lowkick auf ein gestrecktes Bein bzw. Knie kann bedeuten, dass das Knie in seinem Halteapparat zerstört wird (Außenbänder, Innenbänder, Meniskus, such dir was aus, das kann alles kaputtgehen). Das heißt: **Beuge dein Bein!**
+
+**Sparring? Schütze den Unwissenden:** Manchmal kommt es vor, dass im Sparring einer der Partner nicht mehr richtig stehen kann. Infolgedessen ist sein Bein gestreckt. Er humpelt dann so ein bisschen herum. Ich persönlich gehe in so einem Fall sofort dazwischen und erkläre die Runde für beendet. Es bringt nichts, sich für eine dämliche Sparringsrunde das Knie zu ruinieren und für ein Jahr stillgelegt zu sein.
+
+**Middle-Roundhouse-Kicks blocken**
+
+* nach hinten ausweichen
+* mit dem Bauch nach hinten zurückpendeln
+* den Kick mit dem gegenseitigen Arm weiterleiten, der gleichseitige Arm verbleibt als passiver Block am Kopf
+* seitlich auf die Innenbahn einlaufen, den Kick fangen
+* Schienbeinblock (nur mit entsprechender Schutzausrüstung, andernfalls massive Schmerzwirkung oder sogar schwere Verletzung)
+
+**High-Roundhouse-Kicks blocken**
+
+* nach hinten ausweichen
 * nach hinten auspendeln
-* harten Block mit beidseitigem Unterarm 
-* weiterleiten des Kicks mit gegenseitigem Arm, gleichseitiger Abend verbleibt als passiver Block am Kopf
-* seitliches einlaufen auf die Innenbahn fangen des Kicks 
-* Schienbein Block( nur mit entsprechender Schutzausrüstung, andernfalls massive schmerzwirkung oder sogar schwere Verletzung
+* harter Block mit beiden Unterarmen
+* den Kick mit dem gegenseitigen Arm weiterleiten, der gleichseitige Arm verbleibt als passiver Block am Kopf
+* seitlich auf die Innenbahn einlaufen, den Kick fangen
+* Schienbeinblock (nur mit entsprechender Schutzausrüstung, andernfalls massive Schmerzwirkung oder sogar schwere Verletzung)
 
-**übung**
+**Übung**
 
-* [angriff] - reaktion
-* [lowkick] - schienbeinblock
-* [middlekick] - schienbeinblock
-* [highkick] - abblocken von oben mit gegenseitiger Hand, gleichseitige Hand verbleibt passiv am Kopf
-* [lowkick] - gegenkraft oberschenkel
-* [middlekick] - abblocken von oben mit gegenseitiger Hand, gleichseitige Hand verbleibt passiv am Kopf
-* [highkick] - weiterleiten, gleichseitige Hand verbleibt passiv am Kopf
+* [Angriff] – Reaktion
+* [Lowkick] – Schienbeinblock
+* [Middlekick] – Schienbeinblock
+* [Highkick] – von oben mit der gegenseitigen Hand abblocken, die gleichseitige Hand verbleibt passiv am Kopf
+* [Lowkick] – Gegenkraft Oberschenkel
+* [Middlekick] – von oben mit der gegenseitigen Hand abblocken, die gleichseitige Hand verbleibt passiv am Kopf
+* [Highkick] – weiterleiten, die gleichseitige Hand verbleibt passiv am Kopf
 
-## kneekicks
+## Kneekicks
 
-näfig sind für die nähere Distanz gedacht. gekickt wird dabei mit der dem harten Teil des Knies, sei es die Kniescheibe oder der untere Kopf des Oberschenkelknochens, den du auf der Innenseite ertasten kannst .
-besonders an Kniestößen ist, dass die Hände in der Regel mitarbeiten. der Partner oder Gegner wird in den Kick hineingezogen Punkt dadurch wird die treffkraft erhöht.
+Kneekicks sind für die nahe Distanz gedacht. Gekickt wird dabei mit dem harten Teil des Knies, sei es die Kniescheibe oder der untere Kopf des Oberschenkelknochens, den du auf der Innenseite ertasten kannst.
 
-auch hier gibt es natürlich verschiedene Varianten 
+Das Besondere an Kniestößen ist, dass die Hände in der Regel mitarbeiten. Der Partner oder Gegner wird in den Kick hineingezogen. Dadurch wird die Trefferkraft erhöht.
 
-**frontaler kneekick**: Kik mit dem Knie nach vorne. die SPD, dass die Hüfte vor dem Kik hinten ist und mit dem Kick nach vorne gebracht wird. Ziel ist der Bauch des Gegners oder der Muskelansatz des Oberschenkelmuskels am Knie; dieser Kick kann im Stand oder auch gesprungen ausgeführt werden
+Auch hier gibt es natürlich verschiedene Varianten:
 
-**mawashi kneekick**: dieser Kick wird in der Regel zum Bauch ausgeführt. wichtig ist hier natürlich die Drehung auf dem Standbein. hier ist es besonders wichtig, die Rumpfmuskulatur anzuspannen damit man den Gegner in seinen Kik hineinziehen kann. in der Regel hält eine Hand hinterm Nacken die andere am Trizeps des Partners
+**Frontaler Kneekick:** Kick mit dem Knie nach vorne. Wichtig ist, dass die Hüfte vor dem Kick hinten ist und mit dem Kick nach vorne gebracht wird. Ziel ist der Bauch des Gegners oder der Muskelansatz des Oberschenkelmuskels am Knie. Dieser Kick kann im Stand oder auch gesprungen ausgeführt werden.
 
-**übungen**:
+**Mawashi-Kneekick:** Dieser Kick wird in der Regel zum Bauch ausgeführt. Wichtig ist hier natürlich die Drehung auf dem Standbein. Hier ist es besonders wichtig, die Rumpfmuskulatur anzuspannen, damit man den Gegner in seinen Kick hineinziehen kann. In der Regel hält eine Hand den Nacken, die andere den Trizeps des Partners.
 
-die folgende Übungen mit dem geraden Kniestoß und danach mit dem Mawashi Kniestoß durchführen
+**Übungen**
 
-* 5x flamingostellung, mit zurückgezogener hüfte; dann 5x mit kick; dann 5x mit 3 Kicks (mür)
-* 5x kneekick zum bauch des partners, langsam und kontrolliert, ohne greifen
-* 5x partner greifen an nacken und oberarm, kniestoss
-* 5x in Abstand stehen, Griff erarbeiten, knieStoß
-* 3x kicks zum overschenkel des partners, dann angreiferwechsel
+Die folgenden Übungen zuerst mit dem geraden und danach mit dem Mawashi-Kniestoß durchführen:
 
-alle diese Übungen kannst du auch auf die Bratze ausführen. 
+* 5 × Flamingostellung mit zurückgezogener Hüfte; dann 5 × mit Kick; dann 5 × mit 3 Kicks (MÜR)
+* 5 × Kneekick zum Bauch des Partners, langsam und kontrolliert, ohne Greifen
+* 5 × Partner an Nacken und Oberarm greifen, Kniestoß
+* 5 × auf Abstand stehen, Griff erarbeiten, Kniestoß
+* 3 × Kicks zum Oberschenkel des Partners, dann Angreiferwechsel
 
-**ziel - aiming**
+Alle diese Übungen kannst du auch an der Pratze ausführen.
 
-diese Übung geht nur partnerweise. Partner sind oberkörperfrei, zumindest sollten Rippen und Bauch sichtbar sein. 
+**Ziel – Aiming**
 
-die Kicks nur andeuten bzw. ganz vorsichtig ausführen
+Diese Übung geht nur partnerweise. Die Partner sind oberkörperfrei, zumindest sollten Rippen und Bauch sichtbar sein.
 
-* leber, befindet sich unter dem rechten Rippenbogen 
-* Solarplexus 
-* kurze Rippen, das sind die kleinen Rippen links und rechts unten am Brustkorb die sich nicht mit dem sternum/brustbeinvereinen
+Die Kicks nur andeuten bzw. ganz vorsichtig ausführen:
+
+* Leber, befindet sich unter dem rechten Rippenbogen
+* Solarplexus
+* kurze Rippen, das sind die kleinen Rippen links und rechts unten am Brustkorb, die sich nicht mit dem Sternum (Brustbein) vereinen
 * Niere (Rücken, nur zur Selbstverteidigung)
 
-tipp: zeichnet diese Punkte farblich an mit einem Edding oder klebt ein farbiges Tape darauf. gibt euch jeweils Rückmeldung ob gut getroffen wurde oder nicht. 
+Tipp: Zeichnet diese Punkte farbig mit einem Edding an oder klebt ein farbiges Tape darauf. Gebt euch jeweils Rückmeldung, ob gut getroffen wurde oder nicht.
 
-Achtung: ihr schickt dir wirklich auf Organen und Druckpunkt herum herum, mach das vorsichtig und partnerschaftlich!
+Achtung: Ihr drückt hier wirklich auf Organen und Druckpunkten herum. Macht das vorsichtig und partnerschaftlich!
 
-**im kampf**: diese Technik wird übrigens wirkungsvoller, wenn sich der Gegner nicht darauf einstellen kann. greife den partner und **drehe** ihn. so verliert er seine stabilen Stand und ist abgelenkt. folglich wird deine Technik besser treffen 
+**Im Kampf:** Diese Technik wird übrigens wirkungsvoller, wenn sich der Gegner nicht darauf einstellen kann. Greif den Partner und **dreh** ihn. So verliert er seinen stabilen Stand und ist abgelenkt. Folglich wird deine Technik besser treffen.
 
-**kneekick verteidigen**
+**Kneekicks verteidigen**
 
-wie du dich gegen Genetik verteidigst hängt davon ab, wohin er platziert wurde. 
+Wie du dich gegen Kneekicks verteidigst, hängt davon ab, wohin sie platziert werden.
 
-* [angriff] - verteidigung
-* [kneekick auf Oberschenkel] - 
-    * zurückweichen 
-    * ausweichen 
-    * aus der Balance Ziehen des Partners 
-* [kneekick gegen Bauch] - 
-    * ausweichen durch Zurückziehen des Bauches 
-    * unterarmblock, der Block wird nicht auf dem Knie, sondern auf der Oberseite des Oberschenkels ausgeführt. da Kraft auf Kraft kommt ist diese Variante sehr anstrengend für das Knochengerüst 
-    * Unterarm Block und weiterleiten , durch das weiterleiten wird eine extreme Belastung des Knochengerüstes (dr unterarmknochen) vermieten
-    * Ellenbogen zum Oberschenkelmuskel (schmerzhaft und fies) 
-* [kneekick zum Kopf] - 
-    * passiv Block 
-    * Unterarm Block und weiterleiten 
-    * generell den Kopf oben halten und nicht im einflugsbereich des Knies 
-* [gesprungener kneekick] -
-    * zur seite ausweichen
-    * zurückbrechen
+* [Angriff] – Verteidigung
+* [Kneekick auf den Oberschenkel] –
+    * zurückweichen
+    * ausweichen
+    * den Partner aus der Balance ziehen
+* [Kneekick gegen den Bauch] –
+    * ausweichen durch Zurückziehen des Bauches
+    * Unterarmblock: Der Block wird nicht auf dem Knie, sondern auf der Oberseite des Oberschenkels ausgeführt. Da Kraft auf Kraft trifft, ist diese Variante sehr anstrengend für das Knochengerüst.
+    * Unterarmblock und Weiterleiten: Durch das Weiterleiten wird eine extreme Belastung des Knochengerüsts (der Unterarmknochen) vermieden.
+    * Ellenbogen zum Oberschenkelmuskel (schmerzhaft und fies)
+* [Kneekick zum Kopf] –
+    * passiver Block
+    * Unterarmblock und Weiterleiten
+    * generell den Kopf oben und nicht im Einflugbereich des Knies halten
+* [gesprungener Kneekick] –
+    * zur Seite ausweichen
+    * zurückweichen
 
-wenn jemand an dir einen dicken ausführt, wird er vermutlich in irgendeiner Weise an Dir ziehen. halte deinen Gegner im Blick schaue etwa zu seinem Schlüsselbein. wenn du nicht den Blick nach unten und warte auf den Kick, bleib oben und sorge dafür dass dein Kopf möglichst oben und sicher bleibt
+Wenn jemand an dir einen Kneekick ausführt, wird er vermutlich in irgendeiner Weise an dir ziehen. Halte deinen Gegner im Blick, schau etwa zu seinem Schlüsselbein. Nimm den Blick nicht nach unten und warte nicht auf den Kick. Bleib oben und sorge dafür, dass dein Kopf möglichst oben und sicher bleibt.
 
-**übung**
+**Übung**
 
-* [angriff] - reaktion
-* [greifen, kneekick] - bauch zurückziehen
-* [greifen, kneekick] - unterarm-block mit seitlichen weiterleiten
+* [Angriff] – Reaktion
+* [greifen, Kneekick] – Bauch zurückziehen
+* [greifen, Kneekick] – Unterarmblock mit seitlichem Weiterleiten
 
-## rückwärtige kicks
+## Rückwärtige Kicks
 
-rückwärtige Keks werden in der Regel nicht einfach so in den Raum geworfen. sie resultieren in der Regel aus einer vorgenommenen Bewegungsrichtung, die unter anderem auch folgende vorausgehende Handlungen durch Dich oder den Gegner zurückgehen:
+Rückwärtige Kicks werden in der Regel nicht einfach so in den Raum geworfen. Sie resultieren meist aus einer vorangegangenen Bewegung, die unter anderem auf folgende Handlungen durch dich oder den Gegner zurückgeht:
 
-* vorbereitete Bewegung: du hast eine Kombination speziell so aufgebaut, dass Sie in einem rückwärtigen Kick resultiert 
-* unvorbereitet, du landest irgendwie in einer seltsamen Position, und daraus versuchst du eine Technik zu machen 
-* Initiation durch Bewegung des Gegners: dein Gegner bewegt sich in einer Weise, dass ich ein rückwärtiger Kick anbietet
+* **vorbereitete Bewegung:** Du hast eine Kombination speziell so aufgebaut, dass sie in einem rückwärtigen Kick resultiert.
+* **unvorbereitet:** Du landest irgendwie in einer seltsamen Position und versuchst, daraus eine Technik zu machen.
+* **Initiation durch Bewegung des Gegners:** Dein Gegner bewegt sich so, dass sich ein rückwärtiger Kick anbietet.
 
-es gibt viele verschiedene Arten von rückwärtigen Kicks, hier die bekanntesten:
+Es gibt viele verschiedene Arten von rückwärtigen Kicks, hier die bekanntesten:
 
-* ushiro geri, traditionell: gerader Kick nach hinten. traditionell zeigt die Ferse nach oben
-* (spinning) back kick, ushiro geri: gerader Kick nach hinten, ein sideKick nach vorangehender drehung, trefffläche ist entsprechen die Fußkante oder ferse
-* back roundhouse kick, ushiro mawashi geri: runder bzw. gedrehter kick, trefffläche ist die gesamte fusssohle ( freundliche Variante) oder die ferse (vorsichtig, knockout-gefahr)
+* **Ushiro-Geri, traditionell:** gerader Kick nach hinten. Traditionell zeigt die Ferse nach oben.
+* **(Spinning) Backkick, Ushiro-Geri:** gerader Kick nach hinten, ein Sidekick nach vorangehender Drehung. Trefffläche ist entsprechend die Fußkante oder die Ferse.
+* **Back-Roundhouse-Kick, Ushiro-Mawashi-Geri:** runder bzw. gedrehter Kick. Trefffläche ist die gesamte Fußsohle (freundliche Variante) oder die Ferse (vorsichtig, K.-o.-Gefahr).
 
-Hinweis: für den background of Kick gibt es viele Varianten Punkt ausführen kannst du unter anderem:
+Hinweis: Für den Back-Roundhouse-Kick gibt es viele Varianten. Ausführen kannst du ihn unter anderem:
 
-* fast gestrecktes Bein
-* ein angezogen wie bei der traditionellen Zeit geht Vorbereitung, Sidekick neben das Ziel, explosives Beugen des Knies zur Durchführung des Kicks
+* mit fast gestrecktem Bein
+* mit angezogenem Bein wie bei der traditionellen Sidekick-Vorbereitung: Sidekick neben das Ziel, explosives Beugen des Knies zur Durchführung des Kicks
 
-**Blickrichtung**: bei rückwärtigen Klicks drehst du dich Punkt entsprechend schaut dein Kopf für einen Moment nicht zum Partner. halte diesen toten Winkel so gering wie möglich. das heißt drehe deinen Kopf frühzeitig wieder in Richtung des Partners. so hast du ihn rechtzeitig im Griff, um dein aiming anzupassen. 
+**Blickrichtung:** Bei rückwärtigen Kicks drehst du dich. Entsprechend schaut dein Kopf für einen Moment nicht zum Partner. Halte diesen toten Winkel so gering wie möglich. Das heißt: Dreh deinen Kopf frühzeitig wieder in Richtung des Partners. So hast du ihn rechtzeitig im Blick, um dein Aiming anzupassen.
 
-andersrum: wartest du zu lange mit dem Blickkontakt, kann es sein dass dein Gegner sich von dir unbemerkt an eine andere Stelle bewegt. und dann geht dein Kick ins Leere. 
+Andersherum: Wartest du zu lange mit dem Blickkontakt, kann es sein, dass sich dein Gegner unbemerkt an eine andere Stelle bewegt. Und dann geht dein Kick ins Leere.
 
-sicherlich hast du schon einmal Balletttänzer bei Pirouetten beobachtet. diese halten in publikumsrichtung so lange Blickkontakt wie es geht um dann ganz schnell zu drehen
+Sicherlich hast du schon einmal Balletttänzer bei Pirouetten beobachtet. Sie halten so lange wie möglich Blickkontakt in Publikumsrichtung, um sich dann ganz schnell zu drehen.
 
-**stand 1 - breiter stand**: bei allem bei Kicks hast du eine massive Drehung um 180 oder 360°. und diese kontrolliert ausführen zu können brauchst du einen breiten stand. setzt du deine Beine nebeneinander ab, wirst du herumeiern wie ein Lama Kreisel. daher sieht so, dass du mindestens einen schulterbreit
+**Stand 1 – breiter Stand:** Bei allen rückwärtigen Kicks hast du eine massive Drehung um 180 oder 360°. Um diese kontrolliert ausführen zu können, brauchst du einen breiten Stand. Setzt du deine Beine nebeneinander ab, wirst du herumeiern wie ein lahmer Kreisel. Sieh daher zu, dass du mindestens schulterbreit stehst.
 
-**stand 2 - "schienen-wechsel"**: ein stabiler Kick braucht ein stabilen kontrollierten Stand. da du ein massiven Richtungswechsel hast, empfehle ich dir, dass du mit der Drehung das kickende Bein 180-90 Grad zu Kick-Richtung stehen hast. ( in den meisten Fällen ist 135° ideal.)
+**Stand 2 – „Schienenwechsel“:** Ein stabiler Kick braucht einen stabilen, kontrollierten Stand. Da du einen massiven Richtungswechsel hast, empfehle ich dir, dass das kickende Bein mit der Drehung 90 bis 180 Grad zur Kickrichtung steht. (In den meisten Fällen sind 135° ideal.)
 
-stell dir vor , deine Füße stehen auf Schienen. setze dein vorderes Bein auf der Schiene ab, die sich auf dem der anderen Seite deine Standbeins befindet Punkt dies stellt gedanklich sicher, dass dein stand breit ist
+Stell dir vor, deine Füße stehen auf Schienen. Setze dein vorderes Bein auf der Schiene ab, die sich auf der anderen Seite deines Standbeins befindet. Das stellt gedanklich sicher, dass dein Stand breit ist.
 
-**blick-übung**
+**Blickübung**
 
-die Blickrichtung, die kontrollierte Blickrichtung kannst du wie folgt trainieren.
+Die kontrollierte Blickrichtung kannst du wie folgt trainieren:
 
-* stell dich in frontaler Kampfstellung hin
-* setze deinen vorderes Bein schräg auf deine Außenbahn, stelle dir dort eine zweite Schiene vor komme auf die  
-* jetzt steht dein hinteres Bein 135° zur kickrichtung
-* drehe deinen kompletten Oberkörper in Richtung zum gegner/spiegel, halte dabei die Deckung oben
-* entscheide wohin du kicken möchtest
-* führe den Kick aus
+* Stell dich in frontaler Kampfstellung hin.
+* Setze dein vorderes Bein schräg auf deine Außenbahn, stell dir dort eine zweite Schiene vor. komme auf die [YYYYY]
+* Jetzt steht dein hinteres Bein 135° zur Kickrichtung.
+* Drehe deinen kompletten Oberkörper in Richtung Gegner/Spiegel, halte dabei die Deckung oben.
+* Entscheide, wohin du kicken möchtest.
+* Führe den Kick aus.
 
-vor einer Spiegelwand lässt sich dies am einfachsten trainieren. ja, du wirst rumgewackeln, ja dass sie zwischendurch kacke aus, das ist alles ein Prozess. aus jedem Fehler wirst du lernen . mit jeder Kick-ausführung wirst du besser
+Vor einer Spiegelwand lässt sich das am einfachsten trainieren. Ja, du wirst herumwackeln, ja, das sieht zwischendurch kacke aus. Das ist alles ein Prozess. Aus jedem Fehler wirst du lernen. Mit jeder Kickausführung wirst du besser.
 
-**nach dem kick ist vor dem kick**
+**Nach dem Kick ist vor dem Kick**
 
-der Kick selbst ist nur die halbe Miete wahrscheinlich wird der Kik kein Knockout sein. das heißt der Kampf geht danach weiter Punkt umso wichtiger ist es, dass du in ein stabilen Stand zurück findest. daher folgende Tipps
+Der Kick selbst ist nur die halbe Miete. Wahrscheinlich wird der Kick kein Knockout sein. Das heißt, der Kampf geht danach weiter. Umso wichtiger ist es, dass du in einen stabilen Stand zurückfindest. Daher folgende Tipps:
 
-* dir dein Bein schnell zurück 
-* Klappe dein Bein ein. damit sicherst du deinen Schwerpunkt über deiner Standfläche. 
-* setze dein Bein kontrolliert dort ab, wo du möchtest ( und nicht da, wo es gerade hinfällt)
+* Zieh dein Bein schnell zurück.
+* Klappe dein Bein ein. Damit sicherst du deinen Schwerpunkt über deiner Standfläche.
+* Setze dein Bein kontrolliert dort ab, wo du möchtest (und nicht da, wo es gerade hinfällt).
 
-**übung**
+**Übung**
 
-* 5x ks, dann blickrichtung in kickrichtung drehen (ohne kick); blickrichtungsübung mit Kik 
-* 5x backkick
-* 5x back roundhouse kick
-* 5x frontkick+ backkick
-* 5x siddekick + backkick
-* 5x jab, punch, hook führhand, back roundhouse kick dominantes bein
-* [offensiver partner, läuft nach vorne] - back rozndhouse kick zur schläfe, der Gegner läuft ja quasi in den back roundhousr kick hinein
+* 5 × Kampfstellung, dann Blickrichtung in Kickrichtung drehen (ohne Kick); Blickrichtungsübung mit Kick
+* 5 × Backkick
+* 5 × Back-Roundhouse-Kick
+* 5 × Frontkick + Backkick
+* 5 × Sidekick + Backkick
+* 5 × Jab, Punch, Hook Führhand, Back-Roundhouse-Kick dominantes Bein
+* [offensiver Partner, läuft nach vorne] – Back-Roundhouse-Kick zur Schläfe, der Gegner läuft ja quasi in den Back-Roundhouse-Kick hinein
 
-## weitere kicks
+## Weitere Kicks
 
-**axe kick nach aussen**
+**Axekick nach außen**
 
-Bein wird fast gestreckt auf der Innenseite nach oben gezogen dann nach aussen hin fallen gelassen; Ziel
+Das Bein wird fast gestreckt auf der Innenseite nach oben gezogen und dann nach außen hin fallen gelassen. Ziel:
 
-* Brechen des schlüsselbeins
-* deckung des gegners nach unten bringen, um eine Folgetechnik zu kopf zu ermöglichen
+* Brechen des Schlüsselbeins
+* die Deckung des Gegners nach unten bringen, um eine Folgetechnik zum Kopf zu ermöglichen
 
-**typische kombi**: jab, punch, axekick (dom), hook führhand, hook führhand mit ausweichen 90° zur führhandrichtung, abschliessender middlekick (dom)
+**Typische Kombi:** Jab, Punch, Axekick (dom.), Hook Führhand, Hook Führhand mit Ausweichen 90° zur Führhandrichtung, abschließender Middlekick (dom.)
 
-**axekick nach innen**
+**Axekick nach innen**
 
-der axekick kann auch von aus nach innen durchgeführt werden
+Der Axekick kann auch von außen nach innen durchgeführt werden.
 
-**typische kombi**: jab, punch, axekick (dom), hook (dom), hook (dom) mit ausweichen 90° zur dom-richtung, abschliessender middlekick (führfuss)
+**Typische Kombi:** Jab, Punch, Axekick (dom.), Hook (dom.), Hook (dom.) mit Ausweichen 90° zur dominanten Richtung, abschließender Middlekick (Führfuß)
 
-**crescent Kick nach innen** 
+**Crescent-Kick nach innen**
 
-eine mit der Fußsohle ausgeführte Ohrfeige, das Bein bewegt sich ähnlich wie beim axeklick von außen nach innen. das Knie kann beim Hochziehen etwas angezogen sein so dass man bei der Ausführung der Ohrfeige den Kick verstärken kann durch "ausschlagen"  des unterschenkels
+Eine mit der Fußsohle ausgeführte Ohrfeige. Das Bein bewegt sich ähnlich wie beim Axekick von außen nach innen. Das Knie kann beim Hochziehen etwas angezogen sein, sodass man den Kick bei der Ausführung der Ohrfeige durch „Ausschlagen“ des Unterschenkels verstärken kann.
 
-**crescent kick nach aussen**
+**Crescent-Kick nach außen**
 
-kann auch von innen nach außen ausgeführt werden, dann ist die Trefffläche der angespannte Fußrist,  Ziele können sein:
+Er kann auch von innen nach außen ausgeführt werden. Dann ist die Trefffläche der angespannte Fußrist. Ziele können sein:
 
 * untere Kante des Kiefers
-* nach unten schlagen der Deckung zur Ermöglichung einer folgetechnik, z.B Hook
+* Deckung nach unten schlagen, um eine Folgetechnik zu ermöglichen, z. B. einen Hook
 
-**rear Jumping Back Kick** 
+**Rear Jumping Backkick**
 
-wie der Spinning backkick aber es wird gesprungen
+Wie der Spinning Backkick, aber es wird gesprungen.
 
-**reverse roundhouse kick**
+**Reverse Roundhouse-Kick**
 
-das Knie wird nach oben gezogen und der Unterschenkel von innen nach außen geklappt. (der Roundhouse Kick wird komplett auf der Außenbahn ausgeführt, der Reverse Kick bewegt sich auf der Innenbahn, bisschen ungewohnt) ziel:
+Das Knie wird nach oben gezogen und der Unterschenkel von innen nach außen geklappt. (Der Roundhouse-Kick wird komplett auf der Außenbahn ausgeführt, der Reverse Kick bewegt sich auf der Innenbahn, das ist ein bisschen ungewohnt.) Ziele:
 
-* kurze rippen, trefffläche: Schienbein Fußrist
-* solar plexus, treffliche Schienbein Fußrist
-* kopf, trefffläche fussrist
+* kurze Rippen, Trefffläche: Schienbein, Fußrist
+* Solarplexus, Trefffläche: Schienbein, Fußrist
+* Kopf, Trefffläche: Fußrist
 
-Tipp: der Kick mit dem fußriss zum Kopf kannst Du wesentlich verstärken indem du den Fußrist aktiv anspannst und somit als harten Fuß zum Kind bringst
+Tipp: Den Kick mit dem Fußrist zum Kopf kannst du wesentlich verstärken, indem du den Fußrist aktiv anspannst und ihn so als harten Fuß ins Ziel bringst.
 
-sicherlich gibt es hier noch tausend Varianten von Kicks. hier oben findest du die geläufigsten und das soll erstmal genug sein.
+Sicherlich gibt es noch tausend weitere Varianten von Kicks. Hier oben findest du die geläufigsten, und das soll erst mal genug sein.
 
-**übung**
+**Übung**
 
-* 5x knee hochziehen, reverse kick (mür)
-* 5x 
-
-
-
+* 5 × Knie hochziehen, Reverse Kick (MÜR)
+* 5 × …

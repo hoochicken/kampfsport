@@ -1,47 +1,50 @@
 # Disziplin und Nachhaltigkeit
 
-wenn du dieses Buch liest, so willst du Veränderungen in deinem Leben es gibt grundsätzlich zwei Möglichkeiten, diese Veränderung in dein Leben einzufügen 
+Wenn du dieses Buch liest, willst du Veränderungen in deinem Leben. Es gibt grundsätzlich zwei Möglichkeiten, diese Veränderungen in dein Leben einzufügen.
 
-## abrupt oder allmählich
+## Abrupt oder allmählich
 
-**abrupt** 
+**Abrupt**
 
-eine abrupte Veränderung machen manche Leute wenn Sie ein einschneidendes Ereignis hatten Punkt oft ist ein Unfall eine Diagnose oder eine andere gravierende Bedrohungssituation im Hintergrund mit der abrupten Änderung werden diverse festen des normalen Lebens plötzlich verändert. es wird an vielen Dingen Änderungen durchgeführt oder eine massive Änderung durchgeführt. 
+Eine abrupte Veränderung machen manche Leute, wenn sie ein einschneidendes Ereignis hatten. Oft steht ein Unfall, eine Diagnose oder eine andere gravierende Bedrohungssituation im Hintergrund. Mit der abrupten Änderung werden diverse Facetten des normalen Lebens plötzlich verändert. Es werden an vielen Dingen Änderungen vorgenommen oder eine massive Änderung durchgeführt.
 
-durch die Bedrohungssituation bzw die große Motivation hat ist es ja möglich diese Veränderung beizubehalten abrupt und perfekt in ihrem Leben einzugleichen.
+Durch die Bedrohungssituation bzw. die große Motivation ist es möglich, diese Veränderung abrupt und perfekt in das eigene Leben einzugliedern und beizubehalten.
 
-**allmählich** 
+**Allmählich**
 
-manche Personen schleichen Veränderungen eher in ihr Leben ein Punkt es werden kleine Dinge geändert, die sie sich leicht merken können und leicht beugen können. eine kleine anfängliche Änderung wird um eine weitere ergänzt und so hat man nach einem Jahr eine massive Veränderung und eine Verbesserung eines wie auch immer gearteten Abschnitt seiner Lebensführung.
+Manche Personen schleichen Veränderungen eher in ihr Leben ein. Sie ändern kleine Dinge, die sie sich leicht merken und leicht umsetzen können. Eine kleine anfängliche Änderung wird um eine weitere ergänzt, und so hat man nach einem Jahr eine massive Veränderung und Verbesserung eines wie auch immer gearteten Bereichs seiner Lebensführung.
 
-**der richtige weg**
+**Der richtige Weg**
 
-der richtige Weg ist der zu dir passt. und wenn man von Disziplin oder Nachhaltigkeit spricht, bedeutet das nicht, dass du das bis zum Ende deines Lebens beibehalten wirst oder musst Maßnahmen die du triffst, passen in der Regel immer zu deiner momentanen Situation. wenn du also ganz fleißig trainierst und jeden Tag auf der Matte steht verändern dann plötzlich ein Pflegefall in der Familie sei nicht traurig, dass etwas nicht mehr klappt. Punkt es ist ein Rätsel, eine kleine Knobelei, die du lösen möchtest habe Spaß dabei habe Spaß an den Gedankengängen, die nicht funktionieren, und finde die Gedankengänge die für die neue Situation funktionieren
+Der richtige Weg ist der, der zu dir passt. Und wenn man von Disziplin oder Nachhaltigkeit spricht, bedeutet das nicht, dass du das bis zum Ende deines Lebens beibehalten wirst oder musst. Maßnahmen, die du triffst, passen in der Regel immer zu deiner momentanen Situation.
 
-## motivation
+Wenn du also ganz fleißig trainierst und jeden Tag auf der Matte stehst und dann plötzlich ein Pflegefall in der Familie alles verändert: Sei nicht traurig, dass etwas nicht mehr klappt. Es ist ein Rätsel, eine kleine Knobelei, die du lösen möchtest. Hab Spaß dabei. Hab Spaß an den Gedankengängen, die nicht funktionieren, und finde die Gedankengänge, die für die neue Situation funktionieren.
 
-grundsätzlich entscheidet man zwischen intrinsischer und extrinsischer Motivation. 
+## Motivation
 
-dies lässt sich gerade am Beispiel "Disziplin" besonders gut zeigen Punkt intrinsisch ist: du selbst bist mit deiner Leistung zufrieden. extrinsisch: es gibt eine Belohnung, die dich antreibt
+Grundsätzlich unterscheidet man zwischen intrinsischer und extrinsischer Motivation.
 
-lass uns dies an folgendem Beispiel anschauen
+Das lässt sich gerade am Beispiel „Disziplin“ besonders gut zeigen:
 
-dein **wunsch** ist es, schnellere Beinarbeit zu haben. also du hast dir folgendes **ziel** gesteckt: du hast dir vorgenommen, jeden Tag um 6:00 Uhr aufzustehen  von 6.00-6:30 Uhr seilzuspringen und Bewegungsformen trainieren. 
+* **Intrinsisch:** Du selbst bist mit deiner Leistung zufrieden.
+* **Extrinsisch:** Es gibt eine Belohnung, die dich antreibt.
 
-**intrinsisch**: jedes mal wenn du es z.B schaffst früh aufzustehen, weil du dir das vorgenommen hast und 20 Minuten zu trainieren, freust du dich darüber. dass du das auf die Reihe kriegst. du bust so geil!, und das fühlst du mit jedem Morgen
+Lass uns das an folgendem Beispiel anschauen:
 
-**extrinsisch**: jedes mal, wenn du trainierst, kriegst du einen Punkt, den notierst du dir auf einer Liste sobald die Liste 10 Punkte hat, darfst du eine Tafel Schokolade essen. 
+Dein **Wunsch** ist es, schnellere Beinarbeit zu haben. Also hast du dir folgendes **Ziel** gesteckt: Du hast dir vorgenommen, jeden Tag um 6:00 Uhr aufzustehen, von 6:00 bis 6:30 Uhr Seil zu springen und Bewegungsformen zu trainieren.
 
-(statt einer Punkteliste kannst du auch für jede Trainingseinheit eine Büroklammer an eine andere Heften, so dass du mit der Zeit eine Kette erhältst. ist die Kette 50 cm lang, dann gehst du in den Europapark
+**Intrinsisch:** Jedes Mal, wenn du es schaffst, früh aufzustehen und 20 Minuten zu trainieren, weil du dir das vorgenommen hast, freust du dich darüber, dass du das auf die Reihe kriegst. Du bist so geil! Und das fühlst du an jedem Morgen.
 
-**Exkurs in die Arbeitswelt**: bezügluch arbeit spielt intrinsische und extrinsische Motivation eine riesige Rolle. ein extrinsisch motivierter mensch arbeitet, und z.B Geld zu verdienen . und zwar nur das Geld deswegen. der Job wird in langfristig trotzdem unzufrieden machen. 
+**Extrinsisch:** Jedes Mal, wenn du trainierst, bekommst du einen Punkt, den du dir auf einer Liste notierst. Sobald die Liste 10 Punkte hat, darfst du eine Tafel Schokolade essen.
 
-ein intrinsisch motivierzer mensch macht eune arbeit, die ihm Spaß macht und sie erfüllt. intrinsisch motivierte Menschen haben generell ein großes Interesse an dem was sie tun, bilden sich selbstständig weiter und sind zum Teil die besessen von dem was sie tun Punkt in der Regel werden intensiv motivierte Menschen auch gut in dem was sie tun denn sie bleiben lange am Ball, bauen Erfahrung auf und machen sich Gedanken über Optimierung
+(Statt einer Punkteliste kannst du auch für jede Trainingseinheit eine Büroklammer an die vorige heften, sodass du mit der Zeit eine Kette erhältst. Ist die Kette 50 cm lang, gehst du in den Europapark.)
 
-natürlich gibt es hier auch ein Übergang. angenommen der intrinsisch motivierte Mensch wird so schlecht bezahlt, dass er sich nicht wertgeschätzt fühlt, so wird auch ihm die Motivation verloren gehen . fehlende Wertschätzung führt zu de-Motivation
+**Exkurs in die Arbeitswelt:** Bei der Arbeit spielen intrinsische und extrinsische Motivation eine riesige Rolle. Ein extrinsisch motivierter Mensch arbeitet z. B., um Geld zu verdienen, und zwar nur wegen des Geldes. Der Job wird ihn langfristig trotzdem unzufrieden machen.
+
+Ein intrinsisch motivierter Mensch macht eine Arbeit, die ihm Spaß macht und ihn erfüllt. Intrinsisch motivierte Menschen haben generell ein großes Interesse an dem, was sie tun, bilden sich selbstständig weiter und sind zum Teil geradezu besessen von dem, was sie tun. In der Regel werden intrinsisch motivierte Menschen auch gut in dem, was sie tun, denn sie bleiben lange am Ball, bauen Erfahrung auf und machen sich Gedanken über Optimierung.
+
+Natürlich gibt es hier auch Übergänge. Angenommen, der intrinsisch motivierte Mensch wird so schlecht bezahlt, dass er sich nicht wertgeschätzt fühlt, dann wird auch ihm die Motivation verloren gehen. Fehlende Wertschätzung führt zu Demotivation.
 
 ## Dein Plan
 
-jetzt ist es an der Zeit, dass du dir Gedanken machst, ob und wenn was du verändern möchtest. oder möchtest früh aufstehen. oder du möchtest immer pünktlich zum Training kommen, weil du sonst immer 15 Minuten zu spät aufstehst.
-
-
+Jetzt ist es an der Zeit, dass du dir Gedanken machst, ob und wenn ja, was du verändern möchtest. Vielleicht möchtest du früh aufstehen. Oder du möchtest immer pünktlich zum Training kommen, weil du sonst immer 15 Minuten zu spät dran bist.

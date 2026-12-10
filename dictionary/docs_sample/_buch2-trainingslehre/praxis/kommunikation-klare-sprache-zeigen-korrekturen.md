@@ -1,312 +1,320 @@
-# Kommunikation, Fehlerkorrektur und Flow 
+# Kommunikation, Fehlerkorrektur und Flow
 
-wenn Du jemand anderen etwas beibringen willst, so musst du mir irgendwie vermitteln, was er machen soll. und dies funktioniert über Kommunikation Punkt das heißt über den Austausch von Informationen. diese Informationen können 
+Wenn du jemand anderem etwas beibringen willst, musst du ihm irgendwie vermitteln, was er machen soll. Das funktioniert über Kommunikation, also über den Austausch von Informationen. Diese Informationen können sein:
 
-* visuell sein, wenn du etwas zeigst 
-* auditiv sein wenn du dabei sprichst
-* haptisch wenn der Trainee dabei berührt wird
+* **visuell**, wenn du etwas zeigst
+* **auditiv**, wenn du dabei sprichst
+* **haptisch**, wenn der Trainee dabei berührt wird
 
-um möglichst fehlerfreie Kommunikation zu gewährleisten heißt das auch, dass du das Ergebnis des Trainings nachher überprüfst und Korrekturen und Lob anbringst. auch diese können dann visuell oder auditorisch oder haptisch erfolgen. das Vorzeichen der Übungen und die Korrekturen sollten dabei den trainingsflow begünstigen Punkt trainingsflow?
+Möglichst fehlerfreie Kommunikation zu gewährleisten, heißt auch, dass du das Ergebnis des Trainings nachher überprüfst und Korrekturen und Lob anbringst. Auch diese können visuell, auditiv oder haptisch erfolgen. Das Vorzeigen der Übungen und die Korrekturen sollten dabei den Trainingsflow begünstigen. Trainingsflow?
 
-## trainingsflow
+## Trainingsflow
 
-ein trainingsflow stellt sich ein, wenn die Paare schnell und effizient miteinander trainieren können . das Aufstehen geht schnell, die paar paar-interne Fehlerkorrektur und Rückmeldung ist schnell und effizient. 
+Ein Trainingsflow stellt sich ein, wenn die Paare schnell und effizient miteinander trainieren können. Das Aufstehen geht schnell, die paarinterne Fehlerkorrektur und Rückmeldung ist schnell und effizient.
 
-ist die Basis für ein Training mit viel viel Spaß. dadurch sind die Trainees motiviert Punkt und dein Training ist optimal und effektiv.
+Er ist die Basis für ein Training mit viel, viel Spaß. Dadurch sind die Trainees motiviert, und dein Training ist optimal und effektiv.
 
-die Techniken werden verstanden, anhand zahlreiche Wiederholungen weiter geübt und verfestigt.
+Die Techniken werden verstanden und anhand zahlreicher Wiederholungen weiter geübt und verfestigt.
 
-damit sich der trainingsflow einstellt, benötigen die Trainees Zeit. und dem gegenüber stehen Erklärungen und Korrekturen.
+Damit sich der Trainingsflow einstellt, benötigen die Trainees Zeit. Und dem gegenüber stehen Erklärungen und Korrekturen.
 
-beachte, dass das zeigen neue Übungen und unzählige Varianten sowie korrektur den trainingsflow negativ beeinflussen können beeinflussen. 
+Beachte, dass das Zeigen neuer Übungen und unzähliger Varianten sowie Korrekturen den Trainingsflow negativ beeinflussen können.
 
-seid ihr dieser Tatsache bewusst und werde ab wann das zeigen einer neuen Technik und eine Korrektur angemessen
+Sei dir dieser Tatsache bewusst und wäge ab, wann das Zeigen einer neuen Technik und eine Korrektur angemessen sind.
 
-## zeigen: visuell
+## Zeigen: visuell
 
-die Grundlage des Erlernens einer neuen Technik, ist die visuelle Aufnahme derselben. in der Regel führt der Trainer die Technik vor der Gruppe aus. diese blosse visuelle Ausführung, mit unterstützt von Kommentaren des Trainers in denen er details hinweist
+Die Grundlage für das Erlernen einer neuen Technik ist ihre visuelle Aufnahme. In der Regel führt der Trainer die Technik vor der Gruppe aus. Diese bloße visuelle Ausführung wird unterstützt von Kommentaren des Trainers, in denen er auf Details hinweist.
 
-dieses zeigen kann in dreierlei weise ausgeführt werden
+Dieses Zeigen kann auf dreierlei Weise erfolgen:
 
 * korrekt
-* korrekt mit ganz bewusster übertreibung wichtiger details
-* fehlerhaft, mit bewusstem und pbertriebenem aufzeigen üblicher fehler
+* korrekt mit ganz bewusster Übertreibung wichtiger Details
+* fehlerhaft, mit bewusstem und übertriebenem Aufzeigen üblicher Fehler
 
-zeige eine Technik **immer auf einer Seite**. so können sich die Trainees leichter die Abfolge links und rechts merken. zeigst du eine Technik mal links und mal rechts, wird es für jeden schwer diese Abfolge zu folgen. weil das Gehirn ständig umrechnen muss.
+Zeige eine Technik **immer auf einer Seite**. So können sich die Trainees die Abfolge links und rechts leichter merken. Zeigst du eine Technik mal links und mal rechts, wird es für jeden schwer, der Abfolge zu folgen, weil das Gehirn ständig umrechnen muss.
 
-richte die Gruppe so aus, dass sie die Technik optimal sehen können. also drehst du dich mit deinem Partner entsprechend oder lässt die Gruppe auf eine Seite laufen.
+Richte die Gruppe so aus, dass sie die Technik optimal sehen kann. Dreh dich also mit deinem Partner entsprechend oder lass die Gruppe auf eine Seite gehen.
 
-**karrikative fehlerübertreibung** kann durchaus sinnvoll sein. es bedeutet eine Technik bewusst fehlerhaft zu zeigen Punkt einen Fehler ganz bewusst herauszustellen. das kann z.B sein ein verdrehtes Handgelenk oder die falsche Stellung des Ellenbogens oder ein Stand mit durchgedrückten Knien. und dann verdeutlicht man dieses Fehlers welche Folgeprobleme daraus entstehen. anschließend zeigt man natürlich die richtige Variante und erklärt welche Probleme genau diese Variante löst 
+**Karikierende Fehlerübertreibung** kann durchaus sinnvoll sein. Das bedeutet, eine Technik bewusst fehlerhaft zu zeigen und einen Fehler ganz bewusst herauszustellen. Das kann z. B. ein verdrehtes Handgelenk sein, die falsche Stellung des Ellenbogens oder ein Stand mit durchgedrückten Knien. Dann verdeutlicht man an diesem Fehler, welche Folgeprobleme daraus entstehen. Anschließend zeigt man natürlich die richtige Variante und erklärt, welche Probleme genau diese Variante löst.
 
-diese karitative viele Übertreibung ist vergleichbar mit dem Anschauen eines Videos Punkt auf auch auf Videos sieht man Fehler und kann daraus lernen natürlich kann der Trainee auch daraus lernen wenn du ihn direkt diese Fehler und zwar noch in Übertreibung zeigst, was ist das grandios es sieht genau in Zeitlupe welchen Fehler er macht Punkt und er sieht dann auch und bekommt die Erklärung wie man diesen Fehler beheben kann das ist toll.
+Diese karikierende Übertreibung ist vergleichbar mit dem Anschauen eines Videos. Auch auf Videos sieht man Fehler und kann daraus lernen. Natürlich kann der Trainee auch daraus lernen, wenn du ihm diese Fehler direkt zeigst, und zwar übertrieben. Das ist grandios: Er sieht genau in Zeitlupe, welchen Fehler er macht. Und er bekommt dann auch die Erklärung, wie man diesen Fehler beheben kann. Das ist toll.
 
-Es gibt die allgemeine Meinung, dass man Techniken niemals fehlerhaft zeigen soll. ich bin definitiv anderer Meinung. es ist so wichtig, dass man Trainees auch eine typische fehlerhafte Ausführung zeigt und genau darauf hinweist. die Trainee sind ja nicht dumm . die sind intelligent und wollen was lernen: und da gehört Verarbeitung von typischen Fehlern dazu!
+Es gibt die allgemeine Meinung, dass man Techniken niemals fehlerhaft zeigen soll. Ich bin definitiv anderer Meinung. Es ist so wichtig, dass man Trainees auch eine typische fehlerhafte Ausführung zeigt und genau darauf hinweist. Die Trainees sind ja nicht dumm. Sie sind intelligent und wollen etwas lernen. Und dazu gehört die Verarbeitung typischer Fehler!
 
-**einschränkung: Im kindertraining** würde ich mir überlegen . ob ich den Fehler direkt zeige . denn ich könnte mir vorstellen , das Kinder dies anders im Kopf verarbeiten.
+**Einschränkung: Im Kindertraining** würde ich mir überlegen, ob ich den Fehler direkt zeige. Denn ich könnte mir vorstellen, dass Kinder das im Kopf anders verarbeiten.
 
-**in der individualkorrektur** ist die übertriebene Fehlerkarikatur sogar extrem nützlich. denn hier kann man den Fehler. es ist **wie eine Videoaufnahme**. dadurch mit dem Training über deutlich, welchen Fehler er macht und auch wie er ihn dann beheben kann <= denn nach dem Aufzeigen des Fehlers des Trainings erfolgt natürlich das korrekte zeigen, wenn dies notwendig ist
+**In der Individualkorrektur** ist die übertriebene Fehlerkarikatur sogar extrem nützlich. Denn hier kann man den Fehler des Trainees nachstellen. Es ist **wie eine Videoaufnahme**. Dadurch wird dem Trainee überdeutlich, welchen Fehler er macht und wie er ihn beheben kann. ⇐ Denn nach dem Aufzeigen des Fehlers erfolgt natürlich das korrekte Zeigen, wenn das notwendig ist.
 
-das korrekte zeigen einer Technik ist selbstverständlich. die allgemeine Körpersprache des Trainers wahrgenommen. das bedeutet: 
+Das korrekte Zeigen einer Technik ist selbstverständlich. Dabei wird auch die allgemeine Körpersprache des Trainers wahrgenommen. Das bedeutet:
 
-wenn du als Trainer vollkommen verkrampft und ängstlich da stehst, wird sich dies übertragen auch sie werden verkrampft da stehen. wenn du mit gefallener Deckung und unaufmerksam da stehst, werden auf deine Trainings faul und unaufmerksam. gerade beim zeigen sollte dir über alles bewusst sein, dass du vorbeugen bist. deine Fehler werden zu den Fehlern deiner Trainings werden. achte daher besonders darauf, dass auch Du diszipliniert deine Kampfstellung und deine  Aufmerksamkeit im griff hast. dies bedeutet en detail
+Wenn du als Trainer vollkommen verkrampft und ängstlich dastehst, wird sich das übertragen. Auch die Trainees werden verkrampft dastehen. Wenn du mit gefallener Deckung und unaufmerksam dastehst, werden auch deine Trainees faul und unaufmerksam. Gerade beim Zeigen sollte dir über alles bewusst sein, dass du Vorbild bist. Deine Fehler werden zu den Fehlern deiner Trainees. Achte daher besonders darauf, dass auch du deine Kampfstellung und deine Aufmerksamkeit diszipliniert im Griff hast. Das bedeutet im Detail:
 
-* sei aufmerksam, Blickrichtung zum Gegner 
-* saubere Kampfstellung 
-* Deckung oben 
-* geschlossen dastehen
+* Sei aufmerksam, Blickrichtung zum Gegner.
+* Saubere Kampfstellung
+* Deckung oben
+* Geschlossen dastehen
 
-ein kleiner Satz, den du auch gerne sagen kannst ist folgender 
+Ein kleiner Satz, den du auch gerne sagen kannst, ist folgender:
 
-"passt mal auf. wenn ich das langsam zeige, dann kann ich die Technik wirklich korrekt machen. bei der schnellen Ausführung passieren mir auch Fehler und Ungereimtheiten. haltet euch an das, was ich langsam vorzeige, denn da seht ihr alle Details ganz genau"
+> „Passt mal auf: Wenn ich das langsam zeige, kann ich die Technik wirklich korrekt machen. Bei der schnellen Ausführung passieren mir auch Fehler und Ungereimtheiten. Haltet euch an das, was ich langsam vorzeige, denn da seht ihr alle Details ganz genau.“
 
-Perfektion: keiner ist perfekt. auch du musst das nicht sein, auch wenn du ein höheren Gürtel um hast. gehe mit dieser Tatsache verantwortungsbewusst um . sei deinen Schülern ein gutes Vorbild an Selbsteinschätzung und Selbstwahrnehmung
+**Perfektion:** Keiner ist perfekt. Auch du musst das nicht sein, auch wenn du einen höheren Gürtel umhast. Geh mit dieser Tatsache verantwortungsbewusst um. Sei deinen Schülern ein gutes Vorbild an Selbsteinschätzung und Selbstwahrnehmung.
 
-sei sicher in der Unsicherheit!
+Sei sicher in der Unsicherheit!
 
 ## Zeigen: verbal
 
-Sprache unterstützt das visuelle zeigen. mit Worten kann man auf wichtige Aspekte bei der Ausführung einer Technik hinweisen. für eine klare Sprache sind folgende Aspekte sehr wichtig
+Sprache unterstützt das visuelle Zeigen. Mit Worten kann man auf wichtige Aspekte bei der Ausführung einer Technik hinweisen. Für eine klare Sprache sind folgende Aspekte sehr wichtig:
 
-* konkret die Seite wenn also z.B "die rechte Hand", "der linke Fuß"
-* vermeide Allgemeinheiten wie "hier und da und jetzt da und dann so"
-* fasse jede technikabfolge einem mega kurzen Satz zusammen. z.B. kann das Einsteigen in den schulterhebel am Boden am rechten Arm des Gegners wie folgt formuliert werden
-    * "Schulter hoch, Hand zum Gesicht, Schritt an Schulter, armstreckhebel"
-    * "rechts, links, Schritt, Zug"
-    * diese Mini Zusammenfassungen bleiben im Kopf des Trainees bestehen und Sie können Sie während  der Ausübung der Technik vor sich her sagen und gleich und so beachten Sie gleichzeitig die vier wichtigsten Details gezeigten Technik
+* Benenne die Seite konkret, also z. B. „die rechte Hand“, „der linke Fuß“.
+* Vermeide Allgemeinheiten wie „hier und da und jetzt da und dann so“.
+* Fasse jede Technikabfolge in einem megakurzen Satz zusammen. Z. B. kann das Einsteigen in den Schulterhebel am Boden am rechten Arm des Gegners wie folgt formuliert werden:
+    * „Schulter hoch, Hand zum Gesicht, Schritt an Schulter, Armstreckhebel“
+    * „Rechts, links, Schritt, Zug“
+    * Diese Mini-Zusammenfassungen bleiben im Kopf des Trainees hängen, und er kann sie während der Ausübung der Technik vor sich hin sagen. So beachtet er gleichzeitig die vier wichtigsten Details der gezeigten Technik.
 
-## zuversicht und Sicherheit
+## Zuversicht und Sicherheit
 
-bei visuellen zeigen und der verbalen Erklärung ist es wichtig, dass du Sicherheit ausstrahlst. die Sicherheit bezieht sich dabei auf die Ausführung der Technik. dies ist wichtig, damit die trainee's dich und die Technik ernst nehmen. vielleicht wird er das manchmal schwer fallen, weil das eine schwere Technik ist weil du klein bist und der Partner an dem du das zeigst groß, weil du einfach einen schlechten Tag hast. was willst du dann machen, wenn du so unsicher bist? 
+Beim visuellen Zeigen und bei der verbalen Erklärung ist es wichtig, dass du Sicherheit ausstrahlst. Die Sicherheit bezieht sich dabei auf die Ausführung der Technik. Das ist wichtig, damit die Trainees dich und die Technik ernst nehmen. Vielleicht wird dir das manchmal schwerfallen: weil es eine schwere Technik ist, weil du klein bist und der Partner, an dem du sie zeigst, groß, oder weil du einfach einen schlechten Tag hast. Was willst du dann machen, wenn du so unsicher bist?
 
-lässt du diese Unsicherheit auf die Gruppe durchscheinen, werden trainies selbst unsicher. hier ist ein einfacher Weg, wie du Sicherheit ausstrahlst sei sicher in der Unsicherheit. was ich zunächst einmal komisch anhört ist unglaublich wichtig sowohl für das Training und mehr noch für dein alltägliches Leben. es ist gar nicht möglich in allem sicher zu sein. überall gibt es Fallstricke, man kann sich in irgendwas irren, denn man ist einfach menschlich Punkt und dies darfst du genau auf so formulieren. z.B helfen dir folgende Fragen 
+Lässt du diese Unsicherheit vor der Gruppe durchscheinen, werden die Trainees selbst unsicher. Hier ist ein einfacher Weg, wie du Sicherheit ausstrahlst: Sei sicher in der Unsicherheit. Was sich zunächst einmal komisch anhört, ist unglaublich wichtig, sowohl für das Training und mehr noch für dein alltägliches Leben. Es ist gar nicht möglich, in allem sicher zu sein. Überall gibt es Fallstricke, man kann sich in irgendetwas irren, denn man ist einfach menschlich. Und das darfst du genau so formulieren. Z. B. helfen dir folgende Formulierungen:
 
-**schwer auszuführende technik**: "diese Technik ist schwer auszuführen. zumindest mir fällt sie manchmal schwer, besonders wenn der Gegner größer ist als ich. aber ich weiß, dass einige von euch diese Technik sehr gut werden ausführen können und auch ihren Spaß daran haben werden deshalb viel Spaß und fangt an"
+**Schwer auszuführende Technik:** „Diese Technik ist schwer auszuführen. Zumindest mir fällt sie manchmal schwer, besonders wenn der Gegner größer ist als ich. Aber ich weiß, dass einige von euch diese Technik sehr gut ausführen können und auch ihren Spaß daran haben werden. Deshalb viel Spaß, und fangt an!“
 
-**frage, auf die du keine sntwort weisst**: "du hast eine gute Frage gestellt. die hat mich auch schon öfter beschäftigt, ich mache mir darüber Gedanken, sprich mich bitte darauf an"
+**Frage, auf die du keine Antwort weißt:** „Du hast eine gute Frage gestellt. Die hat mich auch schon öfter beschäftigt. Ich mache mir darüber Gedanken, sprich mich bitte noch mal darauf an.“
 
-**Sachverhalte die jeder selbst überdenken muss**: "bei Selbstverteidigung bin ich mir immer etwas unsicher, was ich zeigen soll. Hintergrund ist dass mir die juristische Sachlage Sorgen bereitet. ich kann euch nur empfehlen: macht euch darüber im Vorfeld Gedanken. denn hier muss jeder seine eigene Entscheidung treffen"
+**Sachverhalte, die jeder selbst überdenken muss:** „Bei Selbstverteidigung bin ich mir immer etwas unsicher, was ich zeigen soll. Hintergrund ist, dass mir die juristische Sachlage Sorgen bereitet. Ich kann euch nur empfehlen: Macht euch darüber im Vorfeld Gedanken. Denn hier muss jeder seine eigene Entscheidung treffen.“
 
-du siehst unsicher zu sein ist ganz einfach und auch die Unsicherheit zu formulieren. du bist ein Mensch und kein Idiot. unterstützt deine Schüler damit auch vor falscher Sicherheit . gerade in Selbstverteidigung solange, kann falsche Sicherheit sehr gefährlich sein
+Du siehst: Unsicher zu sein ist ganz einfach, und die Unsicherheit zu formulieren auch. Du bist ein Mensch und kein Idiot. Du schützt deine Schüler damit auch vor falscher Sicherheit. Gerade in der Selbstverteidigung kann falsche Sicherheit sehr gefährlich sein.
 
-führe zuversichtlich und selbstbewusst, labere nicht so weit weg, bleibe fokussiert
+Führe zuversichtlich und selbstbewusst, schweife nicht ab, bleib fokussiert.
 
-## technik-varianten vs. fokus
+## Technik-Varianten vs. Fokus
 
-gerade als Trainer steht man unter einem gewissen Druck. man denkt, dass die trainies von einem erwarten, dass man alles perfekt kann und perfekt zeigen kann Punkt das führt dann dazu, dass man sein Wissen besonders gerne verbreiten mag Punkt und das wiederum führt dazu, dass man viele viele Dinge erzählt. das kann manchmal sinnvoll sein. oft ist es aber auch so dass man die Trainings damit verwirrt und von der eigentlichen Technik ablenkt. 
+Gerade als Trainer steht man unter einem gewissen Druck. Man denkt, dass die Trainees von einem erwarten, dass man alles perfekt kann und perfekt zeigen kann. Das führt dann dazu, dass man sein Wissen besonders gerne verbreiten mag. Und das wiederum führt dazu, dass man viele, viele Dinge erzählt. Das kann manchmal sinnvoll sein. Oft ist es aber auch so, dass man die Trainees damit verwirrt und von der eigentlichen Technik ablenkt.
 
-Beispiel: du zeigst deinen Schulterwurf, erklärst die Funktionsweise, dass der hüftwurf etwa so ähnlich ist dass die keine Verteidigungstechniken sind, das Verteidigung darin besteht dass man versucht dabei zu deeskalieren und dass man erst dann in den Angriff übergeht das ist nicht zu verwechseln mit einer wettkampfvariante da verwendet man aber keine Waffen. 
+**Beispiel:** Du zeigst deinen Schulterwurf, erklärst die Funktionsweise, dass der Hüftwurf so ähnlich ist, dass das keine Verteidigungstechniken sind, dass Verteidigung darin besteht, dass man versucht zu deeskalieren, und dass man erst dann in den Angriff übergeht, das ist nicht zu verwechseln mit einer Wettkampfvariante, da verwendet man aber keine Waffen …
 
-dieses gelaber kann dann über mehrere Minuten gehen, du verhaspelst  Dich immer mehr kommst von hundertsten ins Tausendste. das kann **mal** okay sein . halte aber ansonsten dein Fokus konzentriert . damit hältst du den Fokus deiner traineys konzentriert . und dann können sie gut arbeiten
+Dieses Gelaber kann dann über mehrere Minuten gehen, du verhaspelst dich immer mehr und kommst vom Hundertsten ins Tausendste. Das kann **mal** okay sein. Halte ansonsten aber deinen Fokus konzentriert. Damit hältst du auch den Fokus deiner Trainees konzentriert. Und dann können sie gut arbeiten.
 
-dein Training ist dadurch zielgerichtet . der Fokus deiner Gruppe ist zielgerichtet Punkt dann hast du ein effektives Training
+Dein Training ist dadurch zielgerichtet. Der Fokus deiner Gruppe ist zielgerichtet. Dann hast du ein effektives Training.
 
-## zeigen: haptisch
+## Zeigen: haptisch
 
-haptisch meint, indem du den Trainee direkt anfasst den Trainee direkt anfasst, sei es am Arm oder am Rücken, so dass ihr körperlich in irgendeiner Weise miteinander interagiert.
+Haptisch meint, dass du den Trainee direkt anfasst, sei es am Arm oder am Rücken, sodass ihr körperlich in irgendeiner Weise miteinander interagiert.
 
-**Übung an Trainee zeigen**
+**Übung am Trainee zeigen**
 
-bei der individualkorrektur ist es oft sinnvoll, die Übung direkt an dem Trainee zu zeigen. du fürs 
+Bei der Individualkorrektur ist es oft sinnvoll, die Übung direkt am Trainee zu zeigen. du fürs [YYYYY]
 
-beispiel 1: du führst ein Hüftwurf an ihm so aus wie er es macht, und weißt auf den Fehler hin . dann spürt der Trainee genau diesen Fehler. anschließend zeigst Du es richtig Punkt so kann der Trainee direkt spüren welche Auswirkung die Technik haben sollte. die versetzen in die Lage, darauf zuzutrainieren
+**Beispiel 1:** Du führst einen Hüftwurf an ihm so aus, wie er es macht, und weist auf den Fehler hin. Dann spürt der Trainee genau diesen Fehler. Anschließend zeigst du es richtig. So kann der Trainee direkt spüren, welche Auswirkung die Technik haben sollte. Das versetzt ihn in die Lage, darauf hinzutrainieren.
 
-beispiel 2: du schlägst  eine Führhand zum Gesicht, genauer zur Nase, Haltepunkt ist 5 cm hinter der Nasenwurzel. so führe den schlag  wirklich dorthin, wo sie sein soll, so dass der Kopf des Trainings verdreht wird und er in Rückenlage Gerät Punkt mach das natürlich ganz ganz langsam. dann spürt der Trainee direkt welche Trefferfläche den Schaden anrichtet und wieder Schlag oder der Kick den anderen manipulieren soll. 
+**Beispiel 2:** Du schlägst eine Führhand zum Gesicht, genauer zur Nase. Der Zielpunkt liegt 5 cm hinter der Nasenwurzel. Führe den Schlag wirklich dorthin, wo er sein soll, sodass der Kopf des Trainees verdreht wird und er in Rücklage gerät. Mach das natürlich ganz, ganz langsam. Dann spürt der Trainee direkt, welche Trefferfläche den Schaden anrichtet und wie der Schlag oder der Kick den anderen manipulieren soll.
 
 **Übung durch den Trainee an sich zeigen lassen**
 
-der Training kann diese Übung auch an dir als Trainer ausführen. dabei kannst du direkt 
+Der Trainee kann die Übung auch an dir als Trainer ausführen. Dabei kannst du:
 
-* direkt seine Stellung, seine Ausführung korrigieren. 
-* kannst eine gegentechnik ausführen, die er verhindert muss und ihm zeigen wie 
-* du kannst ihn in die Bewegung aktiv hineinführen insbesondere bei hautnahen Techniken bietet sich diese Vorgehensweise an, also im Bodenkampf oder wurfkampf. 
+* direkt seine Stellung und seine Ausführung korrigieren,
+* eine Gegentechnik ausführen, die er verhindern muss, und ihm zeigen, wie,
+* ihn aktiv in die Bewegung hineinführen. Insbesondere bei hautnahen Techniken bietet sich diese Vorgehensweise an, also im Bodenkampf oder Wurfkampf.
 
-**Beispiel**: bei einem Wurf ist im Trainee die zu werfende Richtung noch nicht bewusst. du sagst: " f0hke jetzt diese bewegung mit, ich führe dich." du springst selber zu diesem gedacht Punkt hin und nimmst seinen Körper mit . dadurch lernt sein Körper passiv diese Bewegung und kann sie danach aktiv ausführen
+**Beispiel:** Bei einem Wurf ist dem Trainee die Wurfrichtung noch nicht bewusst. Du sagst: „Fühl jetzt diese Bewegung mit, ich führe dich.“ Du springst selbst zu diesem gedachten Punkt hin und nimmst seinen Körper mit. Dadurch lernt sein Körper diese Bewegung passiv und kann sie danach aktiv ausführen.
 
 ## Korrekturen
 
-korrektur ist eine fehlerberichtigung, ein aufmerksam-machen der Trainees auf eine suboptimale Ausführung der Technik
+Korrektur ist eine Fehlerberichtigung, ein Aufmerksammachen der Trainees auf eine suboptimale Ausführung der Technik.
 
-Korrekturen kannst du in der Gruppe durchführen oder auch individuell. du kannst eine Korrektur direkt bei Auftreten eines Fehlers durchführen, oder zeitlich versetzt im Nachgang.
+Korrekturen kannst du in der Gruppe oder auch individuell durchführen. Du kannst eine Korrektur direkt beim Auftreten eines Fehlers durchführen oder zeitlich versetzt im Nachgang.
 
-**wenn gefährlich => sofort korrigieren**
+**Wenn gefährlich ⇒ sofort korrigieren**
 
-sollte eine gefährliche Situation im Training aufkommen, greife sofort ein. du kannst damit Leib und Leben eines anderen retten. und schwere Verletzungen von dem abhalten. 
+Sollte im Training eine gefährliche Situation aufkommen, greif sofort ein. Du kannst damit Leib und Leben eines anderen retten und schwere Verletzungen von ihm abhalten.
 
-dies betrifft die Ausführung einer Technik innerhalb eines Paares, eine Situation bei einer Spiel in der Gruppe, das fehlerhafte und gefährliche zeigen einer Übung durch den Trainer. warte nicht. wenn du wartest.
+Das betrifft die Ausführung einer Technik innerhalb eines Paares, eine Situation bei einem Spiel in der Gruppe oder das fehlerhafte und gefährliche Zeigen einer Übung durch den Trainer. Warte nicht. wenn du wartest. [YYYYY]
 
-andersrum: stell dir mal vor du wartest ab, und es passiert tatsächlich etwas ganz Schlimmes. jemand landet im Rollstuhl. überlege ob du damit leben möchtest.
+Andersherum: Stell dir mal vor, du wartest ab, und es passiert tatsächlich etwas ganz Schlimmes. Jemand landet im Rollstuhl. Überlege, ob du damit leben möchtest.
 
-besteht kein Notstand, sondern es geht nur um die Schönheit der Technik, kann die Korrektur auch im Nachgang erfolgen Punkt das heißt nach Vollendung der Technik oder später in der gruppenkorrektur oder sogar am Ende des Trainings oder im Nachhinein wir WhatsApp. 
+Besteht kein Notstand, sondern geht es nur um die Schönheit der Technik, kann die Korrektur auch im Nachgang erfolgen, das heißt nach Vollendung der Technik, später in der Gruppenkorrektur oder sogar am Ende des Trainings oder im Nachhinein per WhatsApp.
 
-beachte: je größer der zeitliche Abstand ist, desto schwerer ist es diese Korrektur umzusetzen. je näher die Korrektur zeitlich erfolgt, dass du einfacher wird der Trainee diese auch setzen können. 
+Beachte: Je größer der zeitliche Abstand ist, desto schwerer ist es, die Korrektur umzusetzen. Je zeitnäher die Korrektur erfolgt, desto einfacher wird der Trainee sie auch umsetzen können.
 
-**fokussierung der einzelnen korrektur**
+**Fokussierung der einzelnen Korrektur**
 
-um eine Korrektur umsetzen zu können, das heißt eine Technik ohne einen bestimmten Fehler ausführen zu können, braucht es Fokus. diese reichst du durch die zeitliche Nähe und durch  Kürze Korrektur. daher empfehle ich dir dringend, nur eine einzige Korrektur anzubringen, ein kleines Detail, was diese Technik anbelangt. 
+Um eine Korrektur umsetzen zu können, das heißt, eine Technik ohne einen bestimmten Fehler ausführen zu können, braucht es Fokus. Diesen erreichst du durch die zeitliche Nähe und die Kürze der Korrektur. Daher empfehle ich dir dringend, nur eine einzige Korrektur anzubringen, ein kleines Detail, was diese Technik anbelangt.
 
-gerade Anfänger machen oft so viele Fehler, dass einem die Auswahl was man gerade korrigieren sollte, schwer fällt. mäßige dich trotzdem . sei mit der mäßige dich trotzdem . sei mit der Grundform zufrieden. das heißt: wenn der Training den Fußball setzt die falsche Trefferfläche hat instabil da steht ständig die Deckung fallen lässt und falsch atmet, so korrigiere das, was ihn am weitesten bringt. denn: auf der anderen Seite hast du ein Mensch, von dem du nicht weißt, wie geil oder wie beschissen sein Tag war. gehe stets liebevoll mit dem anderen um, gib ihm Wertschätzung und Zeit.
+Gerade Anfänger machen oft so viele Fehler, dass einem die Auswahl, was man gerade korrigieren sollte, schwerfällt. Mäßige dich trotzdem. Sei mit der Grundform zufrieden. Das heißt: Wenn der Trainee den Fuß falsch setzt, die falsche Trefferfläche hat, instabil dasteht, ständig die Deckung fallen lässt und falsch atmet, korrigiere das, was ihn am weitesten bringt. Denn auf der anderen Seite hast du einen Menschen, von dem du nicht weißt, wie geil oder wie beschissen sein Tag war. Geh stets liebevoll mit dem anderen um, gib ihm Wertschätzung und Zeit.
 
-hier zwei verdeutlichen die Beispiele
+Hier zwei verdeutlichende Beispiele:
 
-korrektur a la so nicht: oh Mann das habe ich dir doch jetzt schon zehnmal gesagt du musst den rechten Fuß nach vorne setzen wegen der Gewichtsverteilung und dann schau mal hier lang hier etwas beherzt dazu, dann kannst du mehr Druck aufüben das ganze passiert übrigens ohne Kraft aber wenn man natürlich die Hüfte nicht so gut eindreht dann kann das nichts werden weil du so leicht ist musst du auf deine Hüfte achten schau hier jetzt hast du wieder den Schritt vergessen behalte dabei den Gegner im Auge wenn du immer rumguckst verfliegt dein Fokus ... NEIN, schon wieder alles falsch
+**Korrektur à la „So nicht“:** „Oh Mann, das habe ich dir doch jetzt schon zehnmal gesagt, du musst den rechten Fuß nach vorne setzen wegen der Gewichtsverteilung, und dann schau mal hier lang, hier etwas beherzt dazu, dann kannst du mehr Druck ausüben, das Ganze passiert übrigens ohne Kraft, aber wenn man natürlich die Hüfte nicht so gut eindreht, dann kann das nichts werden, weil du so leicht bist, musst du auf deine Hüfte achten, schau hier, jetzt hast du wieder den Schritt vergessen, behalte dabei den Gegner im Auge, wenn du immer rumguckst, verfliegt dein Fokus … NEIN, schon wieder alles falsch!“
 
-motivierende Korrektur, genau so (oder so ähnlich): das sieht schon super aus. setze den linken Fuß nach vorne während des Schlages . genau gleichzeitig. ja genauso. dann hast du viel mehr Kraft. super gemacht. genauso weiter
+**Motivierende Korrektur, genau so (oder so ähnlich):** „Das sieht schon super aus. Setze den linken Fuß während des Schlages nach vorne. Genau gleichzeitig. Ja, genau so. Dann hast du viel mehr Kraft. Super gemacht. Genau so weiter.“
 
-wenn ihr ganz genau aufgepasst habt, dann ist das ein **Shit-Sandwich**. das heißt: ein Lob dann die Korrektur, dann wieder Lob.
+Wenn ihr ganz genau aufgepasst habt: Das ist ein **Shit-Sandwich**. Das heißt: erst ein Lob, dann die Korrektur, dann wieder Lob.
 
-alle Korrektur so ausnehmen wichtig ist, was diese Aufzählung noch mal das wichtigste für dich zusammen:
+Weil Korrektur so ausnehmend wichtig ist, fasst diese Aufzählung noch mal das Wichtigste für dich zusammen:
 
-* gefährliche Situation sofort korrigieren 
-* Focus das Trainings nutzen, daher zeitnah 
-* nur eine Korrektur 
-* immer motivierend
+* Gefährliche Situationen sofort korrigieren.
+* Den Fokus des Trainees nutzen, daher zeitnah.
+* Nur eine Korrektur.
+* Immer motivierend.
 
-Motivation und Wertschätzung sind dein Werkzeug und den Trainee zu Spaß zu verhelfen und ihn zu Leistungen anzuspornen.
+Motivation und Wertschätzung sind dein Werkzeug, um dem Trainee zu Spaß zu verhelfen und ihn zu Leistungen anzuspornen.
 
-**fokussierung deiner korrektur während dr trainingseinheit**
+**Fokussierung deiner Korrektur während der Trainingseinheit**
 
-was für die einzelne Korrektur gilt, gilt auch für die globale Korrektur innerhalb einer Trainingseinheit hin zu einem Trainee . 
+Was für die einzelne Korrektur gilt, gilt auch für die globale Korrektur eines Trainees innerhalb einer Trainingseinheit.
 
-wenn du einen Trainee hast, der Anfänger ist , so wird er sehr viele Fehler machen. beschränke Dich auf ein bis zwei Fehler während des gesamten der gesamten Trainingseinheit. das heißt: korrigiere Anspannung des Handgelenks (damit er sich nicht verletzt) und den Stand .
+Wenn du einen Trainee hast, der Anfänger ist, wird er sehr viele Fehler machen. Beschränke dich auf ein bis zwei Fehler während der gesamten Trainingseinheit. Das heißt: Korrigiere die Anspannung des Handgelenks (damit er sich nicht verletzt) und den Stand.
 
-gerne kannst Du das dem Jamie auch genauso sagen: fokussiere dich heute auf deinen stand =>  stehe bisschen mit den Knien gebeugt . damit weiß der Trainee genau, worauf er achten muss in diesem Training
+Gerne kannst du das dem Trainee auch genau so sagen: „Konzentriere dich heute auf deinen Stand ⇒ steh mit leicht gebeugten Knien.“ Damit weiß der Trainee genau, worauf er in diesem Training achten muss.
 
-mach nicht so viele Baustellen auf: korrigiere nicht den Stand die Handhaltung das fallen die Kopfhaltung die Hüftbewegung die Rotation der Hüfte die Rotation des Körpers die Idee des kampfdreiecks und das Prinzip des Hara. das ist einfach zu viel.
+Mach nicht so viele Baustellen auf: Korrigiere nicht den Stand, die Handhaltung, das Fallen, die Kopfhaltung, die Hüftbewegung, die Rotation der Hüfte, die Rotation des Körpers, die Idee des Kampfdreiecks und das Prinzip des Hara. Das ist einfach zu viel.
 
-**gleichnis: bällebad**: zu trainieren ist es, wie 100 Bälle zu fangen. am Anfang fängt man einen Ball Punkt über diesen einen Ball freut man sich, man ist Anfänger und kennt vielleicht auch nur den einen Ball Punkt als Trainer ist es deine Aufgabe zu sagen du da da ist ein grüner Ball. kannst du den bitte auch fangen Punkt und der Training wird empfangen. natürlich weißt du dass der 100 Bälle sind wenn du den Trainee aber sagst dass du ein gelber grüner moosgrüner lila blass blauer blauer Violetta lilafarbener und ultravioletta Ball ist, die alle ganz ganz wichtig sind, so wird er den Fokus verlieren und wahrscheinlich keinen einzigen Ball mehr fangen. stell dir mal vor, wie das ist, wenn dir jedes mal jemand sagt dass du den braunen Ball nicht gefangen hast oder den besenball oder das zitronengelbe Bällchen vergessen hast. das ist jedes Mal ein kleiner Vorwurf, dass er etwas vergessen hat, was er eigentlich gar nicht vergessen konnte, was weil er es noch gar nicht wusste. das führt zu einer extrem frustrierenden Situation. ein ständiges: Nein zu hören, weil man 98 Bälle nicht gefallen hat lass ihn wie ein Kind lernen: super du hast den weißen Ball gefangen da ist ein grüner Ball jetzt hast du den Grünen Ball gefangen achte jetzt auf den weißen und den Grünen Ball. seid ihr bewusst: du bist der Trainer und du kennst alle 100 Bälle und du kennst alle Farben und Größen dieser 100 Bälle Punkt und deshalb kannst du auch sofort sehen, welchen Ball der Training als nächstes fangen sollte damit er besser wird ich weiß das ist hart: in deinem Kopf ist eine Technik, die zu 100% funktioniert wenn man 100% der Anweisungen befolgt. diese 100% Anweisung sind aber die 100 Bälle. du wirst dich der Training kann sich nur von Ball zu Ball fortbewegen. aber da du ein guter Trainer bist weiß ich, dass du das schaffen wirst
+**Gleichnis: Bällebad.** Trainieren ist wie 100 Bälle zu fangen. Am Anfang fängt man einen Ball. Über diesen einen Ball freut man sich, man ist Anfänger und kennt vielleicht auch nur den einen Ball. Als Trainer ist es deine Aufgabe zu sagen: „Du, da ist ein grüner Ball. Kannst du den bitte auch fangen?“ Und der Trainee wird ihn fangen.
 
-du darfst während des Trainings auch mal entspannen. atme tief aus Punkt betrachte dir die Fehler des Trainings und nimm sie für die nächste Trainingseinheit mit Punkt vielleicht kannst du eine kleine Vorübung dazu machen die genau darauf abgestimmt ist. du musst nicht alles jetzt und gleich korrigieren. das Leben ist lang und du hast viel Zeit
+Natürlich weißt du, dass es 100 Bälle sind. Wenn du dem Trainee aber sagst, dass da ein gelber, grüner, moosgrüner, lila, blassblauer, blauer, violetter, lilafarbener und ultravioletter Ball ist, die alle ganz, ganz wichtig sind, wird er den Fokus verlieren und wahrscheinlich keinen einzigen Ball mehr fangen. Stell dir mal vor, wie das ist, wenn dir jedes Mal jemand sagt, dass du den braunen Ball nicht gefangen hast oder den Besenball oder das zitronengelbe Bällchen vergessen hast. Das ist jedes Mal ein kleiner Vorwurf, dass er etwas vergessen hat, was er eigentlich gar nicht vergessen konnte, weil er es noch gar nicht wusste. Das führt zu einer extrem frustrierenden Situation: ein ständiges Nein zu hören, weil man 98 Bälle nicht gefangen hat.
 
-**auf das trainingslevel abgestimmt**
+Lass ihn wie ein Kind lernen: „Super, du hast den weißen Ball gefangen. Da ist ein grüner Ball. Jetzt hast du den grünen Ball gefangen. Achte jetzt auf den weißen und den grünen Ball.“
 
-Anfänger machen viele Fehler. das fängt schon beim stand an Punkt allein über die Fußstellung kann man ein zwei monatiges Trainingsseminar geben. nun erhält sich die Frage: was korrigierst du wie zuerst und in welchem Maße. 
+Sei dir bewusst: Du bist der Trainer, du kennst alle 100 Bälle und alle Farben und Größen dieser 100 Bälle. Und deshalb kannst du auch sofort sehen, welchen Ball der Trainee als Nächstes fangen sollte, damit er besser wird. Ich weiß, das ist hart: In deinem Kopf ist eine Technik, die zu 100 % funktioniert, wenn man 100 % der Anweisungen befolgt. Diese 100 % Anweisungen sind aber die 100 Bälle. Der Trainee kann sich nur von Ball zu Ball fortbewegen. Aber da du ein guter Trainer bist, weiß ich, dass du das schaffen wirst.
 
-gehen wir mal kurz von der Korrektur weg und betrachten die Trainingssituation. der Training ist doch unerfahren, und hat den Sport vielleicht angefangen und weiß noch gar nicht richtig, ob der passt er ist vollkommen verloren unter Tausenden von Ratschlägen. lobe ihn dafür. dadurch kann der Trainee an einem Detail arbeiten oder an einer Grundlage arbeiten, ohne dass er überfordert wird. er freut sich dann wenn er darin Fortschritte macht. 
+Du darfst während des Trainings auch mal entspannen. Atme tief aus. Betrachte die Fehler des Trainees und nimm sie für die nächste Trainingseinheit mit. Vielleicht kannst du eine kleine Vorübung machen, die genau darauf abgestimmt ist. Du musst nicht alles jetzt und gleich korrigieren. Das Leben ist lang, und du hast viel Zeit.
 
-es gibt einen Fallstrick bei Anfängern. du als Trainer siehst so viele Fehler, dass du geneigt bist alles zu korrigieren. unterscheide, welches Bedürfnis du als Trainer hast (100%ige Korrektur auf die feinform, und welches Bedürfnis der Trainee hat: sicher sein Fortschritten freuen. beides wirst du nicht miteinander zusammenbringen
+**Auf das Trainingslevel abgestimmt**
 
-was passiert, wenn ein trainer einen Anfänger auf die 100-prozentige feinform trimmen möchtest: der Anfänger wird überladen mit Korrektur. der Fuß wird korrigiert die Trefferfläche wird korrigiert die Haltung des Armes die Körperhaltung, die Gewichtsverteilung . 
+Anfänger machen viele Fehler. Das fängt schon beim Stand an. Allein über die Fußstellung kann man ein zweimonatiges Trainingsseminar geben. Nun stellt sich die Frage: Was korrigierst du wie, zuerst und in welchem Maße?
 
-der Trainer korrigiert die Gewichtsverteilung , und der Trainee ist stolz, dass er das geschafft hat. kaum hat er das gemacht erklärt der Jenner dass die Haltung des Handgelenks schlecht ist Punkt also korrigiert er das der Training ist dann ganz glücklich dass er die beiden Sachen beherzigt hat, und wird beim nächsten Mal mit fünf anderen Fehlern konfrontiert. er er hört niemals: das war gut . du hast dich weiterentwickelt. Mal wenn der Trainer korrigiert, denkt der  Trainee. ich mache einen neuen Fehler super super : er bringt den begeisterungspunkten in den Augen the strangers zum Sterben. die Lippen werden immer verkniffener, die Haltung unentspannter es macht sich eine Art Angst in Kombination mit genervt halt breit der Trainer schafft es so erfolgreich, den Trainee hundertprozentig zu frustrieren. daher mein ganz heißer Tipp: lass es gut sein hat die Technik oft wiederholt, und hat dabei ein bis zwei Korrekturen umsetzen können. das ist super. das reicht vollkommen aus, um Stück für Stück besser zu werden 
+Gehen wir mal kurz von der Korrektur weg und betrachten die Trainingssituation. Der Trainee ist doch unerfahren, hat den Sport vielleicht gerade angefangen und weiß noch gar nicht richtig, ob er zu ihm passt. Er ist vollkommen verloren unter Tausenden von Ratschlägen. Lobe ihn dafür. [YYYYY] Dadurch kann der Trainee an einem Detail oder an einer Grundlage arbeiten, ohne überfordert zu werden. Er freut sich dann, wenn er darin Fortschritte macht.
 
-okay, du hast den Training gefragt und er hat gesagt, ja er möchte korrigiert werden. ein Trainee bitte nicht auf den Kopf Zusagen: ich bin gerade sowas von frustriert, weil du tausend Sachen an mir kritisierst, ich kann nicht mehr
+Es gibt einen Fallstrick bei Anfängern: Du als Trainer siehst so viele Fehler, dass du geneigt bist, alles zu korrigieren. Unterscheide, welches Bedürfnis du als Trainer hast (100%ige Korrektur auf die Feinform) und welches Bedürfnis der Trainee hat (sicher sein und sich über Fortschritte freuen). Beides wirst du nicht miteinander zusammenbringen.
 
-wenn du tatsächlich gerade nichts zu tun hast weil alle Paare gut laufen, dann setzt sich einfach neben die Gruppe und schaut zu. schau dir an wie sie miteinander trainieren, schau dir die größten Fehler an und plane deine nächste gruppenkorrektur oder vergegenwärtige die nächste Technikübung.
+Was passiert, wenn ein Trainer einen Anfänger auf die 100%ige Feinform trimmen möchte? Der Anfänger wird mit Korrekturen überladen. Der Fuß wird korrigiert, die Trefferfläche, die Haltung des Armes, die Körperhaltung, die Gewichtsverteilung.
 
-**individualkorrektur**
+Der Trainer korrigiert die Gewichtsverteilung, und der Trainee ist stolz, dass er das geschafft hat. Kaum hat er das gemacht, erklärt der Trainer, dass die Haltung des Handgelenks schlecht ist. Also korrigiert er das. Der Trainee ist dann ganz glücklich, dass er die beiden Sachen beherzigt hat, und wird beim nächsten Mal mit fünf anderen Fehlern konfrontiert. Er hört niemals: „Das war gut. Du hast dich weiterentwickelt.“ Jedes Mal, wenn der Trainer korrigiert, denkt der Trainee: „Ich mache einen neuen Fehler.“ Super, super: Der Trainer bringt das Begeisterungsfunkeln in den Augen des Trainees zum Erlöschen. Die Lippen werden immer verkniffener, die Haltung angespannter, es macht sich eine Art Angst in Kombination mit Genervtheit breit. Der Trainer schafft es so erfolgreich, den Trainee hundertprozentig zu frustrieren.
 
-eine individuelle Korrektur findet direkt an den Trainee oder dem Trainee Pärchen statt. hier erklärst du direkt welchen Fehler der Trainee gemacht hat und wie er es richtig machen kann.
+Daher mein ganz heißer Tipp: Lass es gut sein. Der Trainee hat die Technik oft wiederholt und dabei ein bis zwei Korrekturen umsetzen können. Das ist super. Das reicht vollkommen aus, um Stück für Stück besser zu werden.
 
-dies hat den Vorteil dass der Trainee direkt angesprochen wird und sich wertgeschätzt fühlt. es hat aber auch Nachteile. der Training könnte sich schuldig fühlen, dass du ihn korrigierst andere trainees können von  der individualkorrektur nicht profitieren, weil sie es wieder hören noch sehen. beachte daher bei der individualkorrektur: 
+Okay, du hast den Trainee gefragt, und er hat gesagt: Ja, er möchte korrigiert werden. Ein Trainee wird dir trotzdem kaum auf den Kopf zusagen: „Ich bin gerade so was von frustriert, weil du tausend Sachen an mir kritisierst, ich kann nicht mehr.“
+
+Wenn du tatsächlich gerade nichts zu tun hast, weil alle Paare gut laufen, setz dich einfach neben die Gruppe und schau zu. Schau dir an, wie sie miteinander trainieren, schau dir die größten Fehler an und plane deine nächste Gruppenkorrektur oder vergegenwärtige dir die nächste Technikübung.
+
+**Individualkorrektur**
+
+Eine individuelle Korrektur findet direkt am Trainee oder am Trainee-Pärchen statt. Hier erklärst du direkt, welchen Fehler der Trainee gemacht hat und wie er es richtig machen kann.
+
+Das hat den Vorteil, dass der Trainee direkt angesprochen wird und sich wertgeschätzt fühlt. Es hat aber auch Nachteile: Der Trainee könnte sich schuldig fühlen, dass du ihn korrigierst. Andere Trainees können von der Individualkorrektur nicht profitieren, weil sie sie weder hören noch sehen. Beachte daher bei der Individualkorrektur:
 
 * in Maßen
-* auf den Typ des Trainees abstimmen ( ist er schnell frustriert und fühlt sich beschuldigt? dann eher nicht)
+* auf den Typ des Trainees abstimmen (Ist er schnell frustriert und fühlt sich beschuldigt? Dann eher nicht.)
 
-verwende individualkorrektur, wenn es für den Trainee stimmt und beachte immer, dass es eine Wertschätzung darstellt .
+Verwende Individualkorrektur, wenn es für den Trainee passt, und bedenke immer, dass sie eine Wertschätzung darstellt.
 
-warum stellt eine Korrektur Wertschätzung da? weil der Trainee gerade Aufmerksamkeiten kommt und Zeit geschenkt bekommt Zeit die nur für ihn reserviert ist 
+Warum stellt eine Korrektur Wertschätzung dar? Weil der Trainee gerade Aufmerksamkeit bekommt und Zeit geschenkt bekommt, Zeit, die nur für ihn reserviert ist.
 
-in unserer hektischen Zeit kann es oft vorkommen dass die Menschlichkeit. mit einem netten Wort und einem Lohn, kannst du jemandes Tag oder sogar Woche . 
+In unserer hektischen Zeit kann es oft vorkommen, dass die Menschlichkeit zu kurz kommt. Mit einem netten Wort und einem Lob kannst du jemandem den Tag oder sogar die Woche retten.
 
 **Trainingsflow vs. Korrektur**
 
-das ganze muss natürlich sich die Waage halten mit dem trainingsflow. 
+Das Ganze muss sich natürlich mit dem Trainingsflow die Waage halten.
 
-zu viel (individual)korrektur zerstört den trainingsflow, den Spaß und damit die Motivation der Trainees. 
+Zu viel (Individual-)Korrektur zerstört den Trainingsflow, den Spaß und damit die Motivation der Trainees.
 
-sei dir immer bewusst: der beste Trainer den der Trainee hat, ist der Partner, mit dem er gerade trainiert. der bekommt jede Technik mit und kann sofort Rückmeldung geben. ist es ein erfahrener Partner, wird der dem Trainee unglaublich wertvolle Hinweise geben. 
+Sei dir immer bewusst: Der beste Trainer, den der Trainee hat, ist der Partner, mit dem er gerade trainiert. Der bekommt jede Technik mit und kann sofort Rückmeldung geben. Ist es ein erfahrener Partner, wird er dem Trainee unglaublich wertvolle Hinweise geben.
 
-zwei Trainees in einer Gruppe bilden ein Pärchen. sie korrigieren sich gegenseitig und helfen sich einander, motivieren sich, bauen Spaß auf. 
+Zwei Trainees in einer Gruppe bilden ein Pärchen. Sie korrigieren sich gegenseitig, helfen einander, motivieren sich und bauen Spaß auf.
 
- verlass dich auf den manchmal wenn du einen Trainee z.B sehr magst, weil er oder sie sehr talentiert ist und du ihn möglichst vielen Wissen mitgeben möchtest: lass ihm Zeit füe:
+Verlass dich auf den Partner. Manchmal, wenn du einen Trainee z. B. sehr magst, weil er oder sie sehr talentiert ist, möchtest du ihm möglichst viel Wissen mitgeben. Lass ihm Zeit:
 
 * Wiederholungen zu machen
 * Fehler zu machen
 * Fehler selbst zu finden
-* Lösungen selbst zu erarbeiten 
+* Lösungen selbst zu erarbeiten
 
-der Trainee lernte durch wesentlich mehr, als wenn er von außen(extremsisch irgendwelche Anweisungen bekommt, wie er das machen soll Punkt ich sage nicht dass du nicht korrigieren sollst. aber es ist sinnvoll die Training ist auch mal machen zu lassen
+Der Trainee lernt dadurch wesentlich mehr, als wenn er von außen (extrinsisch) irgendwelche Anweisungen bekommt, wie er es machen soll. Ich sage nicht, dass du nicht korrigieren sollst. Aber es ist sinnvoll, die Trainees auch mal machen zu lassen.
 
-dies trägt letztendlich dazu bei dass sie motiviert bleiben und dass sie in deiner Trainingspuppe bleiben . (was wiederum den Vorteil hat, dass sie dir weiterhin Mitgliedsbeitrag zahlen werden) sowohl aus didaktischer wie aus finanzieller Hinsicht: halte dich mit Korrekturen zurück.
+Das trägt letztendlich dazu bei, dass sie motiviert bleiben und in deiner Trainingsgruppe bleiben. (Was wiederum den Vorteil hat, dass sie dir weiterhin Mitgliedsbeitrag zahlen.) Sowohl in didaktischer als auch in finanzieller Hinsicht gilt also: Halte dich mit Korrekturen zurück.
 
-**gruppenkorrektur**
+**Gruppenkorrektur**
 
-üblicherweise läuft man als kampfsporttrainer durch die Reihen der Trainierenden Paare und sieht den ein oder anderen Fehler. für individuelle Fehler ist eine individuelle Korrektur sinnvoll. manchmal stellst du aber fest Personen den gleichen Fehler machen. statt alles fünfmal zu erzählen kannst du auch gleich eine gruppenkorrektur machen. 
+Üblicherweise läuft man als Kampfsporttrainer durch die Reihen der trainierenden Paare und sieht den einen oder anderen Fehler. Für individuelle Fehler ist eine individuelle Korrektur sinnvoll. Manchmal stellst du aber fest, dass mehrere Personen den gleichen Fehler machen. Statt alles fünfmal zu erzählen, kannst du auch gleich eine Gruppenkorrektur machen.
 
-rufe die Gruppe zusammen und erkläre, dass es hier ein üblichen Fehler gibt. und dass sie dort wie folgt reagieren können. hebe also diesen Fehler hervor, erkläre , wodurch er zustande kommen. so gehst du gezielt auf die Fehler in deiner Gruppe ein und machst deine ganze Truppe besser.
+Rufe die Gruppe zusammen und erkläre, dass es hier einen üblichen Fehler gibt und wie sie ihn beheben können. Hebe also diesen Fehler hervor und erkläre, wodurch er zustande kommt. So gehst du gezielt auf die Fehler in deiner Gruppe ein und machst deine ganze Truppe besser.
 
-das gilt auch für den nächsten Abschnitt, da geht es um Lob.
+Das gilt auch für den nächsten Abschnitt. Da geht es um Lob.
 
 ## Lob
 
-lob ist das Positive zu reden nach einer erfolgreichen Handlung. es ist eines der wichtigsten Instrumente in deinem Trainer-Werkzeugkasten
+Lob ist das positive Reden nach einer erfolgreichen Handlung. Es ist eines der wichtigsten Instrumente in deinem Trainer-Werkzeugkasten.
 
-warum ist das Klug, Lob einzusetzen? auch hier spielt der Mensch als soziales Wesen eine Rolle. wir sind auf andere angewiesen. auch wenn man in der heutigen Zeit gerne solotrips fährt: im Großen und Ganzen sind wir schwer überlebensfähig wenn wir alleine sind. wir überleben, weil wir uns in Gruppen bewegen. Gruppen haben psychologische Dynamiken, die sie zusammenhalten. da gehören Geschenke und Wertschätzung dazu.
+Warum ist es klug, Lob einzusetzen? Auch hier spielt der Mensch als soziales Wesen eine Rolle. Wir sind auf andere angewiesen. Auch wenn man in der heutigen Zeit gerne Solo-Trips fährt: Im Großen und Ganzen sind wir allein kaum überlebensfähig. Wir überleben, weil wir uns in Gruppen bewegen. Gruppen haben psychologische Dynamiken, die sie zusammenhalten. Dazu gehören Geschenke und Wertschätzung.
 
-(natürlich kann man eine Gruppe auch mit Gewalt Angst und Terror zusammenhalten das ist dann aber nicht so langlebig und dann warten eigentlich nur alle drauf wie sie den obersten töten können und dann selber eine Schrecken aufzubauen.) 
+(Natürlich kann man eine Gruppe auch mit Gewalt, Angst und Terror zusammenhalten. Das ist dann aber nicht so langlebig, und eigentlich warten dann alle nur darauf, wie sie den Obersten töten können, um selbst einen Schrecken aufzubauen.)
 
-Lob ist eines der Mittel womit wir anderen Wertschätzung geben der andere fühlt dann: "ich bin geehrt, ich werde wahrgenommen, ich werde gesehen. ich bin wertvoll." 
+Lob ist eines der Mittel, mit denen wir anderen Wertschätzung geben. Der andere fühlt dann: „Ich bin geehrt, ich werde wahrgenommen, ich werde gesehen. Ich bin wertvoll.“
 
-ein Lob erzeugt also ein Gefühl in dem anderen, dass er gerne mag. dabei wird ein bisschen Dopamin ausgestoßen. und genau diesen Mechanismus kannst du zur Optimierung deines Trainings nutzen. 
+Ein Lob erzeugt im anderen also ein Gefühl, das er gerne mag. Dabei wird ein bisschen Dopamin ausgeschüttet. Und genau diesen Mechanismus kannst du zur Optimierung deines Trainings nutzen.
 
-Lob und Fehlerkorrektur sind also zwei "Gegenspieler". Korrektur zeigst du was du nicht haben willst. durch Lob zeigst du was du haben möchtest.
+Lob und Fehlerkorrektur sind also zwei „Gegenspieler“. Durch Korrektur zeigst du, was du nicht haben willst. Durch Lob zeigst du, was du haben möchtest.
 
-**direktes individuelles Lob**
+**Direktes individuelles Lob**
 
-du kannst globl loben wie: 
+Du kannst global loben, etwa so:
 
-* "das hast du gut gemacht"
-* "das war schön"
-* "du strengst dich an"
+* „Das hast du gut gemacht.“
+* „Das war schön.“
+* „Du strengst dich an.“
 
-es gibt auch das gezielte Lob, du benennst gleichzeitig, welche Handlung genau gut funktioniert hat Punkt dadurch erreicht sie auch gleichzeitig eine Wiederholung und Bewusstmachung eines zentralen Punkt ist einer Technik. das hört sich z.B so an
+Es gibt auch das gezielte Lob: Du benennst gleichzeitig, welche Handlung genau gut funktioniert hat. Dadurch erreichst du gleichzeitig eine Wiederholung und Bewusstmachung eines zentralen Punktes einer Technik. Das hört sich z. B. so an:
 
-* "diese Führhand war sehr gut ausgeführt"
-* "du hast optimal die Trefferfläche getroffen sehr gut"
-* "der lowkick hat die optimale Wirkung entfaltet, weil du winkel und Distanz richtig bemessen hast. perfekt!"
+* „Diese Führhand war sehr gut ausgeführt.“
+* „Du hast die Trefferfläche optimal getroffen, sehr gut.“
+* „Der Lowkick hat die optimale Wirkung entfaltet, weil du Winkel und Distanz richtig bemessen hast. Perfekt!“
 
-**gruppenlob**
+**Gruppenlob**
 
-natürlich kannst du auch die ganze Gruppe loben. Abschnitten an direkt nachdem alle eine bestimmte Übung geübt haben, oder global am Ende.
+Natürlich kannst du auch die ganze Gruppe loben: abschnittsweise, direkt nachdem alle eine bestimmte Übung geübt haben, oder global am Ende.
 
-**vorweggenommenes lob**
+**Vorweggenommenes Lob**
 
-ist genau genommen eine Manipulation du lobst die Gruppe dafür, schon bevor sie etwas gemacht hat anhand eines Beispiels
+Das ist genau genommen eine Manipulation: Du lobst die Gruppe, schon bevor sie etwas gemacht hat. Anhand eines Beispiels:
 
-deine Jugendgruppe hat männliche Jugendliche im Alter von 15 Jahren. matratzentraining gibt es jedes Mal verletzte (beim Pratzentraining!). um diesem Phänomen entgegenzuwirken und alle Teilnehmer gesund zu halten kannst du einfach zuvor ein Lob an die Gruppe aussprechen. z.B kannst du sagen: 
+Deine Jugendgruppe besteht aus männlichen Jugendlichen im Alter von 15 Jahren. Beim Pratzentraining gibt es jedes Mal Verletzte. Um diesem Phänomen entgegenzuwirken und alle Teilnehmer gesund zu halten, kannst du einfach vorher ein Lob an die Gruppe aussprechen. Z. B. kannst du sagen:
 
-"ich bin froh und stolz, dass ihr eine so vernünftige Gruppe seid ihr passt beim Pratzentraining immer aufeinander auf und fangt immer langsam an zu schlagen ich finde das großartig."
+> „Ich bin froh und stolz, dass ihr so eine vernünftige Gruppe seid. Ihr passt beim Pratzentraining immer aufeinander auf und fangt immer langsam an zu schlagen. Ich finde das großartig.“
 
-damit schreibst du ihn bereits  qualitäten zu, das sie in wahrheit (noch) nicht haben. in ihrem Kopf aber baut sich baut sich das so zusammen, dass sie die Attribute von langsam, vernünftig bereits besitzen . denn sie wurden ja dafür gerade gelobt. 
+Damit schreibst du ihnen bereits Qualitäten zu, die sie in Wahrheit (noch) nicht haben. In ihrem Kopf baut sich das aber so zusammen, dass sie die Attribute „langsam“ und „vernünftig“ bereits besitzen. Denn sie wurden ja gerade dafür gelobt.
 
-natürlich gibt es auch Chaoten, bei denen das nicht funktioniert. im allgemeinen landet ihr damit aber ein Volltreffer.
+Natürlich gibt es auch Chaoten, bei denen das nicht funktioniert. Im Allgemeinen landest du damit aber einen Volltreffer.
 
-## kritik und veerärgerung
+## Kritik und Verärgerung
 
-du stehst auf der Matte als Trainer, erzählt jahrelang dasselbe, und die traineys hören nicht auf Dich Punkt immer wieder die gleichen Fehler oder du hast ein Problem Trainee, denn nicht auf dich hört, du siehst dein Leben den Bach runtergehen obwohl er ein Supertalent ist und eigentlich ein dies kann bei dir zu Frust und Verärgerung führen Punkt und das ist okay. wir sind Menschen Punkt solltest du an so einem Punkt angelangt sein gibt es zwei Möglichkeiten
+Du stehst als Trainer auf der Matte, erzählst jahrelang dasselbe, und die Trainees hören nicht auf dich. Immer wieder die gleichen Fehler. Oder du hast einen Problem-Trainee, der nicht auf dich hört. du siehst dein Leben den Bach runtergehen obwohl er ein Supertalent ist und eigentlich ein [YYYYY] Das kann bei dir zu Frust und Verärgerung führen. Und das ist okay. Wir sind Menschen. Solltest du an so einem Punkt angelangt sein, gibt es zwei Möglichkeiten.
 
-den Gefühlen freien Lauf lassen: Frustration und Ärger ungebremst an dem Training auslassen. ihm einfach mal ganz deutlich die Meinung sagen. dies ist menschlich, birgt aber die Gefahr, dass du den Trainee endlos vergraust. 
+**Den Gefühlen freien Lauf lassen:** Frustration und Ärger ungebremst am Trainee auslassen. Ihm einfach mal ganz deutlich die Meinung sagen. Das ist menschlich, birgt aber die Gefahr, dass du den Trainee endgültig vergraulst.
 
-der Trainee könnte dann eventuell seinen Weg wiederfinden. das kommt auf die Beziehung zwischen dir, dem Trainer, und dem Trainee an.
+Der Trainee könnte dann eventuell seinen Weg wiederfinden. Das kommt auf die Beziehung zwischen dir, dem Trainer, und dem Trainee an.
 
-grundsätzlich könnte auch folgendes passieren: der trainee wird dann vielleicht die Gruppe verlassen und damit ist auch nichts gewonnen. was dir ja vorstrebt, ist ein umlenken des Trainings. so dass er sein Weg wiederfindet.
+Grundsätzlich könnte aber auch Folgendes passieren: Der Trainee verlässt vielleicht die Gruppe, und damit ist auch nichts gewonnen. Was dir ja vorschwebt, ist ein Umlenken des Trainees, sodass er seinen Weg wiederfindet.
 
-sollte dir eine verbale Entgleisung passiert sein, so geht es im Nachgang darum damit ordentlich umzugehen. wenn ich eine verbale Entgleisung habe, vielleicht auch weil ich übermüdet bin und einfach gerade nicht den Blick für die andere Person habe, so entschuldige ich mich bei der anderen Person. dann hilft so etwas wie: 
+Sollte dir eine verbale Entgleisung passiert sein, geht es im Nachgang darum, ordentlich damit umzugehen. Wenn ich eine verbale Entgleisung habe, vielleicht auch, weil ich übermüdet bin und einfach gerade nicht den Blick für die andere Person habe, entschuldige ich mich bei der anderen Person. Dann hilft so etwas wie:
 
-"letztens hatten wir eine Situation. und ich glaube ich habe nicht souverän reagiert. ich habe sogar sehr schlecht reagiert. ich habe dich angeschrieben und wahrscheinlich habe ich dich verletzt das tut mir leid ich mag dich sehr, und ich wusste in diesem Moment einfach nicht weiter nächstes Mal werde ich dich direkt darauf ansprechen. und das ganze wie ein Erwachsener lösen. jetzt habe ich noch eine Frage: wie ist es denn dir damit ergangen?"
+> „Letztens hatten wir eine Situation, und ich glaube, ich habe nicht souverän reagiert. Ich habe sogar sehr schlecht reagiert. Ich habe dich angeschrien und dich wahrscheinlich verletzt. Das tut mir leid. Ich mag dich sehr, und ich wusste in diesem Moment einfach nicht weiter. Nächstes Mal werde ich dich direkt darauf ansprechen und das Ganze wie ein Erwachsener lösen. Jetzt habe ich noch eine Frage: Wie ist es dir denn damit ergangen?“
 
-**erklären, wie man sich fühlt( ich Aussage)**: bei der ich-nachricht fängst du vorher ab, dass du vielleicht verärgert oder verzweifelt bist oder dass du dir einfach Sorgen machst. du kannst deine Gefühle nun aufgreifen oder nicht und danach entsprechend auf das Problem mit dem Trainee eingehen , z.B
+**Erklären, wie man sich fühlt (Ich-Botschaft):** Bei der Ich-Botschaft schickst du voraus, dass du vielleicht verärgert oder verzweifelt bist oder dass du dir einfach Sorgen machst. Du kannst deine Gefühle nun aufgreifen oder nicht und danach entsprechend auf das Problem mit dem Trainee eingehen, z. B.:
 
-"du hast du mal eine Minute Zeit, ich würde mit dir gerne über dein Verhalten reden Punkt ich bin in letzter Zeit frustriert, weil ich nicht weiß wie ich mein Training auf Dich anpassen kann. ich sehe dass du gerne weggehst abends, und dass du mit roten Augen zum Training kommst und ich mache mir einfach sorgen. kannst du mir ein bisschen erzählen wie es dir geht?" ... " hast Du Ideen wie wir mit dieser Situation umgehen können? ..."
+> „Hast du mal eine Minute Zeit? Ich würde gerne mit dir über dein Verhalten reden. Ich bin in letzter Zeit frustriert, weil ich nicht weiß, wie ich mein Training auf dich anpassen kann. Ich sehe, dass du abends gerne weggehst und dass du mit roten Augen zum Training kommst, und ich mache mir einfach Sorgen. Kannst du mir ein bisschen erzählen, wie es dir geht?“ … „Hast du Ideen, wie wir mit dieser Situation umgehen können?“ …
 
-hier ist natürlich darauf hinzuweisen, dass diese Strategie nicht bei allen Menschen funktioniert. dieses meine Lösungsstrategie, oder ich hoffe dass du sie nie brauchen wirst weil du diese Probleme nicht hast.
+Hier ist natürlich darauf hinzuweisen, dass diese Strategie nicht bei allen Menschen funktioniert. Das ist meine Lösungsstrategie – und ich hoffe, dass du sie nie brauchen wirst, weil du diese Probleme nicht hast.
 
 ## Feedback-Runde
 
-eine Feedbackrunde besteht darin, dass ich nach dem Training alle im Kreis zusammensetzen. dann können Fragen zu dem Training erläutert werden. passende Fragen sind z.B
+Bei einer Feedback-Runde setzen sich nach dem Training alle im Kreis zusammen. Dann können Fragen zum Training besprochen werden. Eine passende Frage ist z. B.:
 
-welche Technik bzw dwelcher Aspekt war  dir heute am wichtigsten war in diesem Training?
+*Welche Technik bzw. welcher Aspekt war dir in diesem Training am wichtigsten?*
 
-es geht also nicht darum, dein Training zu bewerten, sondern zu repetieren was was im Training durchgenommen wurde. jeder Training wird wahrscheinlich einen kleinen anderen Aspekt im Training nennen. dadurch wird allen noch einmal vor Augen geführt, was innerhalb des Trainings beigebracht wurde. es ist immer sehr spannend zu sehen, was genau den Trainees in Erinnerung bleibt
+Es geht also nicht darum, dein Training zu bewerten, sondern zu wiederholen, was im Training durchgenommen wurde. Jeder Trainee wird wahrscheinlich einen etwas anderen Aspekt nennen. Dadurch wird allen noch einmal vor Augen geführt, was im Training vermittelt wurde. Es ist immer sehr spannend zu sehen, was genau den Trainees in Erinnerung bleibt.
 
-oft erwähnt die Trainings dann auch, was Ihnen besonders gut gefallen hat, und was weniger. dadurch erhältst du auch eine gute Rückmeldung, wie die Trainees dein Training aufgenommen so kannst du deine zukünftigen Trainings besser auf die Bedürfnisse deiner Gruppe abstimmen.
+Oft erwähnen die Trainees dann auch, was ihnen besonders gut gefallen hat und was weniger. Dadurch erhältst du eine gute Rückmeldung, wie die Trainees dein Training aufgenommen haben. So kannst du deine zukünftigen Trainings besser auf die Bedürfnisse deiner Gruppe abstimmen.

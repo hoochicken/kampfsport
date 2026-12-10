@@ -1,189 +1,189 @@
-# positionen am boden
+# Positionen am Boden
 
-zu jeder position, aus sicht des dominierenden kämpfers
+Zu jeder Position, aus Sicht des dominierenden Kämpfers:
 
-* ausführung
-* submission
-* survival
-* escape
-* übungen
+* Ausführung
+* Submission
+* Survival
+* Escape
+* Übungen
 
-## guard (dom)
+## Guard (dom)
 
-**ausführung**
+**Ausführung**
 
 
 
-**submission**
+**Submission**
 
 
 
-**survival**
+**Survival**
 
 
 
-**escape**
+**Escape**
 
 
 
-**übungen**
+**Übungen**
 
-## half guard
+## Half Guard
 
-**ausführung**
+**Ausführung**
 
 
 
-**submission**
+**Submission**
 
 
 
-**survival**
+**Survival**
 
 
 
-**escape**
+**Escape**
 
 
 
-**übungen**
+**Übungen**
 
-## seitl. halte, kaesa gatame
+## Seitliche Halte, Kesa-Gatame
 
-**ausführung**
+**Ausführung**
 
 
 
-**submission**
+**Submission**
 
 
 
-**survival**
+**Survival**
 
 
 
-**escape**
+**Escape**
 
 
 
-**übungen**
+**Übungen**
 
-## kreuzposition, side control
+## Kreuzposition, Side Control
 
-**ausführung**
+**Ausführung**
 
 
 
-**submission**
+**Submission**
 
 
 
-**survival**
+**Survival**
 
 
 
-**escape**
+**Escape**
 
 
 
-**übungen**
+**Übungen**
 
-## knee on belly
+## Knee on Belly
 
-**ausführung**
+**Ausführung**
 
 
 
-**submission**
+**Submission**
 
 
 
-**survival**
+**Survival**
 
 
 
-**escape**
+**Escape**
 
 
 
-**übungen**
+**Übungen**
 
-## turtle
+## Turtle
 
-**ausführung**
+**Ausführung**
 
 
 
-**submission**
+**Submission**
 
 
 
-**survival**
+**Survival**
 
 
 
-**escape**
+**Escape**
 
 
 
-**übungen**
+**Übungen**
 
-## North south
+## North-South
 
-**ausführung**
+**Ausführung**
 
 
 
-**submission**
+**Submission**
 
 
 
-**survival**
+**Survival**
 
 
 
-**escape**
+**Escape**
 
 
 
-**übungen**
+**Übungen**
 
-## mount, reiterposition top
+## Mount, Reiterposition top
 
-**ausführung**
+**Ausführung**
 
 
 
-**submission**
+**Submission**
 
 
 
-**survival**
+**Survival**
 
 
 
-**escape**
+**Escape**
 
 
 
-**übungen**
+**Übungen**
 
-## backmount
+## Backmount
 
-**ausführung**
+**Ausführung**
 
 
 
-**submission**
+**Submission**
 
 
 
-**survival**
+**Survival**
 
 
 
-**escape**
+**Escape**
 
 
 
-**übungen**
+**Übungen**

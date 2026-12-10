@@ -1,177 +1,166 @@
 # Gürtelprüfungen
 
-## gürtelmechaniken
+## Gürtelmechaniken
 
-welche Kampfsportart du auch immer betreibst du: Kampfsport ist ein Weg mit einem Ziel, das man niemals erreichen wird, aber doch ewig anstrebt. manche Kampfsportarten haben sich dazu entschieden, den Weg in Abschnitte aufzuteilen. und diese Abschnitte werden mit verschiedenfarbigen Gürteln markiert. 
+Welche Kampfsportart du auch immer betreibst: Kampfsport ist ein Weg mit einem Ziel, das man niemals erreichen wird, aber doch ewig anstrebt. Manche Kampfsportarten haben sich dazu entschieden, den Weg in Abschnitte aufzuteilen. Und diese Abschnitte werden mit verschiedenfarbigen Gürteln markiert.
 
-um eine neue Gürtelfarbe zu erlangen(also das Zeichen für ein neues Level deiner Kampfkunst), gibt es zwei Möglichkeiten:
+Um eine neue Gürtelfarbe zu erlangen (also das Zeichen für ein neues Level deiner Kampfkunst), gibt es zwei Möglichkeiten:
 
-entweder der Gürtel wird dir einfach so vom Trainer verliehen. das ist z.b. im bjj der Fall . der Trainer beobachtet seine Trainings und stellt nach einiger Zeit fest: dieser Trainee hat nun das nächste Level erreicht. er bekommt den blauen violetten braunen Gurt.
+Entweder wird dir der Gürtel einfach so vom Trainer verliehen. Das ist z. B. im BJJ der Fall. Der Trainer beobachtet seine Trainees und stellt nach einiger Zeit fest: Dieser Trainee hat nun das nächste Level erreicht. Er bekommt den blauen, violetten, braunen Gurt.
 
-oder ein Gürtel wird durch eine Wissens und könnensprobe erlangt. und diese nennt man dann: gürtelPrüfung. bei einer Gürtelprüfung zeigt der Trainee bestimmte Techniken die in einer Prüfungsordnung festgelegtist.
+Oder ein Gürtel wird durch eine Wissens- und Könnensprobe erlangt. Und diese nennt man dann: Gürtelprüfung. Bei einer Gürtelprüfung zeigt der Trainee bestimmte Techniken, die in einer Prüfungsordnung festgelegt sind.
 
- ## relative und absolute Gürtelfarben
+## Relative und absolute Gürtelfarben
 
-Gürtel können absolut und relativ betrachtet werden. 
+Gürtel können absolut und relativ betrachtet werden.
 
-**absolute Betrachtung**: der Training hat einen bestimmten Umfang an Techniken zu zeigen. sobald er diese zeigen kann, legt er die Gürtelprüfung ab dies ist das absolute Verständnis.
+**Absolute Betrachtung:** Der Trainee hat einen bestimmten Umfang an Techniken zu zeigen. Sobald er diese zeigen kann, legt er die Gürtelprüfung ab. Das ist das absolute Verständnis.
 
-der Gürtel bzw die Gürtelprüfung stellen also sicher, dass bestimmte Techniken bekannt sind. dies betrifft zwei Bereiche
+Der Gürtel bzw. die Gürtelprüfung stellt also sicher, dass bestimmte Techniken bekannt sind. Das betrifft zwei Bereiche:
 
-* kenntnis der Nomenklatur, also wie diese Technik heißt. bei ausländischen Kampfsportarten findet sich oft der originale ausdruck ( japanisch, chinesisch, koreanisch, thailändisch ...)
-* Ausführung der Technik: diese sollte ein bisschen mehr als Grobform ist das schon verlangt, aber nicht zwingend feinform.
+* **Kenntnis der Nomenklatur**, also wie die Technik heißt. Bei ausländischen Kampfsportarten findet sich oft der originale Ausdruck (japanisch, chinesisch, koreanisch, thailändisch …).
+* **Ausführung der Technik:** Etwas mehr als die Grobform wird schon verlangt, aber nicht zwingend die Feinform.
 
-Träger der gleichen Gürtelfarbe können dennoch unterschiedliches Niveau haben . sicherlich wirst du schon einmal mit jemanden trainiert haben, bei denen du dich wunderst warum er diese Gürtelfarbe trägt. (sei es weil er so gut für die für die Farbe ist oder eher unbeholfen wirkt für diese Farbe) 
+Träger der gleichen Gürtelfarbe können dennoch ein unterschiedliches Niveau haben. Sicherlich hast du schon einmal mit jemandem trainiert, bei dem du dich gewundert hast, warum er diese Gürtelfarbe trägt (sei es, weil er so gut für die Farbe ist, oder weil er eher unbeholfen für diese Farbe wirkt).
 
-und hier setzt die relative Betrachtung einer Gürtel Farbe an
+Und hier setzt die relative Betrachtung einer Gürtelfarbe an.
 
-**relative Betrachtung**: diese bezieht das "Talent" mit ein, also die psychischen und körperlichen Voraussetzungen des  Trainees. 
+**Relative Betrachtung:** Diese bezieht das „Talent“ mit ein, also die psychischen und körperlichen Voraussetzungen des Trainees.
 
-du magst Leuten begegnen, die z.B einen braunen Gürtel tragen, die aber deiner Meinung nach diesen Gürtel nicht verdient haben. 
+Du magst Leuten begegnen, die z. B. einen braunen Gürtel tragen, ihn aber deiner Meinung nach nicht verdient haben.
 
-hier ist zu bedenken: du weißt nicht, auf welchem Stand diese Menschen den Kampfsport angefangen haben und unter Berücksichtigung dieses anfangspunkt können sie ihren Gürtel durchaus verdient haben. mit anderen Worten: sieh den Menschen hinter dem Gürtel! es geht nicht nur um die saubere Ausführung einer Technik, sondern die Entwicklung des Menschen.
+Hier ist zu bedenken: Du weißt nicht, auf welchem Stand diese Menschen mit dem Kampfsport angefangen haben. Unter Berücksichtigung dieses Anfangspunkts können sie ihren Gürtel durchaus verdient haben. Mit anderen Worten: Sieh den Menschen hinter dem Gürtel! Es geht nicht nur um die saubere Ausführung einer Technik, sondern um die Entwicklung des Menschen.
 
-der Gürtel sagt also nicht zwingend etwas über das "Level" des trainees aus, der diesen Gürtel trägt. unter Umständen kann auch einfach die Länge anzeigen, die der Trainee diese Kampfsportart ausübt.
+Der Gürtel sagt also nicht zwingend etwas über das „Level“ des Trainees aus, der ihn trägt. Unter Umständen zeigt er auch einfach an, wie lange der Trainee diese Kampfsportart schon ausübt.
 
-dieses Phänomen gibt es natürlich auch umgekehrt: es niederer Gurt kann wesentlich besser sein, als was sein Gurt aussagt. gerade bei Quereinsteigern, die aus einer anderen (Kampf)Sportart kommen, sieht man deutlich die bestehende sportliche Erfahrung.
+Dieses Phänomen gibt es natürlich auch umgekehrt: Ein niedriger Gurt kann wesentlich besser sein, als sein Gurt aussagt. Gerade bei Quereinsteigern, die aus einer anderen (Kampf-)Sportart kommen, sieht man deutlich die bestehende sportliche Erfahrung.
 
-## zweck der gürtelprüfung
+## Zweck der Gürtelprüfung
 
-jeder beteiligte Part einer Gürtelprüfung verfolgt einen bestimmten Zweck 
+Jeder Beteiligte einer Gürtelprüfung verfolgt einen bestimmten Zweck.
 
-der **Schüler** erhält die Gelegenheit, zu zeigen, was er gelernt hat. er kann seine schönsten Techniken präsentieren. danach erhält er als sichtbares Zeichen eine neue gurtfarbe.
+Der **Schüler** erhält die Gelegenheit zu zeigen, was er gelernt hat. Er kann seine schönsten Techniken präsentieren. Danach erhält er als sichtbares Zeichen eine neue Gurtfarbe.
 
-der **Trainer** oder meister kann begutachten, welche Fortschritte der Schüler gemacht hat, in welchen Techniken er sich verbessert hat, wie die Bewegungsschule sicher wird. dies ist auch eine gute Rückmeldung darüber, wie effektiv sein Training war. und natürlich kann er stolz auf dem Prüfling sein
+Der **Trainer** oder Meister kann begutachten, welche Fortschritte der Schüler gemacht hat, in welchen Techniken er sich verbessert hat und wie die Bewegungsschule sicherer wird. Das ist auch eine gute Rückmeldung darüber, wie effektiv sein Training war. Und natürlich kann er stolz auf den Prüfling sein.
 
-der **verein** hat erreicht mit steigenden Gürtelfarben eine Kundenbindung. 
+Der **Verein** erreicht mit steigenden Gürtelfarben eine Kundenbindung.
 
-der **verband** hat die Sicherheit, dass die Prüfungsordnung des Verbands gewahrt bleibt und dass der Verband auch fortbesteht.
+Der **Verband** hat die Sicherheit, dass seine Prüfungsordnung gewahrt bleibt und dass er fortbesteht.
 
-nicht zuletzt wird durch die Abnahme von Gürtelprüfungen sichergestellt dass dieser Kampfsport sich eine gewisse **Tradition** bewahrt. die Prüfungsordnung ist eine Zusammenstellung von verschiedenen Techniken, die sehr typisch für die spezifische Kampfsportart sind. die Kampfsportart wird so in ihrer Form erhalten.
+Nicht zuletzt wird durch die Abnahme von Gürtelprüfungen sichergestellt, dass sich der Kampfsport eine gewisse **Tradition** bewahrt. Die Prüfungsordnung ist eine Zusammenstellung verschiedener Techniken, die sehr typisch für die spezifische Kampfsportart sind. Die Kampfsportart wird so in ihrer Form erhalten.
 
-## prüfungs-technik-schere
+## Prüfungs-Technik-Schere
 
-Prüfungsordnungen tragen zur Festigung einer Kampfsportart bei. sie tragen zur Stabilität und Tradition bei. aber sie sind auch eine Falle, denn sie schreiben technikenfest, die zum Zeitpunkt der Prüfungsordnung als sehr effektiv gehalten. inzwischen hat sich die Welt weiter bewegt und es gibt wesentlich neue neuere Einflüsse, durch MMA , BJJ und Krav Maga.
+Prüfungsordnungen tragen zur Festigung einer Kampfsportart bei. Sie tragen zu Stabilität und Tradition bei. Aber sie sind auch eine Falle, denn sie schreiben Techniken fest, die zum Zeitpunkt der Erstellung der Prüfungsordnung als sehr effektiv galten. Inzwischen hat sich die Welt weiterbewegt, und es gibt wesentlich neuere Einflüsse durch MMA, BJJ und Krav Maga.
 
-gerade in diesen drei Kampfsportarten finden sich sehr effektive Techniken und Strategien, wie man mit herausfordernden Situationen umgeht.
+Gerade in diesen drei Kampfsportarten finden sich sehr effektive Techniken und Strategien, wie man mit herausfordernden Situationen umgeht.
 
-dies kann für den Trainer unter Umständen sehr herausfordernd sein. denn einerseits möchte man effektive Techniken im Unterricht beibringen . andererseits werden später traditionelle Techniken abgefragt. hier entsteht eine ungute Schere zwischen Prüfungsordnung und realer Welt. jedem Trainer, verbandsinhaber etc kann ich nur ans Herz legen, sich rechtzeitig mit der Anpassung der Prüfungsordnung auseinanderzusetzen und sie auf aktuelle Gegebenheiten anzupassen.
+Das kann für den Trainer unter Umständen sehr herausfordernd sein. Denn einerseits möchte man im Unterricht effektive Techniken beibringen. Andererseits werden später traditionelle Techniken abgefragt. Hier entsteht eine ungute Schere zwischen Prüfungsordnung und realer Welt. Jedem Trainer, Verbandsverantwortlichen etc. kann ich nur ans Herz legen, sich rechtzeitig mit der Prüfungsordnung auseinanderzusetzen und sie an aktuelle Gegebenheiten anzupassen.
 
-**beispiel**: als wir zu Trainer habe ich tatsächlich das Problem, dass ich guten Gewissens nicht mehr traditionelle Techniken unterrichten kann. es ist Kampfkunst. in der Praxis fällt es zumindest mir selbst sehr schwer die Techniken angemessen umzusetzen. für meine Schüler möchte ich, dass sie wirkungsvolle Techniken haben, die sie flexibel und spontan einsetzen können. so stehen wir zwischen praktischem Können und traditionellen Forderungen in der Prüfung.
+**Beispiel:** Als Trainerin habe ich tatsächlich das Problem, dass ich traditionelle Techniken nicht mehr guten Gewissens unterrichten kann. Es ist Kampfkunst. In der Praxis fällt es zumindest mir selbst sehr schwer, die Techniken angemessen umzusetzen. Für meine Schüler möchte ich, dass sie wirkungsvolle Techniken haben, die sie flexibel und spontan einsetzen können. So stehen wir zwischen praktischem Können und traditionellen Forderungen in der Prüfung.
 
 ## Herausforderung und Weiterentwicklung
 
-eine Prüfung ist nicht nur eine Wissensabfrage und fähigkeitsbeweis. es ist auch eine Herausforderung. die Herausforderung, den sich ein Prüflinge gegensteht, sind mannigfaltig:
+Eine Prüfung ist nicht nur Wissensabfrage und Fähigkeitsbeweis. Sie ist auch eine Herausforderung. Die Herausforderungen, denen ein Prüfling gegenübersteht, sind mannigfaltig:
 
-* lernen der Fachbegriffe 
-* Ausführung der Techniken 
-* lernen auch in der Freizeit 
-* Timen des Lernens mit den alltäglichen Belastungen (Arbeit, Familie etc
-* umgang mit der stressigen Prüfungssituation
+* Lernen der Fachbegriffe
+* Ausführung der Techniken
+* Lernen auch in der Freizeit
+* Timen des Lernens mit den alltäglichen Belastungen (Arbeit, Familie etc.)
+* Umgang mit der stressigen Prüfungssituation
 
-für erwachsene Schüler ist das schülersein auch sehr ungewohnt. vielleicht war man das letzte Mal eine Prüfung ausgesetzt, als man die Abschlussprüfung in der Schule gemacht hat. und nun sitzt man wieder da mit einer ähnlichen herausfordernden Situation
+Für erwachsene Schüler ist das Schülersein auch sehr ungewohnt. Vielleicht war man das letzte Mal einer Prüfung ausgesetzt, als man die Abschlussprüfung in der Schule gemacht hat. Und nun sitzt man wieder in einer ähnlich herausfordernden Situation.
 
-eine Prüfung ist nicht nur eine Wissensabfrage, sondern auch eine Möglichkeit, sich als Schüler weiterzuentwickeln.
+Eine Prüfung ist nicht nur eine Wissensabfrage, sondern auch eine Möglichkeit, sich als Schüler weiterzuentwickeln.
 
-**umgang mit stress** in der sicheren Umgebung einer Prüfung kannst du **als schüler** lernen, mit dieser stressigen Situation umzugehen und das technischer Sicht wirst du sicherlich das ein oder andere ebenfalls dazu lernen.
+**Umgang mit Stress:** In der sicheren Umgebung einer Prüfung kannst du **als Schüler** lernen, mit dieser stressigen Situation umzugehen. Und auch aus technischer Sicht wirst du sicherlich das eine oder andere dazulernen.
 
-**herausforderungen anbieten** du als Trainer kannst die Prüfung dazu nutzen, dem Prüfling etwas Unerwartetes abzuverlangen. wähle die Aufgabe so, dass der Prüfling sie bewältigen kann. so kann der Prüfling im Nachhinein sehr stolz auf sich sein.
+**Herausforderungen anbieten:** Du als Trainer kannst die Prüfung dazu nutzen, dem Prüfling etwas Unerwartetes abzuverlangen. Wähle die Aufgabe so, dass der Prüfling sie bewältigen kann. So kann der Prüfling im Nachhinein sehr stolz auf sich sein.
 
-**geschichte**: jede Prüfung von Claus hatte etwas Ungewöhnliches an sich. zur dan-prpfung habe ich mich daher gezielt auf unerwartezes vorbereitet: jeden (JEDEN!) Gegenstand den ich irgendwie in die Hand genommen habe, habe ich versucht als Waffe zu verwenden. warum: weil Claus einem gerne Dinge in die Hand drückt mit denen man sich verteidigen soll. ich habe Zeitschriften Gabeln Messer Bücher Skateboards, alle möglichen Gegenstände auf ihre selbstverteidigungsmöglichkeiten hin getestet. bei dieser Prüfung entschloss ich Claus, etwas ganz Neues zu machen. er hatte einen Stock und wir mussten eigentlich nur über diesen Stock springen oder uns ducken. ich hatte nachher leicht blaue Schienbeine, und wieder was gelernt: Claus schafft es jeden mal ein zu überraschen und Dinge abzufragen! 
+**Geschichte:** Jede Prüfung von Claus hatte etwas Ungewöhnliches an sich. Auf die Dan-Prüfung habe ich mich daher gezielt auf Unerwartetes vorbereitet: Jeden (JEDEN!) Gegenstand, den ich irgendwie in die Hand genommen habe, habe ich versucht, als Waffe zu verwenden. Warum? Weil Claus einem gerne Dinge in die Hand drückt, mit denen man sich verteidigen soll. Ich habe Zeitschriften, Gabeln, Messer, Bücher, Skateboards – alle möglichen Gegenstände – auf ihre Selbstverteidigungsmöglichkeiten hin getestet. Bei dieser Prüfung entschloss sich Claus, etwas ganz Neues zu machen. Er hatte einen Stock, und wir mussten eigentlich nur über diesen Stock springen oder uns ducken. Ich hatte nachher leicht blaue Schienbeine und wieder etwas gelernt: Claus schafft es jedes Mal, einen zu überraschen und Dinge abzufragen!
 
 ## Ausnahmesituation!
 
-eine Prüfung ist eine Ausnahmesituation. sei dir dessen bewusst, wenn du Prüfer bist und eine Prüfung abnimmst. daher hier einige Hilfen
+Eine Prüfung ist eine Ausnahmesituation. Sei dir dessen bewusst, wenn du Prüfer bist und eine Prüfung abnimmst. Daher hier einige Hilfen:
 
-* bei Beginn der Prüfung haben alle bestanden . (ein Versagen muss man sich mit vielen Fehlern erarbeiten;-) 
-* sei freundlich zu den Prüflingen
-* beruhige nervöse Prüflinge
+* Bei Beginn der Prüfung haben alle bestanden. (Ein Versagen muss man sich mit vielen Fehlern erarbeiten ;-))
+* Sei freundlich zu den Prüflingen.
+* Beruhige nervöse Prüflinge.
 
-halte dir vor Augen, dass manche Prüflinge eine sehr schlechte Nacht hinter sich haben. sie sind nervös und angespannt.
+Halte dir vor Augen, dass manche Prüflinge eine sehr schlechte Nacht hinter sich haben. Sie sind nervös und angespannt.
 
-**geschichte**: auf dem Weg zur braunwirtprüfung traf ich eine Vereinskameradin, nennen wir sie Johanna. für sie stand die gelbgutprüfung an. also ein "kleiner" Gurt. ich fragte nur sonst blaue rein: "und, wie hasch gschlafen?" johanna antwortete: "ganz furchtbar, i hab kein Aug zutan!" daraufhin traute ich mich zu sagen: bei mir war es genauso schlimm . ich konnte überhaupt nicht schlafen vielleicht zwei Stunden. wir haben die Prüfung trotzdem bestanden.
+**Geschichte:** Auf dem Weg zur Braungurtprüfung traf ich eine Vereinskameradin, nennen wir sie Johanna. Für sie stand die Gelbgurtprüfung an, also ein „kleiner“ Gurt. Ich fragte nur so ins Blaue hinein: „Und, wie hasch gschlafen?“ Johanna antwortete: „Ganz furchtbar, i hab kei Aug zutan!“ Daraufhin traute ich mich zu sagen: „Bei mir war es genauso schlimm. Ich konnte überhaupt nicht schlafen, vielleicht zwei Stunden.“ Wir haben die Prüfung trotzdem bestanden.
 
-## gültigkeitsbereich eines gürtels
+## Gültigkeitsbereich eines Gürtels
 
-ein erworbener gürtel habe gilt in der Regel nur innerhalb der Kampfsportart, innerhalb deren er erworben wurde. ein Kickbox Schwarzgurt der hat den Schwarzgurt also nur in Kickboxen, nicht in Judo Aikido oder Thaiboxen. 
+Ein erworbener Gürtel gilt in der Regel nur innerhalb der Kampfsportart, in der er erworben wurde. Ein Kickbox-Schwarzgurt hat den Schwarzgurt also nur im Kickboxen, nicht in Judo, Aikido oder Thaiboxen.
 
-neben den unterschiedlichen Kampfsportarten kann es auch sein dass der Verband ebenfalls ein Unterschied macht. so kann es sein, dass man zwar ein jiu-jitsu-Schwarzgurt hat, aber in einem anderen verein/verband dazu genötigt wird, ein Weißgurt zu tragen.
+Neben den unterschiedlichen Kampfsportarten kann es auch sein, dass der Verband einen Unterschied macht. So kann es sein, dass man zwar einen Jiu-Jitsu-Schwarzgurt hat, aber in einem anderen Verein / Verband dazu genötigt wird, einen Weißgurt zu tragen.
 
-**geschichte**: ein Freund von mir ging in Großbritannien jiujitsu  trainieren. er hat seit Jahren in Schwarzgurt in Jiujitsu . als er auf der Matte stand wurde in klargemacht, dass er gefälligst einen weißen Gurt zu tragen hat
+**Geschichte:** Ein Freund von mir ging in Großbritannien Jiu-Jitsu trainieren. Er hat seit Jahren den Schwarzgurt in Jiu-Jitsu. Als er auf der Matte stand, wurde ihm klargemacht, dass er gefälligst einen weißen Gurt zu tragen hat.
 
-es bleibt dir überlassen, wie du mit der Gürtelfarbe eines  Trainees umgehst, die er in dersrlben kamofsportart erworben hat. 
+Es bleibt dir überlassen, wie du mit der Gürtelfarbe eines Trainees umgehst, die er in derselben Kampfsportart erworben hat.
 
-ich persönlich stehe dazu wie folgt: hat der Trainee den Gürtel rechtmäßig in der kampfsportart erworben (wovon ich ausgehe), dann hat er irgendwann mal eine Urkunde bekommen . und auf dieser Urkunde steht: "der Prüfling hat das Recht und die Pflicht, den xyz-Gürtel zu tragen." 
+Ich persönlich stehe dazu wie folgt: Hat der Trainee den Gürtel rechtmäßig in der Kampfsportart erworben (wovon ich ausgehe), dann hat er irgendwann einmal eine Urkunde bekommen. Und auf dieser Urkunde steht: „Der Prüfling hat das Recht und die Pflicht, den xyz-Gürtel zu tragen.“
 
-in unserer Gruppe darf der Trainee sein Gürtelfarbe natürlich behalten. eine andere Handlung fände ich respektlos gegenüber dem Trainee, der jahrelang trainiert hat, und dessen Trainer, der diesen jahrelang begleitet. beispielsweise bleibt der grüne Gurt grün. der Trainee wird zur nächsten Prüfung zugelassen, wenn er das Niveau für den blaugurt hat. hat er einen guten Stand, so wird es schnell sein. ist der stand nicht so gut, so wird es einfach etwas länger dauern.
+In unserer Gruppe darf der Trainee seine Gürtelfarbe natürlich behalten. Eine andere Handlung fände ich respektlos gegenüber dem Trainee, der jahrelang trainiert hat, und gegenüber dessen Trainer, der ihn jahrelang begleitet hat. Beispielsweise bleibt der grüne Gurt grün. Der Trainee wird zur nächsten Prüfung zugelassen, wenn er das Niveau für den Blaugurt hat. Hat er einen guten Stand, wird das schnell gehen. Ist der Stand nicht so gut, wird es einfach etwas länger dauern.
 
-manche Kampfsportarten sind näher aneinander, sodass ich dann eine Anerkennungsprüfung anbietet. 
+Manche Kampfsportarten liegen näher beieinander, sodass ich dann eine Anerkennungsprüfung anbiete.
 
-## anerkennungsprüfung 
+## Anerkennungsprüfung
 
-bisweilen kann es sinnvoll sein , eine Gürtel Farbe zu überspringen . wenn ein Training schon eine sehr gute Vorkenntnisse in einer anderen Kampfsportart hat bietet es sich manchmal an komme eine gürtelfarbe zum überspringen . 
+Bisweilen kann es sinnvoll sein, eine Gürtelfarbe zu überspringen. Wenn ein Trainee schon sehr gute Vorkenntnisse in einer anderen Kampfsportart hat, bietet es sich manchmal an, eine Gürtelfarbe zu überspringen.
 
-besonders bei einem vereins- oder verbandswechsel bietet sich dies an . manchmal Bände bieten eine Anerkennungsprüfung an. das heißt, die Gürtelfarbe wird einfach überprüft. das ist sehr praktisch, denn so kann ein Trainee seine Gürtelfarbe behalten und muss nicht noch einmal von Null anfangen. weil das wäre ja sehr frustrierend
+Besonders bei einem Vereins- oder Verbandswechsel bietet sich das an. Manche Verbände bieten eine Anerkennungsprüfung an. Das heißt, die Gürtelfarbe wird einfach überprüft. Das ist sehr praktisch, denn so kann ein Trainee seine Gürtelfarbe behalten und muss nicht noch einmal bei null anfangen. Denn das wäre ja sehr frustrierend.
 
-**geschichte** : ich hatte bei einem Trainer bereits den braunen Gürtel erreicht . eine offizielle Auszeichnung in einem Verband hatte ich nicht . als ich dann in einen Verband eintrat habe ich eine sogenannte anerkennungsprüfung gemacht . das heißt der Verband hat mich auf braun nachgeprüft . in dieser **anerkennungsprüfung** wurden grob auch alle Techniken abgefragt die von gelb bis blau abzulegen sind und dann kam eben noch braun drauf . so konnte der Verband sicherstellen , dass ich auch wirklich das Niveau habe , was für braun gut verlangt ist.
+**Geschichte:** Ich hatte bei einem Trainer bereits den braunen Gürtel erreicht. Eine offizielle Auszeichnung in einem Verband hatte ich nicht. Als ich dann in einen Verband eintrat, habe ich eine sogenannte Anerkennungsprüfung gemacht. Das heißt, der Verband hat mich auf Braun nachgeprüft. In dieser **Anerkennungsprüfung** wurden grob auch alle Techniken abgefragt, die von Gelb bis Blau abzulegen sind, und dann kam eben noch Braun drauf. So konnte der Verband sicherstellen, dass ich wirklich das Niveau habe, das für Braun verlangt wird.
 
-## gürtel überspringen
+## Gürtel überspringen
 
-ein Gürtel zu überspringen bedeutet, dass der Trainee eine Gürtelfarbe einfach so erhält. z.B weil der Trainer der Meinung ist, dass the training das Level erreicht hat oder aus irgendeinem anderen Grund. 
+Einen Gürtel zu überspringen bedeutet, dass der Trainee eine Gürtelfarbe einfach so erhält, z. B. weil der Trainer der Meinung ist, dass der Trainee das Level erreicht hat, oder aus irgendeinem anderen Grund.
 
-ich persönlich bin kein Freund von Gürtel überspringen. ich habe dieses Phänomen kennengelernt in einem korrupten Verein. ein Schwarzgurt in Kung Fu hat aus dem Stand den braungurt in Karate bekommen. dies hat auch zu Unmut innerhalb des Vereins geführt. 
+Ich persönlich bin kein Freund davon, Gürtel zu überspringen. Ich habe dieses Phänomen in einem korrupten Verein kennengelernt. Ein Schwarzgurt in Kung Fu hat aus dem Stand den Braungurt in Karate bekommen. Das hat auch zu Unmut innerhalb des Vereins geführt.
 
-in einem Verein, der mit diesem befreundet war, gab es Schwarzegurte, von denen keine aber eine kata könnte. da die Schwarzgurte weiblich waren, gab es natürlich auch Anlass zu diversen Spekulationen.
+In einem Verein, der mit diesem befreundet war, gab es Schwarzgurte, von denen keine einzige eine Kata konnte. Da die Schwarzgurte weiblich waren, gab es natürlich auch Anlass zu diversen Spekulationen.
 
-solltest du als Trainer jemals vor der Wahl stehen, ob du einem Trainee einen höheren Gürtel verleihst, so wähle  bitte eine anerkennungsprüfung.
+Solltest du als Trainer jemals vor der Wahl stehen, ob du einem Trainee einen höheren Gürtel verleihst, wähle bitte eine Anerkennungsprüfung.
 
-**längere geschichte mit moral**: ein bekannte war schon bei mehreren Verein herausgeflogen . er hat es trotzdem geschafft sich zur schwarzgurtprüfung anzumelden. er hat einfach behauptet dass er den braungurt hätte. und aus irgendeinem Grund ist der Verband darauf eingegangen. die schwarzgurtprüfung hat er bestanden. (und da er ein Talent war und fleißig, wahrscheinlich auch sehr gut.) es ist müßig sich zu überlegen ob er diesen Gürtel wirklich verdient hat. ich gebe hier folgendes zu bedenken. er hat nur zwei drei Jahre trainiert bis zu der schwarzgurtprüfung. und aus absoluter Sicht hat er die Prüfung überstanden. aus relativer Sicht hat er den Schwarzgurt meines Erachtens nicht verdient. denn um  einem Schwarzgurt zu erreichen gehört auch ein Weg dazu. und der ist in der Regel über fünf bis sieben Jahre lang. stell dir vor, was für eine Prüfung abgelegt hätte, wenn er diesen Weg tatsächlich gegangen wäre! er wäre in vielen Bereichen doppelt so gut gewesen, hätte viel mehr Wissen aufgebaut! 
+**Längere Geschichte mit Moral:** Ein Bekannter war schon aus mehreren Vereinen herausgeflogen. Er hat es trotzdem geschafft, sich zur Schwarzgurtprüfung anzumelden. Er hat einfach behauptet, dass er den Braungurt hätte. Und aus irgendeinem Grund ist der Verband darauf eingegangen. Die Schwarzgurtprüfung hat er bestanden. (Und da er talentiert und fleißig war, wahrscheinlich auch sehr gut.) Es ist müßig, sich zu überlegen, ob er diesen Gürtel wirklich verdient hat. Ich gebe hier Folgendes zu bedenken: Er hat bis zur Schwarzgurtprüfung nur zwei, drei Jahre trainiert. Aus absoluter Sicht hat er die Prüfung bestanden. Aus relativer Sicht hat er den Schwarzgurt meines Erachtens nicht verdient. Denn zum Erreichen eines Schwarzgurts gehört auch ein Weg dazu. Und der ist in der Regel fünf bis sieben Jahre lang. Stell dir vor, was für eine Prüfung er abgelegt hätte, wenn er diesen Weg tatsächlich gegangen wäre! Er wäre in vielen Bereichen doppelt so gut gewesen und hätte viel mehr Wissen aufgebaut!
 
-er hat eine Abkürzung genommen. aber die war nicht unbedingt gut für ihn. abgesehen davon dass dazu auch eine gehörige kriminelle Energie gehört. denn in diesem Moment begeht man einen Betrug.  kriminelle Energie? ist das nicht übertrieben? es ist ein Anzeichen dafür, dass der trainee ein bisschen auf den falschen Fuß steht. der Trainee von dem ich spreche ist übrigens inzwischen im Gefängnis, denn die Kriminalität hörte nicht bei der erschleichung des schwarzen Gürtels auf.
+Er hat eine Abkürzung genommen. Aber die war nicht unbedingt gut für ihn. Abgesehen davon gehört dazu auch eine gehörige kriminelle Energie. Denn in diesem Moment begeht man einen Betrug. Kriminelle Energie? Ist das nicht übertrieben? Es ist ein Anzeichen dafür, dass der Trainee ein bisschen auf dem falschen Fuß steht. Der Trainee, von dem ich spreche, ist übrigens inzwischen im Gefängnis. Denn die Kriminalität hörte nicht bei der Erschleichung des schwarzen Gürtels auf.
 
-## schwarzer gürtel = parnass der kampfkunst
+## Schwarzer Gürtel = Parnass der Kampfkunst
 
-im Allgemeinen wird davon ausgegangen dass ein Schwarzgurt der höchste Gurt wäre, den man erlangen kann. mit dem Schwarzgurt wäre die Ausbildung eines kampfsportlers abgeschlossen.
+Im Allgemeinen wird davon ausgegangen, dass der Schwarzgurt der höchste Gurt ist, den man erlangen kann. Mit dem Schwarzgurt sei die Ausbildung eines Kampfsportlers abgeschlossen.
 
-das ist insofern korrekt, als der schwarze Gürtel nicht mehr schwärzer werden kann. es ändert sich nur noch die streifenanzahl, und vielleicht wird irgendwann ein Absperrband (rot-weiss) daraus, oder wie auch immer die farbliche Kennzeichnung in der Kampfsportart aussieht.
+Das ist insofern korrekt, als der schwarze Gürtel nicht mehr schwärzer werden kann. Es ändert sich nur noch die Anzahl der Streifen, und vielleicht wird irgendwann ein Absperrband (rot-weiß) daraus – oder wie auch immer die farbliche Kennzeichnung in der Kampfsportart aussieht.
 
-due azsbildung des schülers ist insofern nicht abgeschlossen, als der Schwarzgurt einfach nur der **erste** Schwarzgurt ist. um einen Schwarzgurt erreichen braucht etwa  fünf bis sieben Jahren in einer Kampfsportart (sage ich jetzt einfach mal so). der Weg, den du als Kampfsportler gehst, ist möglicherweise länger als nur diese sieben Jahre 
+Die Ausbildung des Schülers ist insofern nicht abgeschlossen, als der Schwarzgurt einfach nur der **erste** Schwarzgurt ist. Um einen Schwarzgurt zu erreichen, braucht man etwa fünf bis sieben Jahre in einer Kampfsportart (sage ich jetzt einfach mal so). Der Weg, den du als Kampfsportler gehst, ist möglicherweise länger als nur diese sieben Jahre.
 
-wenn du dich mal im Verein umschaust, so wirst du darin Dinosaurier sehen, die die Kampfsportart vielleicht sogar 30 oder 40 Jahre ausüben. und auf diese Personen diese Vorbilder, machen weiterhin Prüfungen.
+Wenn du dich mal im Verein umschaust, wirst du dort Dinosaurier sehen, die die Kampfsportart vielleicht sogar 30 oder 40 Jahre ausüben. Und auch diese Personen, diese Vorbilder, machen weiterhin Prüfungen.
 
-es gibt bei den schwarzgurten weitere Unterteilungen. diese heißen bei japanischen Kampfsportarten beispielsweise "Dan". nach den farbgurten gibt es noch 10 weitere Gurte zu erringen . realistischerweise kommt man bis zum 4. oder 5. Dan, nur in Ausnahmefällen wird ein höherer Gürtel verliehen. 
+Es gibt bei den Schwarzgurten weitere Unterteilungen. Diese heißen bei japanischen Kampfsportarten beispielsweise „Dan“. Nach den Farbgurten gibt es noch 10 weitere Gurte zu erringen. Realistischerweise kommt man bis zum 4. oder 5. Dan, nur in Ausnahmefällen wird ein höherer Grad verliehen.
 
-## die glücklichste Zeit
+## Die glücklichste Zeit
 
-es gibt ein doofes Phänomen, was gürtelfarben betrifft. je mehr du trainierst, je höher du in den Gürtel Farben steigst desto mehr weißt du über die Kampfsportart und desto mehr eigene Fehler wirst du wahrnehmen.
+Es gibt ein doofes Phänomen, was Gürtelfarben betrifft: Je mehr du trainierst und je höher du in den Gürtelfarben steigst, desto mehr weißt du über die Kampfsportart und desto mehr eigene Fehler nimmst du wahr.
 
-die schönste Zeit ist die Zeit in der Unterstufe, als Gelbgurt, als orangegurt als Grüngurt. es werden kaum Ansprüche an eingestellt. die Lernkurve ist noch so hoch und steil, dass in jedem Training neues Wissen erworben wird. 
+Die schönste Zeit ist die Zeit in der Unterstufe, als Gelbgurt, als Orangegurt, als Grüngurt. Es werden kaum Ansprüche an einen gestellt. Die Lernkurve ist noch so hoch und steil, dass in jedem Training neues Wissen erworben wird.
 
-**geschichte**: zu dieser Zeit war ich persönlich am glücklichsten . meine beste Prüfung war die braungutprüfung bei Claus, auf die ich noch heute stolz bin. alle anderen Prüfung danach waren eingedrückt. denn jetzt sehe ich Fehler, die ich mache. diese Fehler habe ich früher auch gemacht, aber ich habe sie schlichtweg nicht gesehen. oh glücklich ist die Zeit der Unwissenheit!
+**Geschichte:** Zu dieser Zeit war ich persönlich am glücklichsten. Meine beste Prüfung war die Braungurtprüfung bei Claus, auf die ich noch heute stolz bin. Alle Prüfungen danach waren getrübt. Denn jetzt sehe ich die Fehler, die ich mache. Diese Fehler habe ich früher auch gemacht, aber ich habe sie schlichtweg nicht gesehen. Oh glücklich ist die Zeit der Unwissenheit!
 
 ## Prüfungsabschluss
 
-am Ende einer Prüfung erfolgt die Verleihung einer Urkunde und gegebenenfalls des Gürtels. 
+Am Ende einer Prüfung erfolgt die Verleihung einer Urkunde und gegebenenfalls des Gürtels.
 
-der Trainer hat nun die möglichkeit, euch Prüflinge zu loben und einzelne Aktionen der Prüflinge hervorzuheben. 
+Der Trainer hat nun die Möglichkeit, die Prüflinge zu loben und einzelne Aktionen der Prüflinge hervorzuheben.
 
-du bist der trainer?  mache dir Notizen, wofür du den prüfling loben kannst. so kannst du jeden Prüfling noch einmal in Erinnerung rufen, was er an einer bestimmten Stelle geleistet hat
+Du bist der Trainer? Mach dir Notizen, wofür du den Prüfling loben kannst. So kannst du jedem Prüfling noch einmal in Erinnerung rufen, was er an einer bestimmten Stelle geleistet hat.
 
-auch Kritik und Anregungen kannst du hier anbringen. hier kannst du den Fokus darauf legen, welche Bereiche des Kampfsports der Prüfling noch ein bisschen vertiefen sollte.
+Auch Kritik und Anregungen kannst du hier anbringen. Du kannst den Fokus darauf legen, welche Bereiche des Kampfsports der Prüfling noch ein bisschen vertiefen sollte.
 
-===
+---
 
-eine prüfung ist in der regel teamarbeit. je besser dein partner und du aufeinander abgestimmt sind, desto flüssiger wird es. 
+Eine Prüfung ist in der Regel Teamarbeit. Je besser dein Partner und du aufeinander abgestimmt seid, desto flüssiger wird es.
 
-im nächsten kapitel erfährst du Grundlegendes über das körperliche verhältnis zweier partner und wie du mit grossen körperlichen unterschieden umgehst. 
-
-
-
-
-
-
-
-
-
-
-
+Im nächsten Kapitel erfährst du Grundlegendes über das körperliche Verhältnis zweier Partner und wie du mit großen körperlichen Unterschieden umgehst.

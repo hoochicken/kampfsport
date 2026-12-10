@@ -12,7 +12,7 @@ Wenn du schon Kampfsporterfahrung hast, wird es dir wesentlich leichter fallen, 
 
 Wenn du ganz neu im Kampfsport bist, prasseln all diese Dinge gleichzeitig auf dich ein: neue Techniken, unbekannte Menschen, unbekannte Gruppendynamiken und ein Trainingsablauf, den du noch nicht einschätzen kannst.
 
-wenn du noch keine Erfahrung mit Gruppen besitzt, zu helfen dir die folgenden Abschnitte, dich bewusst und planvoll in einer neuen Gruppe einzufinden
+Wenn du noch keine Erfahrung mit Gruppen hast, helfen dir die folgenden Abschnitte, dich bewusst und planvoll in einer neuen Gruppe einzufinden.
 
 ## Die Gruppe der anderen
 
@@ -43,35 +43,35 @@ Deine ersten Trainingseinheiten sind auch eine Art Gruppentest. Wie geht die Gru
 
 **Schlechtes Beispiel**: Eine Schülerin hatte Angst, bei uns zum Training zu kommen. Sie hatte vorher woanders trainiert und war dort sehr schlecht behandelt worden. Schließlich war sie ja auch nur eine Frau. Dort wurde sehr viel Wert auf Kämpfen, Sparring und „Leistung“ gelegt – was auch immer die unter Leistung verstehen. Sie ist dabei vollkommen untergegangen. Freundlich war man dort jedenfalls nicht.
 
-**Gutes Beispiel**: Ich war ganz neu in der Gruppe. Total unsicher war ich, und das habe ich nicht einmal gemerkt. Der Trainer hat sich sofort meinen Namen gemerkt und mich direkt angesprochen. Selbst nach dem Training kannte er meinen Namen noch. Dadurch habe ich mich wertgeschätzt gefühlt. danke, Henri!
+**Gutes Beispiel**: Ich war ganz neu in der Gruppe. Total unsicher war ich, und das habe ich nicht einmal gemerkt. Der Trainer hat sich sofort meinen Namen gemerkt und mich direkt angesprochen. Selbst nach dem Training kannte er meinen Namen noch. Dadurch habe ich mich wertgeschätzt gefühlt. Danke, Henri!
 
 Meine Trainingspartner haben mich von der ersten Stunde an beim Erlernen der schwierigen Jiu-Jitsu-Techniken unterstützt. Dafür vielen herzlichen Dank! Nur mit euch ist es möglich, dass wir so weit kommen!
 
 ## Die ideale Gruppe
 
-Die ideale Gruppe besteht aus netten Mitgliedern. 
+Die ideale Gruppe besteht aus netten Mitgliedern.
 
-Vor dem Training: 
+Vor dem Training:
 
-* Sie grüßen dich, geben dir die Hand 
-* sie fragen dich, was du bisher gemacht hast. 
-* sie helfen dir, die Räumlichkeiten kennenzulernen: Umkleide, Toilette Dusche, und den Trainingsraum. 
+* Sie grüßen dich und geben dir die Hand.
+* Sie fragen dich, was du bisher gemacht hast.
+* Sie helfen dir, die Räumlichkeiten kennenzulernen: Umkleide, Toilette, Dusche und den Trainingsraum.
 
-während des trainings: 
+Während des Trainings:
 
-* kümmern sich um dich
-* erklären dir Techniken
-* sie geben dir Tipps 
-* helfen dir beim Verstehen von "Ritualen", wie bei Verbeugung in traditionellen Kampfsportarten
+* Sie kümmern sich um dich.
+* Sie erklären dir Techniken.
+* Sie geben dir Tipps.
+* Sie helfen dir beim Verstehen von „Ritualen“, wie der Verbeugung in traditionellen Kampfsportarten.
 
-nach dem Training 
+Nach dem Training:
 
-* Schleusen dich wieder in die Umkleide und die Dusche
-* erklären dir, dass sie sich freuen, dich wiederzusehen
+* Sie lotsen dich wieder in die Umkleide und die Dusche.
+* Sie sagen dir, dass sie sich freuen, dich wiederzusehen.
 
-**Tipp für dich als Leitender** (Vereinsvorstand, Kampfsportschule Inhaber): Dies ist ein bisschen eine Gebrauchsanweisung, wie du neue Mitglieder dich heimisch fühlen lässt. So werden  Neuankömmlinge in ihrer Unsicherheit gut aufgefangen, fühlen sich wohl und werden auch (u. a. zahlendes) Mitglied. Durch ein nettes, rücksichtsvolles Miteinander! 
+**Tipp für dich als Leitender** (Vereinsvorstand, Inhaber einer Kampfsportschule): Das ist ein bisschen eine Gebrauchsanweisung, wie du neuen Mitgliedern das Gefühl gibst, heimisch zu sein. So werden Neuankömmlinge in ihrer Unsicherheit gut aufgefangen, fühlen sich wohl und werden auch (u. a. zahlende) Mitglieder. Durch ein nettes, rücksichtsvolles Miteinander!
 
-wenn du zu viel zu tun hast als Trainer: übertrage einfach eine Aufgabe an einen trainee. idealerweise ist der Trainee gleichen Geschlecht so dass sie miteinander in die Umkleide gehen können und dort die Betreuung weiterläuft
+Wenn du als Trainer zu viel zu tun hast: Übertrage diese Aufgabe einfach an einen Trainee. Idealerweise hat der Trainee das gleiche Geschlecht, sodass beide miteinander in die Umkleide gehen können und die Betreuung dort weiterläuft.
 
 ## Biestige Gruppe
 
@@ -83,15 +83,15 @@ Denk daran: Du hast immer die Möglichkeit, einfach zu gehen. Wenn sie dich nich
 
 Ich wünsche dir, dass die Gruppe, in die du kommst, nett ist, dich freundlich aufnimmt und dich an die Hand nimmt.
 
-**geschichte**: zu meiner Handvoll Zeit bin ich in Freiburg in eine neue Mannschaft gekommen. die Mannschaft ist mit mir einfach schlecht umgegangen. es gab Leistungsträger, alle anderen waren buchstäblich die Hütchen die aufgestellt wurden an denen die anderen trainieren dürfen. selten habe ich mich so unwillkommen gefühlt. aus heutiger Sicht würde ich sofort aus diesem Team austreten
+**Geschichte:** Zu meiner Handballzeit bin ich in Freiburg in eine neue Mannschaft gekommen. Die Mannschaft ist mit mir einfach schlecht umgegangen. Es gab Leistungsträger, alle anderen waren buchstäblich die Hütchen, die aufgestellt wurden und an denen die anderen trainieren durften. Selten habe ich mich so unwillkommen gefühlt. Aus heutiger Sicht würde ich sofort aus diesem Team austreten.
 
 ## Zwei Mal schauen
 
 Wenn du unsicher bist, kannst du selbst einiges tun, um leichter in der Gruppe anzukommen.
 
-**Zwei mal testen**: gib dem Training eine Chance. Es kann sein, dass beim ersten Mal ein fauler Apfel dabei war (also jemand, der dich schlecht behandelt). Das gibt sich vielleicht, wenn du zwei oder dreimal zum Probetraining kommst. Dann kannst du die Gruppe genauer einschätzen. 
+**Zweimal testen:** Gib dem Training eine Chance. Es kann sein, dass beim ersten Mal ein fauler Apfel dabei war (also jemand, der dich schlecht behandelt hat). Das gibt sich vielleicht, wenn du zwei- oder dreimal zum Probetraining kommst. Dann kannst du die Gruppe genauer einschätzen.
 
-Damit kannst du gegebenenfalls fehlerhafte erste Eindrücke korrigieren. vielleicht ist die Gruppe viel netter, als der erste Eindruck verheisst ... oder umgekehrt. 
+Damit kannst du gegebenenfalls einen falschen ersten Eindruck korrigieren. Vielleicht ist die Gruppe viel netter, als der erste Eindruck verheißt … oder umgekehrt.
 
 Erfahrungsgemäß verbringt man mit dieser Trainingsgruppe viel Zeit. Idealerweise ist es eine Zeit unter Freunden. Du solltest dich also grundsätzlich wohlfühlen.
 
@@ -99,7 +99,7 @@ Erfahrungsgemäß verbringt man mit dieser Trainingsgruppe viel Zeit. Idealerwei
 
 Viele Menschen wissen ganz selbstverständlich, wie man sich in eine Gruppe einfindet. Für manche ist das aber eine Herausforderung. Die folgenden Maßnahmen helfen dir, in einer Gruppe gut anzukommen.
 
-**Lege dir Fragen zurecht, zum Beispiel:
+**Lege dir Fragen zurecht**, zum Beispiel:
 
 - Wo ist die Umkleide?
 - Wo ist die Toilette?
@@ -115,13 +115,13 @@ Sei entspannt. Niemand erwartet etwas von dir, und du musst dich nicht unter Dru
 
 **Härte zeigen? Bitte nicht!**
 
-Manchmal geht man extra hart ins Training, weil man beweisen will, dass man es in der Gruppe schafft. Das kennst du vielleicht selbst: du bist dann so unsicher, dass du zu hart trainierst.
+Manchmal geht man extra hart ins Training, weil man beweisen will, dass man es in der Gruppe schafft. Das kennst du vielleicht selbst: Du bist dann so unsicher, dass du zu hart trainierst.
 
 (Ich sollte es eigentlich besser wissen. Trotzdem bin ich manchmal so unsicher, dass es mir immer wieder passiert. Das ist doof und auch gefährlich.)
 
-wenn du Härte an dir bemerkst,  sage dann zum Beispiel:
+Wenn du Härte an dir bemerkst, sag zum Beispiel:
 
-„Entschuldigung, das war zu hart. Ich bin gerade so nervös, dass ich zu hart trainiere. Das tut mir leid. Ich mache jetzt lockerer.“
+> „Entschuldigung, das war zu hart. Ich bin gerade so nervös, dass ich zu hart trainiere. Das tut mir leid. Ich mache jetzt lockerer.“
 
 Damit weiß der andere, dass keine böse Absicht dahintersteckt. Und das ist wichtig!
 
@@ -164,16 +164,16 @@ Bei den ersten Probetrainings kannst du dir folgende Fragen stellen. Diese und a
 - Ist der Trainingsraum sicher, soweit du das beurteilen kannst?
 - Ist der Trainingsraum mit Matten ausgelegt?
 - Stehen scharfe oder harte Gegenstände herum?
-- wie sauber und hygienisch ist es?
+- Wie sauber und hygienisch ist er?
 
-**generell** 
+**Generell**
 
-* fühlst du dich in der Gruppe wohl? 
-* fühlst du dich sicher?
+- Fühlst du dich in der Gruppe wohl?
+- Fühlst du dich sicher?
 
-**geschichte**: ich war zu einem Probetraining bei einer Gruppe. der Meister hat vorbei geschaut und ich hatte gleich ein komisches Gefühl. ich dachte aber: nein nicht so wichtig,jeder hat eine Chance verdient das ist nur ein komischer Eindruck, den ich auch mit nichts belegen konnte. drei Jahre später wurde ich sexuell belästigt. ob das in einem Zusammenhang steht kann ich nicht sagen. aber irgendwie habe ich von Anfang an gerochen.
+**Geschichte:** Ich war bei einer Gruppe zum Probetraining. Der Meister hat vorbeigeschaut, und ich hatte gleich ein komisches Gefühl. Ich dachte aber: Nein, nicht so wichtig, jeder hat eine Chance verdient. Das ist nur ein komischer Eindruck, den ich auch mit nichts belegen kann. Drei Jahre später wurde ich sexuell belästigt. Ob das in einem Zusammenhang steht, kann ich nicht sagen. Aber irgendwie habe ich es von Anfang an gerochen.
 
-===
+---
 
-+ übergang nächstes kapitel
+* Übergang nächstes Kapitel
 

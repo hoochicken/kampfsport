@@ -1,294 +1,181 @@
 # Intervalltraining / Tabatas
 
-Intervalltraining zeichnet sich dadurch aus, dass auf eine aktive Belastungsphase  eine Pause erfolgt. du hast also einen Wechsel von belastungs- und pausenintervallen. 
+Intervalltraining zeichnet sich dadurch aus, dass auf eine aktive Belastungsphase eine Pause folgt. Du hast also einen Wechsel von Belastungs- und Pausenintervallen.
 
-die Pausen sind unvollständige Pausen . das heißt das neue Intervall beginnt, bevor der Körper wieder in den vollständigen Ruhestand zurückgekehrt ist messbar an hat Puls). eine nicht lohnende Pause kann z.B 10 oder 20 Sekunden sein
+Die Pausen sind unvollständige Pausen. Das heißt, das neue Intervall beginnt, bevor der Körper wieder vollständig in den Ruhezustand zurückgekehrt ist (messbar am Puls). Eine nicht lohnende Pause kann z. B. 10 oder 20 Sekunden lang sein.
 
-die Belastung kann, also die eigentliche Trainingsübung, kannst du frei wählen. hier bieten sich an 
+Die Belastung, also die eigentliche Trainingsübung, kannst du frei wählen. Hier bieten sich an:
 
-* Kraftübungen 
-* eigengewichtsübungen 
-* Kettlebell Übungen 
-* Partnerübungen, z.B fifty-fifty-Ringerspiel
-* Atemis auf pratzen
+* Kraftübungen
+* Eigengewichtsübungen
+* Kettlebell-Übungen
+* Partnerübungen, z. B. Fifty-fifty-Ringerspiel
+* Atemis auf Pratzen
 
-Hinweis: die wiederholungsmethode weist im unterschied dazu eine ä lohnende Pause auf,ä. diese führt zur vollständigen Erholung des Pulses und braucht z.B. 2 Minuten
+Hinweis: Die Wiederholungsmethode weist im Unterschied dazu eine „lohnende Pause“ auf. Diese führt zur vollständigen Erholung des Pulses und dauert z. B. 2 Minuten.
 
-Beispiel Seilsprungen
+**Beispiel Seilspringen**
 
-* Wiederholungsmethode: die Dauer des Intervalls ist 1 Minute, **maximale anstrengung**. danach wartest du 2 minuten . dann fängt das neue set an.
-* intervalmethode: die Dauer des Intervalls ist 1 Minute, **mittlere anstrengung**. danach wartest du 10 sekunden . dann fängt das neue set an.
+* **Wiederholungsmethode:** Die Dauer des Intervalls ist 1 Minute, **maximale Anstrengung**. Danach wartest du 2 Minuten. Dann fängt das neue Set an.
+* **Intervallmethode:** Die Dauer des Intervalls ist 1 Minute, **mittlere Anstrengung**. Danach wartest du 10 Sekunden. Dann fängt das neue Set an.
 
-**sicherheit**
+**Sicherheit**
 
-es gibt jedoch Einschränkungen aus meiner Sicht, was die Übungen betrifft. der Fokus der Übungen liegt darauf, Techniken mit großer Kraft auszuüben. die Technik wird darunter leiden. daraus folgt mache niemals gefährliche Übungen im Intensiven Intervalltraining: 
+Es gibt aus meiner Sicht jedoch Einschränkungen, was die Übungen betrifft. Der Fokus der Übungen liegt darauf, Techniken mit großer Kraft auszuführen. Die Technik wird darunter leiden. Daraus folgt: Mache niemals gefährliche Übungen im intensiven Intervalltraining:
 
 * KEINE Würfe
-* KEINE Atemi/Schläge 
+* KEINE Atemi/Schläge
 
-Hintergrund: wird eine derartige Technik verwaschen ausgeführt, kann es sein dass du z.B bei einem Schulterwurf den anderen auf dem Kopf stellst. dann sitzt der nachher im Rollstuhl. daher gilt: **keine gefährlichen Techniken auf Zeit!!**
+Hintergrund: Wird eine derartige Technik verwaschen ausgeführt, kann es sein, dass du z. B. bei einem Schulterwurf den anderen auf den Kopf stellst. Dann sitzt er nachher im Rollstuhl. Daher gilt: **Keine gefährlichen Techniken auf Zeit!!**
 
-## intensive intervallmethode
+## Intensive Intervallmethode
 
-die intensive Intervallmethode hat er Belastungsphasen Punkt dadurch ist es möglich in einem sehr hohen Intensitätsbereich zu trainieren, zwischen 80 und 95%.
+Die intensive Intervallmethode hat kürzere Belastungsphasen. Dadurch ist es möglich, in einem sehr hohen Intensitätsbereich zu trainieren, zwischen 80 und 95 %.
 
-**beispiele kraft-ausdauer**
+**Beispiel Kraftausdauer**
 
-* 50 sek Belastung
-* 10 sek Pause
-* <= dieses Intervall 10x
+* 50 s Belastung
+* 10 s Pause
+* ⇐ dieses Intervall 10×
 
 **Training Allround**
 
-* 50 sek Kniebeugen
-* 10 sek - 
-* 50 sek Liegestütz
-* 10 sek - 
-* 50 sek Bauchaufzüge
-* 10 sek - 
-* <= dieses Set 3x 
+* 50 s Kniebeugen
+* 10 s –
+* 50 s Liegestütze
+* 10 s –
+* 50 s Bauchaufzüge
+* 10 s –
+* ⇐ dieses Set 3×
 
 **Training Sandsack**
 
-* 30 sek Jab, Punch
-* 10 sek - 
-* 30 sek Haken li, re
-* 10 sek - 
-* 30 sek Jab, Punch, Abtauchen, Uppercut li, LKre
-* 10 sek - 
-* <= dieses Set 3x 
+* 30 s Jab, Punch
+* 10 s –
+* 30 s Haken li, re
+* 10 s –
+* 30 s Jab, Punch, Abtauchen, Uppercut li, re
+* 10 s –
+* ⇐ dieses Set 3×
 
-## tabata - spezielles intensives intervall
+## Tabata – spezielles intensives Intervall
 
-besonders beliebt ist in den letzten paar Jahren der sogenannte Tabata geworden. dieser Tabata ist wie folgt festgelegt
+Besonders beliebt ist in den letzten Jahren der sogenannte Tabata geworden. Ein Tabata ist wie folgt festgelegt:
 
-* 20 sek belastung
-* 10 sek Pause
+* 20 s Belastung
+* 10 s Pause
 
-<= das ganze Intervall zu 8 Sets. ein Tabata umfasst damit etwa 4 Minuten.
+⇐ das ganze Intervall in 8 Sets. Ein Tabata dauert damit etwa 4 Minuten.
 
-mit den einzelnen Intervallen kannst Übungen deiner Wahl verknüpfen. denn hier hast du die Wahl:
+Mit den einzelnen Intervallen kannst du Übungen deiner Wahl verknüpfen. Hier hast du die Wahl:
 
-* **8x dieselbe übung**: dies bedeutet das acht Mal dieselbe Muskelgruppe angesprochen wird. das ist sehr anstrengend für die entsprechende Muskelgruppe.
-* **4x2 verschiedene Übungen**: ist immer noch recht anstrengend für die beiden Muskelgruppen. diese werden immer alternierend quasi angesprochen. auch dieses Training ist sehr intensiv
-* **2x4 verschiedene Übungen** und **8 verschiedene Übungen**: durch die verschiedenen Übungen werden in der Regel verschiedene Mustergruppen angesprochen. idealerweise baust du den Tabata so auf dass abwechselnd Beine Arme und Rumpf angesprochen werden. dadurch kannst du in allen Übungen nahezu 100% geben
+* **8 × dieselbe Übung:** Das bedeutet, dass achtmal dieselbe Muskelgruppe angesprochen wird. Das ist sehr anstrengend für die entsprechende Muskelgruppe.
+* **4 × 2 verschiedene Übungen:** Das ist immer noch recht anstrengend für die beiden Muskelgruppen. Diese werden quasi abwechselnd angesprochen. Auch dieses Training ist sehr intensiv.
+* **2 × 4 verschiedene Übungen** und **8 verschiedene Übungen:** Durch die verschiedenen Übungen werden in der Regel verschiedene Muskelgruppen angesprochen. Idealerweise baust du den Tabata so auf, dass abwechselnd Beine, Arme und Rumpf angesprochen werden. Dadurch kannst du in allen Übungen nahezu 100 % geben.
 
-**Training 8x1 Burpie**
+**Training 8 × 1 Burpee**
 
-* 20 sek Burpies
-* 10 sek -
-* <= zu 8 sets
+* 20 s Burpees
+* 10 s –
+* ⇐ in 8 Sets
 
-**Training 4x2**
+**Training 4 × 2**
 
-* 20 sek Mountain climber (Bauch, Beine)
-* 10 sek -
-* 20 sek Brustschwimmen (Rücken, Arme)
-* 10 sek -
-* <= zu 4 Sets
+* 20 s Mountain Climber (Bauch, Beine)
+* 10 s –
+* 20 s Brustschwimmen (Rücken, Arme)
+* 10 s –
+* ⇐ in 4 Sets
 
-**Training 2x4**
+**Training 2 × 4**
 
-* 20 sek Lounges (Beine)
-* 10 sek -
-* 20 sek Reverse Push-ups (Arme, Bauch)
-* 10 sek -
-* 20 sek Superman (Rücken, Arme)
-* 10 sek -
-* 20 sek 
-* 10 sek - Seitenstütz (Bauch lateral)
-* <= zu 2 Sets
+* 20 s Lunges (Beine)
+* 10 s –
+* 20 s Reverse Push-ups (Arme, Bauch)
+* 10 s –
+* 20 s Superman (Rücken, Arme)
+* 10 s –
+* 20 s Seitstütz (Bauch lateral)
+* 10 s –
+* ⇐ in 2 Sets
 
-## Extensive intervalle
+## Extensive Intervalle
 
-extensiver Intervalle haben längere Belastungsphasen. beispielsweise ist denkbar eine 5-minuten-belastung mit dem Springseil und dann 30 Sekunden Pause. 
+Extensive Intervalle haben längere Belastungsphasen. Denkbar ist beispielsweise eine 5-minütige Belastung mit dem Springseil und dann 30 Sekunden Pause.
 
 **Seil**
 
 * 5 min Seilspringen
-* 30 sek -
-* <= zu 10 Sets
+* 30 s –
+* ⇐ in 10 Sets
 
-**die dreckigen 300**
+**Die dreckigen 300**
 
-diese dreckigen 300 sind in 10-12 Minuten durchführbar. sie eignet sich daher für einen Tag, an dem Du eigentlich gar keine Zeit hast zum Training.
+Die dreckigen 300 sind in 10–12 Minuten durchführbar. Sie eignen sich daher für einen Tag, an dem du eigentlich gar keine Zeit für das Training hast.
 
-* die ersten 100
-    * 25 Liegestütz
+* Die ersten 100
+    * 25 Liegestütze
     * 25 Kniebeugen
-    * 25 Liegestütz
+    * 25 Liegestütze
     * 25 Kniebeugen
-* die zweiten 100
+* Die zweiten 100
     * 25 Dips
-    * 25 Knee-taps, d. h. Laufen auf der Stelle mit hochgezogenen Knien
+    * 25 Knee Taps, d. h. Laufen auf der Stelle mit hochgezogenen Knien
     * 25 Dips
     * 25 Kniebeugen
-* die dritten 100
+* Die dritten 100
     * 25 Klappmesser (o. Bauchaufzüge)
-    * 25 Burpies
+    * 25 Burpees
     * 25 Klappmesser
-    * 25 Burpies
+    * 25 Burpees
 
-# Netflix-Training
+## Netflix-Training
 
-koordinatons und balance übungen, statische halteübungen
+Koordinations- und Balanceübungen, statische Halteübungen
 
-auch vor dem Bildschirm kannst du wunderbar Üben. der Fokus ist dann weniger auf Koordination als auf Kraft und langsamer Bewegung. die volle Wirksamkeit entfaltet das Training natürlich ohne Ablenkung. wenn du aber mal was Gemütliches machen willst helfen dir diese Übungen, die einen statischen Blick nach vorne haben und nicht zu sehres Gehoppel sind.
+Auch vor dem Bildschirm kannst du wunderbar üben. Der Fokus liegt dann weniger auf Koordination als auf Kraft und langsamen Bewegungen. Die volle Wirksamkeit entfaltet das Training natürlich ohne Ablenkung. Wenn du aber mal etwas Gemütliches machen willst, helfen dir diese Übungen, bei denen der Blick statisch nach vorne geht und die nicht zu viel Gehoppel sind.
 
-grundsätzlich gibt es zwei Positionen bei Bildschirm:
+Grundsätzlich gibt es zwei Positionen für den Bildschirm:
 
 * vertikal an der Wand dir gegenüber
-* horizontal vor dir auf dem Boden liegt
+* horizontal vor dir auf dem Boden liegend
 
-## vertikaler Bildschirm
+### Vertikaler Bildschirm
 
-der vertikale Bildschirm ist ideal, um die Bewegungslehre zu trainieren. gleichzeitig ist es ein Anreiz, den Blick immer oben zu halten. dadurch trainierst du den Blick nach vorne zum Gegner.
+Der vertikale Bildschirm ist ideal, um die Bewegungslehre zu trainieren. Gleichzeitig ist er ein Anreiz, den Blick immer oben zu halten. Dadurch trainierst du den Blick nach vorne zum Gegner.
 
-**aufwärmen**
+**Aufwärmen**
 
-die folgenden Übungen jeweils 10 Wiederholungen durchführen, davon insgesamt 5 Sets; für ein schnelles Workout nimm fünf Wiederholungen in fünf Sätzen
+Die folgenden Übungen jeweils mit 10 Wiederholungen durchführen, insgesamt 5 Sets. Für ein schnelles Workout nimm fünf Wiederholungen in fünf Sätzen.
 
-* arme kreisen
-* beine svhwingen
-* Bein schwingen zum Diagonalen Hand
-* Scapula-Pushups = Liegestützen mit Schulterkreisen*
-* laangsames anfroschen* (vor und zurückspringen)
-* Bergsteigen*
+* Arme kreisen
+* Beine schwingen
+* Bein zur diagonalen Hand schwingen
+* Scapula-Push-ups = Liegestütze mit Schulterkreisen\*
+* Langsames Anfroschen\* (vor- und zurückspringen)
+* Bergsteigen\*
 
-*) diese übungen auf dem Boden langsam unkontrolliert ausführen, gewicht eher auf händen zur Kräftigung des Oberkörpers
+\*) Diese Übungen auf dem Boden langsam und kontrolliert ausführen, Gewicht eher auf den Händen zur Kräftigung des Oberkörpers.
 
-**atemi**
+**Atemi**
 
-diese Kombinationen jeweils 5 Wiederholungen linksseitig, 5 Wiederholungen rechtzeitig, das ganze in 5 Sätzen
+Diese Kombinationen jeweils mit 5 Wiederholungen linksseitig und 5 Wiederholungen rechtsseitig, das Ganze in 5 Sätzen:
 
-* jab, punch
-* jab, punch, hook-FH
-* jab, punch, lowkick-SH
-* 6schläge: jab, punch, middle kick-FH
-jab, punch, hokk-FH, hook-SH, Uppercut-FH, uppercut-SH
+* Jab, Punch
+* Jab, Punch, Hook FH
+* Jab, Punch, Lowkick SH
+* Jab, Punch, Middle-Kick FH
+* 6 Schläge: Jab, Punch, Hook FH, Hook SH, Uppercut FH, Uppercut SH
 * Sidekick aus seitlicher Kampfstellung
 
 **Stellungen**
 
-* flamingo
-* grosse Pferdestellung / kiba datchi
+* Flamingo
+* Große Pferdestellung / Kiba-dachi
 
-**deine Kobinationen**
+**Deine Kombinationen**
 
-führe deine lieblingskombination aus in 5 Wiederholungen auf beiden Seiten zu 5 Sets
+Führe deine Lieblingskombination mit 5 Wiederholungen auf beiden Seiten in 5 Sets aus:
 
-* lieblingskombination "normal"
-* lieblingkombi mit bunkai
-
-
-
-
-# Netflix-Training
-
-koordinatons und balance übungen, statische halteübungen
-
-auch vor dem Bildschirm kannst du wunderbar Üben. der Fokus ist dann weniger auf Koordination als auf Kraft und langsamer Bewegung. die volle Wirksamkeit entfaltet das Training natürlich ohne Ablenkung. wenn du aber mal was Gemütliches machen willst helfen dir diese Übungen, die einen statischen Blick nach vorne haben und nicht zu sehres Gehoppel sind.
-
-grundsätzlich gibt es zwei Positionen bei Bildschirm:
-
-* vertikal an der Wand dir gegenüber
-* horizontal vor dir auf dem Boden liegt
-
-## vertikaler Bildschirm
-
-der vertikale Bildschirm ist ideal, um die Bewegungslehre zu trainieren. gleichzeitig ist es ein Anreiz, den Blick immer oben zu halten. dadurch trainierst du den Blick nach vorne zum Gegner.
-
-**aufwärmen**
-
-die folgenden Übungen jeweils 10 Wiederholungen durchführen, davon insgesamt 5 Sets; für ein schnelles Workout nimm fünf Wiederholungen in fünf Sätzen
-
-* arme kreisen
-* beine svhwingen
-* Bein schwingen zum Diagonalen Hand
-* Scapula-Pushups = Liegestützen mit Schulterkreisen*
-* laangsames anfroschen* (vor und zurückspringen)
-* Bergsteigen*
-
-*) diese übungen auf dem Boden langsam unkontrolliert ausführen, gewicht eher auf händen zur Kräftigung des Oberkörpers
-
-**atemi**
-
-diese Kombinationen jeweils 5 Wiederholungen linksseitig, 5 Wiederholungen rechtzeitig, das ganze in 5 Sätzen
-
-* jab, punch
-* jab, punch, hook-FH
-* jab, punch, lowkick-SH
-* 6schläge: jab, punch, middle kick-FH
-jab, punch, hokk-FH, hook-SH, Uppercut-FH, uppercut-SH
-* Sidekick aus seitlicher Kampfstellung
-
-**Stellungen**
-
-* flamingo
-* grosse Pferdestellung / kiba datchi
-
-**deine Kobinationen**
-
-führe deine lieblingskombination aus in 5 Wiederholungen auf beiden Seiten zu 5 Sets
-
-* lieblingskombination "normal"
-* lieblingkombi mit bunkai
-
-
-
-
-# Netflix-Training
-
-koordinatons und balance übungen, statische halteübungen
-
-auch vor dem Bildschirm kannst du wunderbar Üben. der Fokus ist dann weniger auf Koordination als auf Kraft und langsamer Bewegung. die volle Wirksamkeit entfaltet das Training natürlich ohne Ablenkung. wenn du aber mal was Gemütliches machen willst helfen dir diese Übungen, die einen statischen Blick nach vorne haben und nicht zu sehres Gehoppel sind.
-
-grundsätzlich gibt es zwei Positionen bei Bildschirm:
-
-* vertikal an der Wand dir gegenüber
-* horizontal vor dir auf dem Boden liegt
-
-## vertikaler Bildschirm
-
-der vertikale Bildschirm ist ideal, um die Bewegungslehre zu trainieren. gleichzeitig ist es ein Anreiz, den Blick immer oben zu halten. dadurch trainierst du den Blick nach vorne zum Gegner.
-
-**aufwärmen**
-
-die folgenden Übungen jeweils 10 Wiederholungen durchführen, davon insgesamt 5 Sets; für ein schnelles Workout nimm fünf Wiederholungen in fünf Sätzen
-
-* arme kreisen
-* beine svhwingen
-* Bein schwingen zum Diagonalen Hand
-* Scapula-Pushups = Liegestützen mit Schulterkreisen*
-* laangsames anfroschen* (vor und zurückspringen)
-* Bergsteigen*
-
-*) diese übungen auf dem Boden langsam unkontrolliert ausführen, gewicht eher auf händen zur Kräftigung des Oberkörpers
-
-**atemi**
-
-diese Kombinationen jeweils 5 Wiederholungen linksseitig, 5 Wiederholungen rechtzeitig, das ganze in 5 Sätzen
-
-* jab, punch
-* jab, punch, hook-FH
-* jab, punch, lowkick-SH
-* 6schläge: jab, punch, middle kick-FH
-jab, punch, hokk-FH, hook-SH, Uppercut-FH, uppercut-SH
-* Sidekick aus seitlicher Kampfstellung
-
-**Stellungen**
-
-* flamingo
-* grosse Pferdestellung / kiba datchi
-
-**deine Kobinationen**
-
-führe deine lieblingskombination aus in 5 Wiederholungen auf beiden Seiten zu 5 Sets
-
-* lieblingskombination "normal"
-* lieblingkombi mit bunkai
-
-
-
-
-
+* Lieblingskombination „normal“
+* Lieblingskombination mit Bunkai

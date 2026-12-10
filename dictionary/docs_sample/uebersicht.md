@@ -1,11 +1,11 @@
-# Kampfsport - Mareike Riegel
+# Kampfsport – Mareike Riegel
 
 ## Übersicht, Kapitel
 
 * Einleitung
 * Theorie Jiu
 * Praxis Jiu
-* Selbtverteidigung
+* Selbstverteidigung
 * Trainingslehre
 * Selbstverständnis
 * Prüfungen
@@ -41,7 +41,7 @@
 
 ### Selbstverteidigung
 
-* Einleitung & Gesetzlage
+* Einleitung & Gesetzeslage
 * Psychologie (Schokoriegel, körperliche Überlegenheit)
 * First Smart, then hard
 * Distanzlehre
@@ -56,14 +56,14 @@
 * Anforderungsprofil Jiu
 * Prinzipien
 * Kommunikation, klare Sprache, Zeigen, Korrekturen
-* Lernen, Motivation, Spass
+* Lernen, Motivation, Spaß
 * Vorbild (sein, nicht davon reden)
 * Feedback-Runde
 * Intervalltraining
 * Randori & Sparring
 * Trainingsplan
 * Trainingsplan im Jahreslauf
-* "Mein" Trainingsplanm Begrüssung und Minimeditation
+* „Mein“ Trainingsplan: Begrüßung und Minimeditation
 
 ### Solo-Training
 
@@ -82,7 +82,7 @@
 * Schattenboxen
 * Randori & Sparring
 * Kampf
-* Mentales Trainings
+* Mentales Training
 
 ### Selbstverständnis
 

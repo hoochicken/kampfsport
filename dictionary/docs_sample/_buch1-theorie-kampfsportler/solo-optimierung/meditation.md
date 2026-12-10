@@ -1,6 +1,6 @@
 # Meditation
 
-Meditationen und Meditationstypen gibt es zahlreiche. Hier findest Du die aus meiner Sicht 4 nützlichsten für Kampfsportler.
+Meditationen und Meditationstypen gibt es zahlreiche. Hier findest du die aus meiner Sicht nützlichsten für Kampfsportler.
 
 ## Atem-Meditation
 
@@ -12,110 +12,103 @@ Die 4-7-8-Methode ist eine einfache Atemübung zur schnellen Beruhigung.
 
 Die lange Ausatmung beruhigt das Nervensystem und reduziert innere Anspannung.
 
-Hintergrund: Ruhige kontrollierte Atmung aktiviert den Parasympathikus und reduziert die Stressreaktionen des Sympathikus.
+Hintergrund: Ruhige, kontrollierte Atmung aktiviert den Parasympathikus und reduziert die Stressreaktionen des Sympathikus.
 
 Die Übung sollte ruhig und kontrolliert durchgeführt werden. Bereits wenige Wiederholungen können den Körper deutlich entspannen.
 
-**Übungen**:
+**Übungen:**
 
-- Führe die 4-7-8-Methode fünfmal hintereinander aus
-- Atme 5 Minuten ruhig durch die Nase ein und aus
-- Du stehst and er Kasse, bist genervt: einfach 4-7-8
+- Führe die 4-7-8-Methode fünfmal hintereinander aus.
+- Atme 5 Minuten ruhig durch die Nase ein und aus.
+- Du stehst an der Kasse und bist genervt: einfach 4-7-8.
 
-## apnoe-übungen
+## Apnoe-Übungen
 
-apnoe Atemübungen können ebenfalls Meditation eingesetzt werden bitte 
+Apnoe-Atemübungen können ebenfalls als Meditation eingesetzt werden.
 
-vorab: mache diese Übungen nicht im Wasser, sondern auf sicherem Land. denn: man kann jederzeit ohnmächtig es war unwahrscheinlich aber möglich da ist es besser wenn du irgendwo ruhig und sicher auf dem Boden liegst.
+Vorab: Mache diese Übungen nicht im Wasser, sondern auf sicherem Land. Denn man kann jederzeit ohnmächtig werden. Das ist unwahrscheinlich, aber möglich. Da ist es besser, wenn du irgendwo ruhig und sicher auf dem Boden liegst.
 
-nö Übungen unterscheidet man zwischen Sauerstoff und Kohlendioxid Tabellen. probiere einfach aus, welche für dich geeignet ist.
+Bei Apnoe-Übungen unterscheidet man zwischen Sauerstoff- und Kohlendioxid-Tabellen. Probiere einfach aus, welche für dich geeignet ist.
 
-**sauerstofftabelle**
+**Sauerstoff-Tabelle**
 
-zur Erhöhung der Toleranz gegenüber fehlenden Sauerstoffs. erholungs- und apnoephase wechseln einander ab. gleichbleibende Erholungsphase (eine Minute), wird die apnozeit immer wieder hochgesetzt, z.B und 40 auf 50 auf 60 etc Sekunden.
+Zur Erhöhung der Toleranz gegenüber Sauerstoffmangel. Erholungs- und Apnoe-Phasen wechseln einander ab. Bei gleichbleibender Erholungsphase (eine Minute) wird die Apnoe-Zeit immer weiter hochgesetzt, z. B. von 40 auf 50 auf 60 Sekunden usw.
 
-**Kohlendioxid Tabelle**
+**Kohlendioxid-Tabelle**
 
-zur Erhöhung der kohlendioxidtoleranz. erholungs- und Abnehmphasen wechseln einander ab. die apnoezeit bleibt konstant die Erholungszeit wird aber reduziert auf von 60 Sekunden auf 50 Sekunden auf 40 etc)
+Zur Erhöhung der Kohlendioxid-Toleranz. Erholungs- und Apnoe-Phasen wechseln einander ab. Die Apnoe-Zeit bleibt konstant, die Erholungszeit wird aber reduziert (von 60 Sekunden auf 50 Sekunden auf 40 usw.).
 
-es gibt wunderbare Apps, die der wird dabei helfen z.B stamina Punkt die Apps sind in der Regel kostenfrei
+Es gibt wunderbare Apps, die dir dabei helfen, z. B. Stamina. Die Apps sind in der Regel kostenfrei.
 
-## atem-achtsamkeitsmeditation
+## Atem-Achtsamkeitsmeditation
 
-diese Achtsamkeitsübung bezieht den Atem mit ein du stellst dir ein Luftbläschen vor . 
+Diese Achtsamkeitsübung bezieht den Atem mit ein. Du stellst dir ein Luftbläschen vor.
 
-**einatmen** diesem Luftbläschen folgst du auf dem Weg in deine Lunge und wieder heraus. das heißt du atmest ein und stellst dir vor wie es den äußeren Nasengang den Rachenraum Luftröhre passiert und schließlich in der Lunge landet und sich das Zwerchfell beim Einatmen nach unten schiebt. 
+**Einatmen:** Diesem Luftbläschen folgst du auf dem Weg in deine Lunge und wieder heraus. Das heißt, du atmest ein und stellst dir vor, wie es den äußeren Nasengang, den Rachenraum und die Luftröhre passiert und schließlich in der Lunge landet, während sich das Zwerchfell beim Einatmen nach unten schiebt.
 
-**halten** bei Bedarf kannst du die Luft auch anhalten, das heißt nicht atmen. dann achte auf die Spannung in Zwerchfell im Unterbauch bei den gespannten Rippen und höre auf dein Herz. wenn das Geräusch des Atems versiegt ist nur noch das Herz, dass dich am Leben erhält. schenke deinem Herzen deine ganze Aufmerksamkeit
+**Halten:** Bei Bedarf kannst du die Luft auch anhalten, also nicht atmen. Dann achte auf die Spannung im Zwerchfell, im Unterbauch und in den gespannten Rippen und höre auf dein Herz. Wenn das Geräusch des Atems versiegt, ist nur noch das Herz da, das dich am Leben erhält. Schenke deinem Herzen deine ganze Aufmerksamkeit.
 
-**ausatmen** beim Ausatmen beobachtest du die Entspannung des Zwerchfells wie die Lungen zusammengedrückt werden dass Luftbläschen durch die Luftröhre hindurch durch den Nasenraum wieder nach außen strömt. und das war's schon. diese Meditation ist so schön, weil es so schön einfach ist und dich zurückwirft auf das Komma was so grundlegend für dein Leben ist: dein Atem
+**Ausatmen:** Beim Ausatmen beobachtest du, wie sich das Zwerchfell entspannt, wie die Lungen zusammengedrückt werden und wie das Luftbläschen durch die Luftröhre und den Nasenraum wieder nach außen strömt. Und das war's schon. Diese Meditation ist so schön, weil sie so schön einfach ist und dich auf das zurückwirft, was so grundlegend für dein Leben ist: deinen Atem.
 
-## body-scan
+## Body-Scan
 
-diese etwa 20 minütige meditation ist eine achtsamkeitsübung. der body-scan dient dazu, sich in den Körper einzufühlen und zur Ruhe zu kommen du legst dich auf den Boden komme auf den Rücken und schließt die Augen. 
+Diese etwa 20-minütige Meditation ist eine Achtsamkeitsübung. Der Body-Scan dient dazu, sich in den Körper einzufühlen und zur Ruhe zu kommen. Du legst dich auf den Boden, auf den Rücken, und schließt die Augen.
 
-nun fängst du an, dich in jeden Bereich deines Körpers einzufühlen. am besten fängst du unten an und arbeitest dich nach oben durch. 
+Nun fängst du an, dich in jeden Bereich deines Körpers einzufühlen. Am besten fängst du unten an und arbeitest dich nach oben durch.
 
-hier ist ein Vorschlag , wie du durchgehen kannst du kannst dich aber auch einfach nur in deinem Körper treiben lassen und deinen Empfindungen nachspühren
+Hier ist ein Vorschlag, wie du vorgehen kannst. Du kannst dich aber auch einfach nur in deinem Körper treiben lassen und deinen Empfindungen nachspüren.
 
-* linkes bein: Fuß , Knöchel linker Unterschenkel , Knie
-* rechtes bein: wie oben
-* unterkörper: Beckenboden ,Hüftknochen, Bauch, Unterbauch, Oberbauch
-* oberkörper: Rippen, lunge/ atmung,  herz
-* linker arm: Finger, handfläche, Handgelenk ,Unterarm, Ellenbogen, Oberarm, Schulter 
-* rechter arm: wie oben
-* kopfbereich:   Schultergürtel, kapuzenmuskel, Nacken , Mund, Kiefergelenk, Nase ,Augen  Ohren, Schädelknochen
+* **Linkes Bein:** Fuß, Knöchel, linker Unterschenkel, Knie
+* **Rechtes Bein:** wie oben
+* **Unterkörper:** Beckenboden, Hüftknochen, Bauch, Unterbauch, Oberbauch
+* **Oberkörper:** Rippen, Lunge / Atmung, Herz
+* **Linker Arm:** Finger, Handfläche, Handgelenk, Unterarm, Ellenbogen, Oberarm, Schulter
+* **Rechter Arm:** wie oben
+* **Kopfbereich:** Schultergürtel, Kapuzenmuskel, Nacken, Mund, Kiefergelenk, Nase, Augen, Ohren, Schädelknochen
 
-es gibt zahlreiche gefühlte meditation zum Body Scan. die eignet sich übrigens auch super zum einschlafen
+Es gibt zahlreiche geführte Meditationen zum Body-Scan. Sie eignen sich übrigens auch super zum Einschlafen.
 
-## progressive Muskelrelaxation(PMR)
+## Progressive Muskelrelaxation (PMR)
 
-die progressive Muskelrelaxation funktioniert ähnlich wie der bodyscan. du liegst auf dem Rücken und geht durch den Körper durch jedoch fühlst man sich nicht einfach in ein Gliedmaß ein. du spannt die Muskeln oder die Muskelgruppe dieses Körperteils an. diese Anspannung hält man für 10 Sekunden und lässt dann wieder locker  das machst du zweimal oder dreimal. dann gehst du zum nächsten Körperteil weiter. auf diese Art und Weise bewegt man sich durch den ganzen Körper durch und spannt jeden Muskel einmal etwas stärker an und lässt den locker. du kannst die obige Anweisung verwenden wie zum Body Scan. kleine Ergänzung: wenn du im Gesicht ankommst konzentrierst du dich auf die Muskulatur um Augen Mund und Ohren und diese wird dann entsprechend gespannt und wieder locker gelassen.
+Die progressive Muskelrelaxation funktioniert ähnlich wie der Body-Scan. Du liegst auf dem Rücken und gehst durch den Körper. Jedoch fühlst du dich nicht einfach in ein Körperteil ein, sondern spannst die Muskeln oder die Muskelgruppe dieses Körperteils an. Diese Anspannung hältst du für 10 Sekunden und lässt dann wieder locker. Das machst du zwei- oder dreimal. Dann gehst du zum nächsten Körperteil weiter. Auf diese Art und Weise bewegst du dich durch den ganzen Körper, spannst jeden Muskel einmal etwas stärker an und lässt ihn wieder locker. Du kannst dazu die obige Anleitung zum Body-Scan verwenden. Kleine Ergänzung: Wenn du im Gesicht ankommst, konzentrierst du dich auf die Muskulatur um Augen, Mund und Ohren und spannst diese entsprechend an und lässt sie wieder locker.
 
-## Der verrückte Däne - Wim Hof
+## Der verrückte Niederländer – Wim Hof
 
-Die Wim-Hof-Atmung kombiniert bewusstes tiefes Atmen mit kontrolliertem Luftanhalten.
-Dabei wird der Körper kurzfristig mit Sauerstoff übersättigt. Durch die starke Atmung entsteht eine leichte Hyperventilation.
+Die Wim-Hof-Atmung kombiniert bewusstes tiefes Atmen mit kontrolliertem Luftanhalten. Dabei wird der Körper kurzfristig mit Sauerstoff übersättigt. Durch die starke Atmung entsteht eine leichte Hyperventilation.
 
-Durch die vorherige Hyperventilation kann der Atem oft deutlich länger angehalten werden. Viele Menschen erreichen über eine Minute ohne größere Probleme.
-Die Übung sollte ruhig und kontrolliert durchgeführt werden.
+Durch die vorherige Hyperventilation kann der Atem oft deutlich länger angehalten werden. Viele Menschen schaffen über eine Minute ohne größere Probleme. Die Übung sollte ruhig und kontrolliert durchgeführt werden.
 
 **Übung**
 
 - 30 tiefe schnelle Atemzüge
 - nach dem letzten Ausatmen Luft anhalten
 - ruhig bleiben und Entspannung halten
-- Ausatmen, nochmal kurz Einatmen, 15 s halten .... und wieder von vorne
+- Ausatmen, noch einmal kurz einatmen, 15 s halten … und wieder von vorne
 - davon 3 Durchgänge
 
 **Warnung**: Wim-Hof-Atmung niemals im Wasser durchführen. Durch die Hyperventilation kann es zu plötzlicher Bewusstlosigkeit kommen.
 
 ## Morgen- und Abendmeditation nach Joe Dispenza
 
-Mit diesem Meditations-Paar kannst du dein Verhalten und deine Gefühle gezielt umprogrammieren.
-Das gilt für Situationen auf der Matte (Angst vor Sparring, Versagensangst) und auch für Situationen in der Welt (Stress, Arbeitsoptimierung etc.)
-Es das mächtigste Meditations-Werkzeug, das ich kenne.
+Mit diesem Meditationspaar kannst du dein Verhalten und deine Gefühle gezielt umprogrammieren. Das gilt für Situationen auf der Matte (Angst vor dem Sparring, Versagensangst) und auch für Situationen in der Welt (Stress, Arbeitsoptimierung etc.). Es ist das mächtigste Meditationswerkzeug, das ich kenne.
 
-Die Morgenmeditation dient dazu, den Geist bewusst auf den kommenden Tag auszurichten.
-Dabei werden Gedanken, Ziele und gewünschte Verhaltensweisen bewusst visualisiert. Ziel ist es, den Tag kontrolliert und fokussiert zu beginnen.
-Ausserdem setzt man sich einen eomtionalen Anker,
+Die Morgenmeditation dient dazu, den Geist bewusst auf den kommenden Tag auszurichten. Dabei werden Gedanken, Ziele und gewünschte Verhaltensweisen bewusst visualisiert. Ziel ist es, den Tag kontrolliert und fokussiert zu beginnen. Außerdem setzt man sich einen emotionalen Anker.
 
-Die Abendmeditation dient der Reflexion und Beruhigung.
-Der Tag wird bewusst betrachtet, Spannung reduziert und der Geist auf Ruhe vorbereitet. Dadurch können Stress und innere Unruhe leichter abgebaut werden.
+Die Abendmeditation dient der Reflexion und Beruhigung. Der Tag wird bewusst betrachtet, Spannung reduziert und der Geist auf Ruhe vorbereitet. Dadurch können Stress und innere Unruhe leichter abgebaut werden.
 
 Beide Methoden verbinden ruhige Atmung, Konzentration und bewusste mentale Ausrichtung.
 
 **Übung**
 
-- Morgens: nimm dir 5 Zeit und überdenke konkret Situationen
-- Wunsch: "Ich will nicht mehr gestresst sein => Ziel: "Wenn der schlimme Kollege Erwin kommt bleibe ich ruhig. Das ich gestresst bin merke ich an [hier dein Gefühl fühlen] Ich bleibe freundlich, atme aus und bin entspannt. Wen ich entspant bin, sind meine Schultern entspannt, ich lächle. Das fühlt sich gut an. Ich werde das schaffen."
-- Gehe voll in die perfekte, gute Situation hinein, stelle dir manche Einzelheiten vor (Edwins steile Falte auf der Stirn, die dich stresst).
-- Diese Gefühle werden dein Anker, um dein neues "Entspannt bleiben"-Programm in der realen Situation aufzurufen.
-- Abendliche Feststellung: "Heute war ich weniger gestresst durch Erwin. Aber trotzdem habe ich mich danach doch furchtbar aufgeregt. Das hat sich xyz angefühlt. Aber morgen habe ich eine neue Change. Und da werde ich es so machen" = wieder die gewünschte Haltung durchgehen und fühlen
+- Morgens: Nimm dir 5 Minuten Zeit und denke konkrete Situationen durch.
+- Wunsch: „Ich will nicht mehr gestresst sein.“ ⇒ Ziel: „Wenn der schlimme Kollege Erwin kommt, bleibe ich ruhig. Dass ich gestresst bin, merke ich an [hier dein Gefühl fühlen]. Ich bleibe freundlich, atme aus und bin entspannt. Wenn ich entspannt bin, sind meine Schultern locker, ich lächle. Das fühlt sich gut an. Ich werde das schaffen.“
+- Geh voll in die perfekte, gute Situation hinein und stell dir einzelne Details vor (Erwins steile Falte auf der Stirn, die dich stresst).
+- Diese Gefühle werden dein Anker, um dein neues „Entspannt bleiben“-Programm in der realen Situation aufzurufen.
+- Abendliche Feststellung: „Heute war ich weniger gestresst durch Erwin. Aber trotzdem habe ich mich danach doch furchtbar aufgeregt. Das hat sich xyz angefühlt. Aber morgen habe ich eine neue Chance. Und da werde ich es so machen.“ = wieder die gewünschte Haltung durchgehen und fühlen
 
-Info: Auf youtube findest du diese geführten Meditationen. Gerade der Anfang ist immer bisschen weird. Aber es lohnt sich so!
+Info: Auf YouTube findest du diese geführten Meditationen. Gerade der Anfang ist immer ein bisschen weird. Aber es lohnt sich so!
 
-## Mentales Trainings
+## Mentales Training
 
 Auch mentales Training gehört zur Meditation. s. u. [Mentales Training](mentales-training.md)
 
