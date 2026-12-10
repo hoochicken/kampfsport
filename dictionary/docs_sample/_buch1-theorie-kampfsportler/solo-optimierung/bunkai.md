@@ -33,6 +33,16 @@ Der Fauststoß wird ausgeführt, weil der Trainer gesagt hat, dass man den Arm s
 
 Die Technik besitzt Form, aber noch keine Bedeutung. Dieses oberflächliche Level heisst Omote (表).
 
+**übung**: 
+
+* skippings: mach skippings auf der stelle
+    * schlage deine hände schnell nach vorne 
+    * deine Beine laufen auf der Stelle
+    * Knie hoch 
+* zeitintervall
+    * intervall: 30 sek belastung, 10 sel pause, davon 10 wdh
+    * pyramide: 10 sek belastung, 10 s3k pause; jede wdh gibt 10 sek dazu bis du vei 60 sek belastung angekommen bist
+
 ### Mit Bunkai
 
 Erst das Bunkai macht aus der Bewegung eine Technik.
@@ -57,6 +67,20 @@ Dieses tiefere Level heisst dann 	zunächst Ura (裏).
 
 Verfeinert sich das Verständnis weiter, kommt man zum Honto (本当)	 genannten Level: der fundamentalen Bedeutung / Ausführung, die ihren Ursprung in der Regel in der oft  Selbstverteidigung hat.
 
+**übung - kombination 1, 1-2 = jab, jab-punch**
+
+* jab: 
+    * übe nur den 1. jab, als finte schnell geschlagen
+    * der gegner soll überrascht, seine innere anspannung soll steigen = seibe befürchtung: "ich werde bald getroffen!"
+* jab-punch
+    * der jab soll auf die verteidigung der vorderen hand des gegners donnern, wird die schwäche; also s hlägst du den jab minimal von oben nach unten 
+    * der Punch wird in die minimale Lücke über der früheren Verteidigung direkt auf die Wange des Gegners treffen
+* über diese Übung wie folgt 
+    * 10x Jab-Finte
+    * 10x Jab-punch-Kombination
+    * 10x aufbau-Kombi: (1) jab-finte, (2) jab-finte, jab, (3) jabfinte, jab-Punch-kombination
+    * 10x jabfinte, jab-Punch-kombination
+
 ## Fragen des Bunkai
 
 Bunkai beantwortet unter anderem folgende Fragen:
@@ -68,7 +92,7 @@ Bunkai beantwortet unter anderem folgende Fragen:
 * **Wie manipuliert die Technik den Gegner?**
 * **Welche Verletzungen können entstehen?**
 
-## Beispiel
+**geschichte**:
 
 Als ich begann, Langstock zu trainieren, beherrschte ich die Bewegungen recht gut. Ich konnte den Stock führen, drehen und kontrollieren.
 
@@ -124,6 +148,6 @@ Es ist völlig in Ordnung, Techniken manchmal einfach nur zu wiederholen und ein
 * Stelle dir den Gegner vor.
 * Stelle dir die Wirkung vor.
 
-* Erst dann wird aus einer Bewegung Verständnis.
+Erst mit Bunkai wird aus einer Bewegung eine Technik mit Verständnis.
 
-**Frage dich**: Wie trainierst? Mit Bunkai oder ohne? Was lässt dich das Bunkai veröieren? Was lässt dich dein Bunkei wiederfinden? Wann kann es sinnvoll sein, ohne Bunkai zu trainieren (ja, auch das gibt es)? Was war dein Initialerlebnis?
+**übung - Fragen dich: Wie trainierst? Mit Bunkai oder ohne? Was lässt dich das Bunkai verlieren? Was lässt dich dein Bunkei wiederfinden? Wann kann es sinnvoll sein, ohne Bunkai zu trainieren (ja, auch das gibt es)? Was ist / war dein Initialerlebnis?
