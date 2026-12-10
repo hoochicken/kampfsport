@@ -40,8 +40,19 @@ ein intrinsisch motivierzer mensch macht eune arbeit, die ihm Spaß macht und si
 
 natürlich gibt es hier auch ein Übergang. angenommen der intrinsisch motivierte Mensch wird so schlecht bezahlt, dass er sich nicht wertgeschätzt fühlt, so wird auch ihm die Motivation verloren gehen . fehlende Wertschätzung führt zu de-Motivation
 
-## Dein Plan
+## Dein SMARTer Plan
 
-jetzt ist es an der Zeit, dass du dir Gedanken machst, ob und wenn was du verändern möchtest. oder möchtest früh aufstehen. oder du möchtest immer pünktlich zum Training kommen, weil du sonst immer 15 Minuten zu spät aufstehst.
+jetzt ist es an der Zeit, dass du dir Gedanken machst, ob und wenn was du verändern möchtest. vielleicht möchtest du früh aufstehen. oder du möchtest immer pünktlich zum Training kommen, weil du sonst immer 15 Minuten zu spät bist. 
+
+müssen ja das RAD nicht neu erfinden, sondern verwenden wir etwas, was sich bewährt hat
+
+Die Abkürzung SMART steht für fünf Kriterien, mit denen du Ziele klar und überprüfbar formulierst: Spezifisch, Messbar, Attraktiv, Realistisch und Terminiert.
+
+* S – Spezifisch: Das Ziel ist eindeutig und konkret formuliert.
+* M – Messbar: Der Fortschritt oder Erfolg lässt sich durch Zahlen, Kennzahlen oder klare Beobachtungen prüfen.
+* A – Attraktiv: Das Ziel motiviert dich oder das Team und passt zu den eigenen Werten (je nach Kontext auch Akzeptiert, Ausführbar oder Erreichbar).
+* R – Realistisch: Mit den vorhandenen Ressourcen, Fähigkeiten und Rahmenbedingungen ist das Ziel machbar (teils auch Relevant).
+* T – Terminiert: Es gibt ein festes Datum oder einen klaren Zeitraum, bis wann das Ziel erreicht sein soll.
+
 
 
