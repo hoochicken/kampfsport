@@ -68,4 +68,10 @@ formuliere dieses Smart Ziel in der ich Form
 **beispiel 2**
 
 * **wunsch**: ich möchte mehr high kicks machen
-* S - 
+* S - im sparring möchte ich mehr machen; 
+* M - es soll mindestens drei high Kicks in einer Runde sein
+* A - das gibt schnellere Beine und im Turnier mehr Punkte
+* R - an diesen Kick, ich vergesse es nur immer, es ist durchaus realistisch das technisch durchzuziehen
+* T - freitag im sparring setze ich das um, gleich in der ersten Runde
+
+notiz: zsätzlich mache ich jedes training 5x5 Highkick am Sandsack!  
