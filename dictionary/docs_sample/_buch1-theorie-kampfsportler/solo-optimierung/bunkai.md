@@ -67,14 +67,25 @@ Dieses tiefere Level heisst dann 	zunächst Ura (裏).
 
 Verfeinert sich das Verständnis weiter, kommt man zum Honto (本当)	 genannten Level: der fundamentalen Bedeutung / Ausführung, die ihren Ursprung in der Regel in der oft  Selbstverteidigung hat.
 
-**übung - kombination 1, 1-2 = jab, jab-punch**
+**beispiel - kombination 1, 1-2 = jab, jab-punch**
+
+* 1. technik jab: finter, bisschen angst machen 
+    * schnell geschlagen
+    * der gegner soll überrascht, seine innere anspannung soll steigen = seibe befürchtung: "ich werde bald 
+    * befürchtung: "ich werde bald getroffen!"
+    * primär:schaden machen
+    * sekundär: einschüchtern, invwstition in die zukunft
+* 2. technik jab: bindung der deckung des gegners, leicht deckung nach unten drüxken, kontrolle
+* 3. technik punch: volle wucht auf nase;  ziel: 
+    * primär:schaden machen
+    * sekundär: einschüchtern, invwstition un die zukunft
+
+**übung***
 
 * jab: 
-    * übe nur den ersten jab, als finte, schnell geschlagen
-    * der gegner soll überrascht, seine innere anspannung soll steigen = seibe befürchtung: "ich werde bald getroffen!"
 * jab-punch
-    * der jab soll auf die verteidigung der vorderen hand des gegners donnern, wird die schwäche; also s hlägst du den jab minimal von oben nach unten 
-    * der Punch wird in die minimale Lücke über der früheren Verteidigung direkt auf die Wange des Gegners treffen
+    * der jab soll auf die verteidigung der vorderen hand des gegners donnern, wird die schwäche; also s ääschlägst du den jab minimal von oben nach unten 
+    * der Punch 
 * über diese Übung wie folgt 
     * 10x Jab-Finte
     * 10x Jab-punch-Kombination
@@ -84,12 +95,22 @@ Verfeinert sich das Verständnis weiter, kommt man zum Honto (本当)	 genannten
 **übung - kombination 1, 1-2 = jab, jab-punch**
 
 * wie die gleiche Übung noch mal fast, wir ändern das bunkai!
-* 1. technik jab: donnert auf die decke, dückt sie nieder, kontrollierz
+* 1. technik jab: donnert auf die decke, dückt sie nieder, kontrolliert
 * 2. technik jab: verherender treffer auf die nase
-* 3. technik punch: volle wucht auf nase
-* ziel: 
+* 3. technik punch: volle wucht auf nase;  ziel: 
     * primär:schaden machen
     * sekundär: einschüchtern, invwstition un die zukunft
+
+**übung**
+
+* 5x jab jab, wobei 1. jab die deckung dtückt, 2. jab durchschiesst
+* 5x jab, jab-punch-kombi
+* trainieren dies jjeweils
+    * stehend, auf einer position
+    * beim rückwärtsgang des gegeners = du musst vorpreschen
+    * bei vorwärtsgang des gegener = du musst dies im Rückwärtsgang machen
+    * in bodenlage, der gegner zwischen deinem beinen, also in der guard
+   * in bodenlage, der gegner auf dir, also in reiterstellung 
 
 ## Fragen des Bunkai
 
