@@ -54,5 +54,18 @@ Die Abkürzung SMART steht für fünf Kriterien, mit denen du Ziele klar und üb
 * R – Realistisch: Mit den vorhandenen Ressourcen, Fähigkeiten und Rahmenbedingungen ist das Ziel machbar (teils auch Relevant).
 * T – Terminiert: Es gibt ein festes Datum oder einen klaren Zeitraum, bis wann das Ziel erreicht sein soll.
 
+formuliere dieses Smart Ziel in der ich Form
 
+**beispiel**
 
+* **Wunsch**: ich möchte pünktlich am Montag ins Boxtraining kommen und um 18 Uhr auf der Matte stehen
+* S - ich brauche 30 min zum fahrradfahren, 15 min zum umziegen und ankommen, davor 15 min packen => ich mache um 17.00 Uhr feierabend
+* M - ich sehe an der Uhr, ob ich um 17 Uhr umgezogen bin
+* A - zu spät zu kommem stresst mich; ich möchte dass es keine Baustelle mehr ist, sondern dass ich da einfach wäre, das ist stressfreier
+* R - bislang schaffe ich es pünktlich um 17.30 Uhr zu kommen, es gibt keinen Termin, der mich vorher behindert, es ist realistisch
+* T - ich mache das, genau diesen montag!
+
+**beispiel 2**
+
+* **wunsch**: ich möchte mehr high kicks machen
+* S - 
