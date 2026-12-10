@@ -70,7 +70,7 @@ Verfeinert sich das Verständnis weiter, kommt man zum Honto (本当)	 genannten
 **übung - kombination 1, 1-2 = jab, jab-punch**
 
 * jab: 
-    * übe nur den 1. jab, als finte schnell geschlagen
+    * übe nur den ersten jab, als finte, schnell geschlagen
     * der gegner soll überrascht, seine innere anspannung soll steigen = seibe befürchtung: "ich werde bald getroffen!"
 * jab-punch
     * der jab soll auf die verteidigung der vorderen hand des gegners donnern, wird die schwäche; also s hlägst du den jab minimal von oben nach unten 
@@ -80,6 +80,16 @@ Verfeinert sich das Verständnis weiter, kommt man zum Honto (本当)	 genannten
     * 10x Jab-punch-Kombination
     * 10x aufbau-Kombi: (1) jab-finte, (2) jab-finte, jab, (3) jabfinte, jab-Punch-kombination
     * 10x jabfinte, jab-Punch-kombination
+
+**übung - kombination 1, 1-2 = jab, jab-punch**
+
+* wie die gleiche Übung noch mal fast, wir ändern das bunkai!
+* 1. technik jab: donnert auf die decke, dückt sie nieder, kontrollierz
+* 2. technik jab: verherender treffer auf die nase
+* 3. technik punch: volle wucht auf nase
+* ziel: 
+    * primär:schaden machen
+    * sekundär: einschüchtern, invwstition un die zukunft
 
 ## Fragen des Bunkai
 
