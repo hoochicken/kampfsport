@@ -50,7 +50,7 @@ es geht um das Leben von Personen und um Entscheidungen, die bin Bruchteilen von
 
 gerade beim Training stößt man da an Schwierigkeiten. einerseits möchte man wirkungsvoll trainieren. andererseits möchte man den Partner auch nicht verletzen . Selbstverteidigungstraining ist eine Gratwanderung. und ... es ist eine wichtige Gratwanderung
 
-**fragen an dich** wollten fragen solltest du dir selbst stellen. du musst nicht alle auf einmal beantworten greife dir eine heraus es ist ein Aspekt, den du über mehrere Tage wieder herumträgst und überlegst, welche Lösungen für dich angemessen sind. warum solltest du das tun? weil ich in der Situation genau diese Fragen plötzlich einholen könnten. du darfst aber nicht nachdenken in der Situation du musst das eigentlich schon wissen. damit erhöhst du deine Überlebenschancen. kläre, was du vorher erklären kannst!
+**fragen an dich** folgende fragen solltest du dir selbst stellen. du musst nicht alle auf einmal beantworten greife dir eine heraus. es ist ein Aspekt, den du über mehrere Tage wieder herumträgst und überlegst, welche Lösungen für dich angemessen sind. warum solltest du das tun? weil ich in der Situation genau diese Fragen plötzlich einholen könnten. du darfst aber nicht nachdenken in der Situation du musst das eigentlich schon wissen. damit erhöhst du deine Überlebenschancen. kläre, was du vorher erklären kannst!
 
 * welche Regeln gelten in deiner Kampfsportart? 
 * welche Techniken sind verboten? 
@@ -60,9 +60,12 @@ gerade beim Training stößt man da an Schwierigkeiten. einerseits möchte man w
 * worauf musst du dich da gefasst machen?
 * denke dir "reelle" Szenarien für Dich und dein leben aus. was würdest du in die Szenario tun, Beispiel: 
     * du trägst Pizza aus und jemand stiehlt dir das Portemonnaie 
-    * du gehst aus der Disco und du wirst verfolgt dich oder lauerte sogar auf 
+    * du fährst mit der straßenbahn und wirst anschließend in der Stadt verfolgt wir bleiben nur die Flucht durch mehrere Geschäfte 
     * ein Arbeitskollege spricht schlecht über dich vorversammelten Team (Tipp: verbal lösen)
-    * eine Person pöbelt dich in der Kneipe an, massiv, du habesr seine Freundin angeguckt
+    * eine Person verfolgt dich quer durch die Stadt (6 h lang!), und fährt in der Straßenbahn, steigt soweit aus
+    * eine person spricht dich immer wieder zu sexuellen Handlungen an, und du hast schon vor 10 Minuten klargestellt dass das ein No-Go Thema ist, die Person macht immer weiter
+
+info: das sind übrigens alles Szenen aus meinem Leben . es sind reale Vorfälle. nur der erste Punkt ist nicht mir,  sondern einem Freund von mir passiert an seinem ersten Arbeit
 
 beachte dabei die Folgen die dein Handeln nach sich ziehen könnte: psychisch physisch, juristisch.
 
@@ -75,7 +78,7 @@ Sparten, die sich dem Thema Selbstverteidigung widmen, sind:
 
 **Info**: gerade zum Thema gibt es Selbstverteidigung viele Möglichkeiten und viele Ideen. die stehen sich oft einander gegenüber. und es wird furchtbarer Bullshit gelehrt (beispielweise *Systema*, brrr!).
 
-**exkurs zum thema sexuelle belästigung**: betracjten wir die mal vom täter aus: wen würdest du eher angreifen: eine junges unerfahrenes Ding oder einen alten Hasen, der mit allen Wassern gewascenhen ist. daraus folgt: und unerfahrener du wirkst, desto eher wirst du Ziel sexueller Gewalt. dann die Täter suchen gezielt nach unerfahrenen Personen. dies gilt insbesondere für Pädophile, die über ihren Vorsprung an Lebenserfahrung gezielt junge Personen von sich abhängig machen. das ist keine Liebe, das eisz Strategie 
+**exkurs zum thema sexuelle belästigung**: betrachten wir die mal vom täter aus: wen würdest du eher angreifen: eine junges unerfahrenes Ding oder einen alten Hasen, der mit allen Wassern gewaschen ist. daraus folgt: je unerfahrener du wirkst, desto eher wirst du Ziel sexueller Gewalt. denn die Täter suchen gezielt nach mutmasslich unerfahrenen Personen. dies gilt insbesondere für Pädophile, die über ihren Vorsprung an Lebenserfahrung gezielt junge Personen von sich abhängig machen. das ist keine Liebe, das ist Strategie 
 
 ## Ernstfall- und Berufskampf - kriegshandwerk
 
