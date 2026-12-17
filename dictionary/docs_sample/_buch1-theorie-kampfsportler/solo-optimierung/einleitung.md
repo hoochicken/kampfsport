@@ -4,4 +4,4 @@ du hast das buch in der hand, und das bedeutet dass du besser werden möchtest P
 
 dieses Kapitel fast dir viele Methoden zusammen die dir helfen besser zu werden. jedes Kapitel hat einige Abschnitte. und jeder Abschnitt wird eine Übung beinhalten. du kannst dir also die Theorie durchlesen oder gleich zur Praxis übergeben. 
 
-kleine bitte: pass die Übung gerne auf dich an! 
+kleine hinweis: die Übungen sind Vorschläge für dich. pass die Übung gerne auf dich an :-)
