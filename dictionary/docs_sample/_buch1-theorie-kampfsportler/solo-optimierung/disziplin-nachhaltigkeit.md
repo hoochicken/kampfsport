@@ -1,5 +1,13 @@
 # Disziplin und Nachhaltigkeit
 
+## Definition 
+
+**Disziplin** leitet sich ab vom lateinischen 
+
+**Gewohnheit**
+
+**Nachhaltigkeit**
+
 wenn du dieses Buch liest, so willst du Veränderungen in deinem Leben es gibt grundsätzlich zwei Möglichkeiten, diese Veränderung in dein Leben einzufügen 
 
 ## abrupt oder allmählich
@@ -90,3 +98,7 @@ der Ausdruck das immer während des Spiel geht auf Simon Sinek zurück.
 
 [in Arbeit]
 nicht von anderen einschränken lassen, zu sagen: das geht nicht, das würde nicht funktionieren Beispiel Arbeit mit drei Kindern
+
+fragen was möchtest du verändern, was ist ein konkretes Ziel, wie willst du das erreichen ein kleiner Schritt ist auch ein Schritt
+
+mit diesem Kapitel hast du dich fokussiert mit dem Themen Disziplin Gewohnheit und Nachhaltigkeit auseinandergesetzt und das nächste Kapitel hilft dir dein Fokus zu finden. du gehst du nicht verloren in tausend Dinge, sondern kannst fokussiert an einem Thema arbeiten kann
