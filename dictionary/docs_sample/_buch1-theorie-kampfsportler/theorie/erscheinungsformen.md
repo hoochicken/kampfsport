@@ -172,7 +172,7 @@ der übergang zwischen kampfkunst und kampfsport ist fliessend. je nach Gruppe u
 
 der **kampfsportler (Kampf)** wird auf effektive Techniken und deren anwendung getrimmt. er lernt ebenso, techniken miteinander frei zu kombinieren und weist dadurch eine geistige flexibilität auf. 
 
-der **kampfkünstler** und **Kampfsportler (kata, choreographie)** sind experten von schönheit. meiner erfahrung nach sind - und diese meinung ist sicherlich nicht beliebt - diese personen einschränkter in ihren techniken und diesbezüglichen denkweisen. diese ausübenden sind oft absolute Experten auf ihrem gebiet. durch das i. d. R. traditionelle training wird er später (jahre später) geistige flexibilitt erlangen, wenn überhaupt. vielleicht luege ich hier auch einem klischee azf.
+der **kampfkünstler** und **Kampfsportler (kata, choreographie)** sind experten von schönheit. meiner erfahrung nach sind - und diese meinung ist sicherlich nicht beliebt - diese personen einschränkter in ihren techniken und diesbezüglichen denkweisen. diese ausübenden sind oft absolute Experten auf ihrem gebiet. durch das i. d. R. traditionelle training wird er später (jahre später) geistige flexibilitt erlangen, wenn überhaupt. vielleicht luege ich hier auch einem klischee auf.
 
 beiden gruppen - kampfsportlern und kampfkünstlern - ist gemein, dass es ein schützendes Regelwerk gibt Punkt regeltragen dafür bei, das fair gekämpft werden kann und schlimme Verletzungen vermieden werden. oder kurz gefasst bei Kampfsport und Kampfkunst ist man darauf bedacht den anderen möglichst nicht zu verletzen. 
 
@@ -184,21 +184,21 @@ Trainierst du in dieser Sparte (Kampfkunst Kampfsport), so sei Dir stets bewusst
 
 **geschichte**: ich habe früher Vollkontakt-Karate betrieben. da durfte man nicht zum Kopf schlagen. auch nach 10 Jahren jiujitsu zu hatte ich noch keine richtige Abwehr für Kopftreffer (obwohl ich mir richtig Mühe gab). Das erste Kickbox-Sparring war ziemlich ernüchternd. ich bekam so viele Schläge an den Kopf. da wusste ich dass meine Deckung richtig kacke ist. trotz 2. Dan jujutsu.
 
-das ist nur ein Beispiel dafür, was passiert wenn man aus einem bekannten Regelsystem in ein anderes System übergeht. Man kriegt erstmal die Hucke voll, weil Dinge passieren die man nie trainiert hat. letztendlich bin ich sehr froh, dass ich den Schritt ins Kickboxen gewagt habe. dadurch bin ich ein wesentlich besserer Kampfsportler geworden.
+das ist nur ein Beispiel dafür, was passiert wenn man aus einem bekannten Regelsystem in ein anderes System übergeht. Man kriegt erstmal die Hucke voll, weil Dinge passieren die man nie trainiert hat. letztendlich lohnt es sich immer, den Schritt ins Kickboxen zu wagen. dadurch wirst du wesentlich besserer Kampfsportler.
 
-**Tipp**: wenn du an Selbstverteidigung interessiert bist, so Besuche neben dem Kampfsporttraining oder kampfkunstraining auch mal einen Selbstverteidigungskurs. schaue dir die Techniken an und Deeskalations-Strategien, die dort gelehrt werden. dies hilft dir, deine kampfausübung besser betrachten zu können
+**Tipp**: wenn du an Selbstverteidigung interessiert bist, so Besuche neben dem Kampfsporttraining oder kampfkunstraining auch mal einen Selbstverteidigungskurs. schaue dir die Techniken an und Deeskalations-Strategien, die dort gelehrt werden. dies hilft dir, deine Fertigkeiten besser betrachten zu können
 
 ## Schlusswort
 
 dieses Kapitel hat hoffentlich dazu beigetragen, die vier Sparten von Beschäftigung mit Kampf genauer zum Reisen: berufskampf, Selbstverteidigung, Kampfsport und Kampfkunst. 
 
-was für dich das richtige ist, das kannst du für dich jetzt sicherlich besser einordnen. die Entscheidung, die Du fällst kann sich mit der Zeit ändern. denn welche Sparte du betreibst, hängt auch mit deiner körperlichen Fitness zusammen. 
+was für dich das richtige ist, das kannst du für dich jetzt sicherlich besser einordnen. die Entscheidung, für welche kampfsportsparte Du Dich entscheidest, ä sich mit der Zeit ändern. denn welche Sparte du betreibst, hängt auch mit deiner körperlichen Fitness zusammen. 
 
 wenn du jung bist, wirst du eher im Kampfsport landen. ab einem gewissen Alter ist es sinnvoll, in die Kampfkunst überzugehen. so bleibst Du lange gesund. und das ist ja wohl das Wichtigste!
 
 ===
 
-den eigenen fortschritt zu erfahren , ist motivierend. dieser kann intrinsisch - von selbst erfahren werden und stolz machen. damit fortschritt auch von aussen sichbar ist , haben einige kamsportarten gürtelfarben und prüfungen eingeführt. und was es eine **Prüfung**, einem Meilenstein dei er Kampfsport-karriere  für dich bedeutet, das erfährst du im nächsten kapitel
+den eigenen fortschritt zu erfahren , ist motivierend. dieser kann intrinsisch - von selbst erfahren werden und stolz machen. damit fortschritt auch von aussen sichbar ist , haben einige kamsportarten gürtelfarben und prüfungen eingeführt. und was eine **Prüfung**, ein Meilenstein deiner Kampfsport-karriere  für dich bedeutet, das erfährst du im nächsten kapitel
 
 
 
