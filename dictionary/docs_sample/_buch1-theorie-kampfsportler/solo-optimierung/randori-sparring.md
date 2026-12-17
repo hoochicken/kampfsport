@@ -118,7 +118,7 @@ dann wird aus dem freien sparring ein bedingtes sparring, und das ist vollkommen
 
 ## Hartes Sparring
 
-als hartes sparring bezeichne ich die Durchführung der Techniken mit sehr viel kraft/gewalt. 
+als hartes sparring bezeichne ich die Durchführung der Techniken mit sehr viel kraft. 
 
 **hartes Sparring ist etwas für Fortgeschrittene**, die wissen was sie tun.  fortgeschrittene führen Techniken sauber aus. die techniken sind dadurch kontrolliert und gut blockbar . so können beide Partner sicher trainieren. 
 
