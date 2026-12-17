@@ -60,9 +60,12 @@ Gerade beim Training stößt man da auf Schwierigkeiten. Einerseits möchte man 
 * Worauf musst du dich da gefasst machen?
 * Denke dir „reelle“ Szenarien für dich und dein Leben aus. Was würdest du in dem Szenario tun? Beispiele:
     * Du trägst Pizza aus, und jemand stiehlt dir das Portemonnaie.
-    * Du kommst aus der Disco und wirst verfolgt, oder man lauert dir sogar auf.
+    * du fährst mit der straßenbahn und wirst anschließend in der Stadt verfolgt wir bleiben nur die Flucht durch mehrere Geschäfte 
     * Ein Arbeitskollege spricht vor versammeltem Team schlecht über dich. (Tipp: verbal lösen)
-    * Eine Person pöbelt dich in der Kneipe massiv an, du habest seine Freundin angeguckt.
+    * eine person verfolgt dich quer durch die Stadt (6 h lang!), und fährt in der Straßenbahn, steigt soweit aus
+    * eine person spricht dich immer wieder zu sexuellen Handlungen an, und du hast schon vor 10 Minuten klargestellt dass das ein No-Go Thema ist, die Person macht immer weiter
+
+info: das sind übrigens alles Szenen aus meinem Leben . es sind reale Vorfälle. nur der erste Punkt ist nicht mir,  sondern einem Freund von mir passiert an seinem ersten Arbeit
 
 Beachte dabei die Folgen, die dein Handeln nach sich ziehen könnte: psychisch, physisch, juristisch.
 
@@ -75,7 +78,7 @@ Sparten, die sich dem Thema Selbstverteidigung widmen, sind:
 
 **Info:** Gerade zum Thema Selbstverteidigung gibt es viele Möglichkeiten und viele Ideen. Diese stehen sich oft gegenüber. Und es wird furchtbarer Bullshit gelehrt (beispielsweise *Systema*, brrr!).
 
-**Exkurs zum Thema sexuelle Belästigung:** Betrachten wir das mal aus Sicht des Täters: Wen würdest du eher angreifen – ein junges, unerfahrenes Ding oder einen alten Hasen, der mit allen Wassern gewaschen ist? Daraus folgt: Je unerfahrener du wirkst, desto eher wirst du Ziel sexueller Gewalt. Denn die Täter suchen gezielt nach unerfahrenen Personen. Das gilt insbesondere für Pädophile, die junge Personen über ihren Vorsprung an Lebenserfahrung gezielt von sich abhängig machen. Das ist keine Liebe, das ist Strategie.
+**Exkurs zum Thema sexuelle Belästigung:** Betrachten wir das mal aus Sicht des Täters: Wen würdest du eher angreifen – ein junges, unerfahrenes Ding oder einen alten Hasen, der mit allen Wassern gewaschen ist? Daraus folgt: Je unerfahrener du wirkst, desto eher wirst du Ziel sexueller Gewalt. Denn die Täter suchen gezielt nach mutmaßlich unerfahrenen Personen. Das gilt insbesondere für Pädophile, die junge Personen über ihren Vorsprung an Lebenserfahrung gezielt von sich abhängig machen. Das ist keine Liebe, das ist Strategie.
 
 ## Ernstfall- und Berufskampf – Kriegshandwerk
 
@@ -181,15 +184,15 @@ Trainierst du in dieser Sparte (Kampfkunst, Kampfsport), sei dir stets bewusst: 
 
 **Geschichte:** Ich habe früher Vollkontakt-Karate betrieben. Da durfte man nicht zum Kopf schlagen. Auch nach 10 Jahren Jiu-Jitsu hatte ich noch keine richtige Abwehr für Kopftreffer (obwohl ich mir richtig Mühe gab). Das erste Kickbox-Sparring war ziemlich ernüchternd. Ich bekam so viele Schläge an den Kopf. Da wusste ich, dass meine Deckung richtig kacke ist. Trotz 2. Dan Jujutsu.
 
-Das ist nur ein Beispiel dafür, was passiert, wenn man aus einem bekannten Regelsystem in ein anderes System übergeht. Man kriegt erst einmal die Hucke voll, weil Dinge passieren, die man nie trainiert hat. Letztendlich bin ich sehr froh, dass ich den Schritt ins Kickboxen gewagt habe. Dadurch bin ich eine wesentlich bessere Kampfsportlerin geworden.
+Das ist nur ein Beispiel dafür, was passiert, wenn man aus einem bekannten Regelsystem in ein anderes System übergeht. Man kriegt erst einmal die Hucke voll, weil Dinge passieren, die man nie trainiert hat. Letztendlich lohnt es sich immer, den Schritt ins Kickboxen zu wagen. Dadurch wirst du ein wesentlich besserer Kampfsportler.
 
-**Tipp:** Wenn du an Selbstverteidigung interessiert bist, besuche neben dem Kampfsport- oder Kampfkunsttraining auch mal einen Selbstverteidigungskurs. Schau dir die Techniken und Deeskalationsstrategien an, die dort gelehrt werden. Das hilft dir, deine eigene Kampfausübung besser einordnen zu können.
+**Tipp:** Wenn du an Selbstverteidigung interessiert bist, besuche neben dem Kampfsport- oder Kampfkunsttraining auch mal einen Selbstverteidigungskurs. Schau dir die Techniken und Deeskalationsstrategien an, die dort gelehrt werden. Das hilft dir, deine Fertigkeiten besser einordnen zu können.
 
 ## Schlusswort
 
 Dieses Kapitel hat hoffentlich dazu beigetragen, die vier Sparten der Beschäftigung mit Kampf genauer zu umreißen: Berufskampf, Selbstverteidigung, Kampfsport und Kampfkunst.
 
-Was das Richtige für dich ist, kannst du jetzt sicherlich besser einordnen. Die Entscheidung, die du triffst, kann sich mit der Zeit ändern. Denn welche Sparte du betreibst, hängt auch mit deiner körperlichen Fitness zusammen.
+Was das Richtige für dich ist, kannst du jetzt sicherlich besser einordnen. Die Entscheidung, für welche Kampfsportsparte du dich entscheidest, kann sich mit der Zeit ändern. Denn welche Sparte du betreibst, hängt auch mit deiner körperlichen Fitness zusammen.
 
 Wenn du jung bist, wirst du eher im Kampfsport landen. Ab einem gewissen Alter ist es sinnvoll, in die Kampfkunst überzugehen. So bleibst du lange gesund. Und das ist ja wohl das Wichtigste!
 

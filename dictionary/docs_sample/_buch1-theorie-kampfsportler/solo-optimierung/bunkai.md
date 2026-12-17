@@ -33,6 +33,16 @@ Der Fauststoß wird ausgeführt, weil der Trainer gesagt hat, dass man den Arm s
 
 Die Technik besitzt Form, aber noch keine Bedeutung. Dieses oberflächliche Level heißt Omote (表).
 
+**übung**: 
+
+* skippings: mach skippings auf der stelle
+    * schlage deine hände schnell nach vorne 
+    * deine Beine laufen auf der Stelle
+    * Knie hoch 
+* zeitintervall
+    * intervall: 30 sek belastung, 10 sel pause, davon 10 wdh
+    * pyramide: 10 sek belastung, 10 s3k pause; jede wdh gibt 10 sek dazu bis du vei 60 sek belastung angekommen bist
+
 ### Mit Bunkai
 
 Erst das Bunkai macht aus der Bewegung eine Technik.
@@ -57,6 +67,51 @@ Dieses tiefere Level heißt zunächst Ura (裏).
 
 Verfeinert sich das Verständnis weiter, kommt man zum Level Honto (本当): der fundamentalen Bedeutung / Ausführung, die ihren Ursprung in der Regel in der Selbstverteidigung hat.
 
+**beispiel - kombination 1, 1-2 = jab, jab-punch**
+
+* 1. technik jab: finter, bisschen angst machen 
+    * schnell geschlagen
+    * der gegner soll überrascht, seine innere anspannung soll steigen = seibe befürchtung: "ich werde bald 
+    * befürchtung: "ich werde bald getroffen!"
+    * primär:schaden machen
+    * sekundär: einschüchtern, invwstition in die zukunft
+* 2. technik jab: bindung der deckung des gegners, leicht deckung nach unten drüxken, kontrolle
+* 3. technik punch: volle wucht auf nase;  ziel: 
+    * primär:schaden machen
+    * sekundär: einschüchtern, invwstition un die zukunft
+
+**übung***
+
+* jab: 
+* jab-punch
+    * der jab soll auf die verteidigung der vorderen hand des gegners donnern, wird die schwäche; also s ääschlägst du den jab minimal von oben nach unten 
+    * der Punch 
+* über diese Übung wie folgt 
+    * 10x Jab-Finte
+    * 10x Jab-punch-Kombination
+    * 10x aufbau-Kombi: (1) jab-finte, (2) jab-finte, jab, (3) jabfinte, jab-Punch-kombination
+    * 10x jabfinte, jab-Punch-kombination
+
+**übung - kombination 1, 1-2 = jab, jab-punch**
+
+* wie die gleiche Übung noch mal fast, wir ändern das bunkai!
+* 1. technik jab: donnert auf die decke, dückt sie nieder, kontrolliert
+* 2. technik jab: verherender treffer auf die nase
+* 3. technik punch: volle wucht auf nase;  ziel: 
+    * primär:schaden machen
+    * sekundär: einschüchtern, invwstition un die zukunft
+
+**übung**
+
+* 5x jab jab, wobei 1. jab die deckung dtückt, 2. jab durchschiesst
+* 5x jab, jab-punch-kombi
+* trainieren dies jjeweils
+    * stehend, auf einer position
+    * beim rückwärtsgang des gegeners = du musst vorpreschen
+    * bei vorwärtsgang des gegener = du musst dies im Rückwärtsgang machen
+    * in bodenlage, der gegner zwischen deinem beinen, also in der guard
+   * in bodenlage, der gegner auf dir, also in reiterstellung 
+
 ## Fragen des Bunkai
 
 Bunkai beantwortet unter anderem folgende Fragen:
@@ -68,7 +123,7 @@ Bunkai beantwortet unter anderem folgende Fragen:
 * **Wie manipuliert die Technik den Gegner?**
 * **Welche Verletzungen können entstehen?**
 
-## Beispiel
+**geschichte**:
 
 Als ich begann, Langstock zu trainieren, beherrschte ich die Bewegungen recht gut. Ich konnte den Stock führen, drehen und kontrollieren.
 
@@ -124,6 +179,10 @@ Es ist völlig in Ordnung, Techniken manchmal einfach nur zu wiederholen und ein
 * Stelle dir den Gegner vor.
 * Stelle dir die Wirkung vor.
 
-Erst dann wird aus einer Bewegung Verständnis.
+Erst mit Bunkai wird aus einer Bewegung eine Technik mit Verständnis.
 
-**Frage dich:** Wie trainierst du? Mit Bunkai oder ohne? Was lässt dich das Bunkai verlieren? Was lässt dich dein Bunkai wiederfinden? Wann kann es sinnvoll sein, ohne Bunkai zu trainieren (ja, auch das gibt es)? Was war dein Initialerlebnis?
+**Übung – Frag dich:** Wie trainierst du? Mit Bunkai oder ohne? Was lässt dich das Bunkai verlieren? Was lässt dich dein Bunkai wiederfinden? Wann kann es sinnvoll sein, ohne Bunkai zu trainieren (ja, auch das gibt es)? Was ist / war dein Initialerlebnis?
+
+Bunkai ist ein ganz großes Thema. du hast Zeit, das einzuschleifen. es ist schlichtweg mentale Schwerstarbeit, Techniken mit einer Wirkung zu verknüpfen. zumal man das normalerweise nicht wirklich gewohnt ist.
+
+das nächste Kapitel hilft dir diese neuen Ideen in Deinen Alltag und in dein Training zu integrieren. denn es geht um Nachhaltigkeit

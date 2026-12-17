@@ -34,6 +34,15 @@
 
 **Selbstbewusstes Sparring:** Beim Sparring ist es unerheblich, wer „gewinnt“. Konzentriere dich auf deine Weiterentwicklung und deine Fähigkeit, Techniken anzuwenden.
 
+## Leitsprüche
+
+* Alles ist Training.
+* Alles ist Mindset.
+* Immer aufmerksam.
+* Aufmerksamkeit ist Bewusstheit.
+* Schnell und locker.
+* Alles ist Kommunikation.
+
 ## Musashi 1
 
 Musashi war ein japanischer Schwertkämpfer. Er hat im Laufe seines Lebens viele Höhen und Tiefen durchlebt. Er hatte eine Kampfsportschule. Ihm wird das Werk *Go Rin no Sho* (Das Buch der fünf Ringe) zugeschrieben, ein Standardwerk. Aus diesem Buch stammen die folgenden Lehrsätze, die allgemein die Lebenshaltung betreffen.

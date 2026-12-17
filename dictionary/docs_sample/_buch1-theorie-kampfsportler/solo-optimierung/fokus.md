@@ -40,7 +40,7 @@ Vergleichend wird dieser Zustand oft als Mizu no Kokoro (Wasserherz) beschrieben
 
 ## Verbot
 
-Hiermit verbiete ich dir, dich zu ärgern. Ärger ist schlecht. Er zieht deine Aufmerksamkeit auf etwas Negatives. Und du stehst auch noch im Zentrum dieser negativen Gedanken, weil du denkst, dass du vielleicht versagt hast. Bleib im Hier und Jetzt. Es geht nicht um Fehler und Schuldzuweisung. Es geht nur darum, deinem Weg zu folgen und besser zu werden. Nimm dir ein konkretes Ziel vor und arbeite daran. Arbeite nicht an zehn Techniken und fünf Schrittfolgen gleichzeitig, sondern nimm eins nach dem anderen in Angriff. **Analysiere, fühle, bleib gegenwärtig!**
+Hiermit verbiete ich dir, dich zu ärgern. Ärger ist schlecht. Er zieht deine Aufmerksamkeit auf etwas Negatives. Und du stehst auch noch im Zentrum dieser negativen Gedanken, weil du denkst, dass du vielleicht versagt hast. Bleib im Hier und Jetzt. Es geht nicht um Fehler und Zurechtweisung. Es geht nur darum, deinem Weg zu folgen und besser zu werden. Nimm dir ein konkretes Ziel vor und arbeite daran. Arbeite nicht an zehn Techniken und fünf Schrittfolgen gleichzeitig, sondern nimm eins nach dem anderen in Angriff. **Analysiere, fühle, bleib gegenwärtig!**
 
 ### Mushin und Amygdala für den Notfall
 

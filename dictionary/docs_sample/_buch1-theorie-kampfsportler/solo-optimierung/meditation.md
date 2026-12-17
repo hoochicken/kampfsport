@@ -70,7 +70,21 @@ Es gibt zahlreiche geführte Meditationen zum Body-Scan. Sie eignen sich übrige
 
 ## Progressive Muskelrelaxation (PMR)
 
-Die progressive Muskelrelaxation funktioniert ähnlich wie der Body-Scan. Du liegst auf dem Rücken und gehst durch den Körper. Jedoch fühlst du dich nicht einfach in ein Körperteil ein, sondern spannst die Muskeln oder die Muskelgruppe dieses Körperteils an. Diese Anspannung hältst du für 10 Sekunden und lässt dann wieder locker. Das machst du zwei- oder dreimal. Dann gehst du zum nächsten Körperteil weiter. Auf diese Art und Weise bewegst du dich durch den ganzen Körper, spannst jeden Muskel einmal etwas stärker an und lässt ihn wieder locker. Du kannst dazu die obige Anleitung zum Body-Scan verwenden. Kleine Ergänzung: Wenn du im Gesicht ankommst, konzentrierst du dich auf die Muskulatur um Augen, Mund und Ohren und spannst diese entsprechend an und lässt sie wieder locker.
+Die progressive Muskelrelaxation funktioniert ähnlich wie der Body-Scan. Du liegst auf dem Rücken und gehst durch den Körper. Jedoch fühlst du dich nicht einfach in ein Körperteil ein, sondern:
+
+* Du spannst die Muskeln oder die Muskelgruppe dieses Körperteils an.
+* Diese Anspannung hältst du für 10 Sekunden und
+* lässt dann wieder locker.
+
+Das machst du zwei- oder dreimal. Dann gehst du zum nächsten Körperteil weiter.
+
+Auf diese Art und Weise bewegst du dich durch den ganzen Körper, spannst jeden Muskel einmal etwas stärker an und lässt ihn wieder locker.
+
+Du kannst dazu die obige Anleitung zum Body-Scan verwenden.
+
+Kleine Ergänzung: Wenn du im Gesicht ankommst, konzentrierst du dich auf die Muskulatur um Augen, Mund und Ohren und spannst diese entsprechend an und lässt sie wieder locker.
+
+**geschichte**: auf der Mutter-Kind-Kur wurde diese PMR angeboten. das war schon komisch, mit 20 Leuten auf dem Boden zu liegen. die Meditation wurde geführt das heißt der Referent hat selbst diesen die Texte gesprochen. spätestens nach 10 Minuten hat so entspannend war das
 
 ## Der verrückte Niederländer – Wim Hof
 
@@ -86,11 +100,82 @@ Durch die vorherige Hyperventilation kann der Atem oft deutlich länger angehalt
 - Ausatmen, noch einmal kurz einatmen, 15 s halten … und wieder von vorne
 - davon 3 Durchgänge
 
-**Warnung**: Wim-Hof-Atmung niemals im Wasser durchführen. Durch die Hyperventilation kann es zu plötzlicher Bewusstlosigkeit kommen.
+**Warnung**: Wim-Hof-Atmung niemals im Wasser, sondern **immer an Kand** durchführen. Durch die Hyperventilation kann es zu plötzlicher Bewusstlosigkeit kommen. wenn das im Wasser passiert, ist einfach tot. lass es!
+
+## Mentales Training
+
+Auch mentales Training gehört zur Meditation. mentales training ist ein zentraler Teil eines holistischhen trainings. 
+
+damit vrbesserst du systematisch deine kognitive, emotionale und motivationale Steuerung optimieren. dadurch kannst auch unter Wettkampfdruck dein volles Potenzial abzurufen. Es ist eine ergänzung zum physischen Training. 
+
+führe die übung3n synesthetisch surch, das heist stelle dir folgende aspekte vor:
+
+* visuell = wias du sehen wirst
+* olfaktorisch = was du riechst
+* haptisch = wie sich ds anfühlt, z. B. wie es sich anfühlt, den anderen am Arm zu greifen und fest du zuzupacken
+* auditiv = was du hörem wirst
+
+die folgende Liste zeigt dir einige typische herausforderungen, denen du Wettkampf- Und oder freizeitsport begegnest in Kombination mit einer passenden Übung.
+
+**übung - Wettkampfangst und Nervosität** 
+
+typische Zeichen für Wettkampf Angst und Nervosität sind: 
+
+* Nervosität
+* blackout beim kampf = technik konntest du im training, aber im kampf nicht
+* 1000 mal Pipi müssen direkt vor dem Kampf
+
+die sind Nervosität wird vor allem gespiesen durch die Unsicherheit und die unsichere Situation in der du dich befindest . die Halle in der du dich befindest ist neu , es gibt unbekannte Gerüche , es ist lauter als gewohnt und die Gegner*in wirkt total einschüchternd. kein Wunder, dass der Nervensystem schreit.
+
+du begegnest dieser Angst, indem du diese Situationen vorweg nimmst. du bringst deinen Nervensystem bei, wie es mit dieser Situation umgehen soll nämlich ruhig und gelassen.
+
+* nimm dir erst mal ein wrnig zeit, 5 min sind erstmal ausreichend
+* setz dich hin oder leg dich hin, wo du dich sicher fühlst, damit ich nicht stört
+* stell dir folgende Situationen vor
+    * anreise zum wettkampfort
+    * suchen und finden des eingangs
+    * das gedränge in der halle
+    * umziehen und lauf an die matte / ring
+    * beginn des kampfes
+    * den kompletten kampf, die techniken, auf welchen du deibwn fokus legst
+    * wie der ringrichter deinen arm nach oben reisst, weil du gewonnen hast
+
+die einzelne Episoden und Szenarien durch. denke an den bestmöglichen Ausgang deines Kampfes. stell dir all das vor Komma was für dich zum perfekten Ausgang führt.
+
+dadurch wird der Nervensystem mit dieser unsicheren und unbekannten Situation bekannt. dadurch gewinnst du sicherheit und Gelassenheit
+
+**übung - Technikoptimierung und Lernbeschleunigung** 
+
+* vor allem haptisch
+
+
+Festigung komplexer Bewegungsabläufe durch reine Vorstellungskraft, ohne den Körper physisch zu überlasten.
+
+Fokus und Emotionskontrolle. Schnelles Ausblenden von Ablenkungen sowie konstruktiver Umgang mit Fehlern und Rückschlägen während des Wettkampfs.
+
+Verletzungsprophylaxe und Rehabilitation. Erhalt von Bewegungsmustern und Selbstvertrauen während verletzungsbedingter Trainingspausen.
+
+Bewährte Methoden und Techniken
+In der Sportpsychologie kommen vor allem folgende Kernverfahren zum Einsatz:
+Visualisierung (Bewegungsvorstellung). Bewegungsabläufe oder Wettkampfsituationen werden aus der Innen- oder Außenperspektive mit möglichst vielen Sinnen im Kopf durchgespielt. Dabei werden ähnliche Gehirnareale wie bei der realen Ausführung aktiviert.
+Selbstgesprächsregulation (Self-Talk). Gezielte, kurze Fokuswörter (z. B. „schnell“, „ruhig“) oder positive Affirmationen ersetzen hemmende Gedanken wie „Mach keinen Fehler“ und lenken die Aufmerksamkeit auf die nächste Handlung.
+Psychoregulation und Atemtechniken. Methoden wie die Progressive Muskelentspannung, Autogenes Training oder spezifische Atemrhythmen helfen, das Erregungsniveau vor dem Start gezielt zu senken oder zu aktivieren.
+Wettkampf-Routinen (Pre-Performance Routines). Feste Abläufe aus Atmung, Körperhaltung und Fokuswort vor kritischen Aktionen (z. B. Elfmeter, Aufschlag) schaffen Sicherheit und Automatismen.
+Zielsetzungstraining. Die Unterteilung in Ergebnis-, Leistungs- und Prozessziele sorgt für langfristige Motivation und klare Orientierung im Trainingsalltag.
+
+
+BASPO Lernbausteine
+ +4
+Integration in den Trainingsalltag
+Damit mentales Training wirkt, sollte es nicht erst kurz vor wichtigen Wettkämpfen, sondern regelmäßig in kleinen Einheiten (oft 5 bis 15 Minuten) in den normalen Trainingsprozess eingebunden werden. Viele deutsche Spitzenverbände und Olympiastützpunkte arbeiten hierfür eng mit zertifizierten Sportpsychologinnen und Sportpsychologen zusammen.
+
+)
 
 ## Morgen- und Abendmeditation nach Joe Dispenza
 
 Mit diesem Meditationspaar kannst du dein Verhalten und deine Gefühle gezielt umprogrammieren. Das gilt für Situationen auf der Matte (Angst vor dem Sparring, Versagensangst) und auch für Situationen in der Welt (Stress, Arbeitsoptimierung etc.). Es ist das mächtigste Meditationswerkzeug, das ich kenne.
+
+im grunde genommen ist es nur ein Sonderform des sogenannten "Mentalen Trainings", s. o.
 
 Die Morgenmeditation dient dazu, den Geist bewusst auf den kommenden Tag auszurichten. Dabei werden Gedanken, Ziele und gewünschte Verhaltensweisen bewusst visualisiert. Ziel ist es, den Tag kontrolliert und fokussiert zu beginnen. Außerdem setzt man sich einen emotionalen Anker.
 
@@ -107,9 +192,3 @@ Beide Methoden verbinden ruhige Atmung, Konzentration und bewusste mentale Ausri
 - Abendliche Feststellung: „Heute war ich weniger gestresst durch Erwin. Aber trotzdem habe ich mich danach doch furchtbar aufgeregt. Das hat sich xyz angefühlt. Aber morgen habe ich eine neue Chance. Und da werde ich es so machen.“ = wieder die gewünschte Haltung durchgehen und fühlen
 
 Info: Auf YouTube findest du diese geführten Meditationen. Gerade der Anfang ist immer ein bisschen weird. Aber es lohnt sich so!
-
-## Mentales Training
-
-Auch mentales Training gehört zur Meditation. s. u. [Mentales Training](mentales-training.md)
-
-

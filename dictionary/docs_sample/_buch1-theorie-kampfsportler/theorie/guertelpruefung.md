@@ -18,6 +18,7 @@ Gürtel können absolut und relativ betrachtet werden.
 
 Der Gürtel bzw. die Gürtelprüfung stellt also sicher, dass bestimmte Techniken bekannt sind. Das betrifft zwei Bereiche:
 
+* kenntnis der rituale, respekt, disziplin
 * **Kenntnis der Nomenklatur**, also wie die Technik heißt. Bei ausländischen Kampfsportarten findet sich oft der originale Ausdruck (japanisch, chinesisch, koreanisch, thailändisch …).
 * **Ausführung der Technik:** Etwas mehr als die Grobform wird schon verlangt, aber nicht zwingend die Feinform.
 
@@ -29,7 +30,7 @@ Und hier setzt die relative Betrachtung einer Gürtelfarbe an.
 
 Du magst Leuten begegnen, die z. B. einen braunen Gürtel tragen, ihn aber deiner Meinung nach nicht verdient haben.
 
-Hier ist zu bedenken: Du weißt nicht, auf welchem Stand diese Menschen mit dem Kampfsport angefangen haben. Unter Berücksichtigung dieses Anfangspunkts können sie ihren Gürtel durchaus verdient haben. Mit anderen Worten: Sieh den Menschen hinter dem Gürtel! Es geht nicht nur um die saubere Ausführung einer Technik, sondern um die Entwicklung des Menschen.
+Hier ist zu bedenken: Du weißt nicht, auf welchem Stand diese Menschen mit dem Kampfsport angefangen haben. Unter Berücksichtigung dieses Anfangspunkts können sie ihren Gürtel durchaus verdient haben. Mit anderen Worten: Sieh den Menschen hinter dem Gürtel! Es geht nicht nur um die saubere Ausführung einer Technik, sondern um die Entwicklung dieser Person.
 
 Der Gürtel sagt also nicht zwingend etwas über das „Level“ des Trainees aus, der ihn trägt. Unter Umständen zeigt er auch einfach an, wie lange der Trainee diese Kampfsportart schon ausübt.
 
@@ -51,7 +52,7 @@ Nicht zuletzt wird durch die Abnahme von Gürtelprüfungen sichergestellt, dass 
 
 ## Prüfungs-Technik-Schere
 
-Prüfungsordnungen tragen zur Festigung einer Kampfsportart bei. Sie tragen zu Stabilität und Tradition bei. Aber sie sind auch eine Falle, denn sie schreiben Techniken fest, die zum Zeitpunkt der Erstellung der Prüfungsordnung als sehr effektiv galten. Inzwischen hat sich die Welt weiterbewegt, und es gibt wesentlich neuere Einflüsse durch MMA, BJJ und Krav Maga.
+Prüfungsordnungen tragen zur Festigung einer Kampfsportart bei. Sie tragen zu Stabilität und Tradition bei. Aber sie sind auch eine Falle. Denn sie schreiben einen Technikkanon fest, der zum Zeitpunkt der Erstellung der Prüfungsordnung als sehr effektiv galt. Inzwischen hat sich die Welt weiterbewegt, und es gibt wesentlich neuere Einflüsse durch MMA, BJJ und Krav Maga.
 
 Gerade in diesen drei Kampfsportarten finden sich sehr effektive Techniken und Strategien, wie man mit herausfordernden Situationen umgeht.
 
@@ -113,13 +114,13 @@ Bisweilen kann es sinnvoll sein, eine Gürtelfarbe zu überspringen. Wenn ein Tr
 
 Besonders bei einem Vereins- oder Verbandswechsel bietet sich das an. Manche Verbände bieten eine Anerkennungsprüfung an. Das heißt, die Gürtelfarbe wird einfach überprüft. Das ist sehr praktisch, denn so kann ein Trainee seine Gürtelfarbe behalten und muss nicht noch einmal bei null anfangen. Denn das wäre ja sehr frustrierend.
 
-**Geschichte:** Ich hatte bei einem Trainer bereits den braunen Gürtel erreicht. Eine offizielle Auszeichnung in einem Verband hatte ich nicht. Als ich dann in einen Verband eintrat, habe ich eine sogenannte Anerkennungsprüfung gemacht. Das heißt, der Verband hat mich auf Braun nachgeprüft. In dieser **Anerkennungsprüfung** wurden grob auch alle Techniken abgefragt, die von Gelb bis Blau abzulegen sind, und dann kam eben noch Braun drauf. So konnte der Verband sicherstellen, dass ich wirklich das Niveau habe, das für Braun verlangt wird.
+**Geschichte:** Ich hatte bei einem Trainer bereits den braunen Gürtel erreicht. Eine offizielle Auszeichnung in einem Verband hatte ich nicht. Als ich dann in einen Verband eintrat, habe ich eine sogenannte Anerkennungsprüfung gemacht. Das heißt, der Verband hat mich auf Braun nachgeprüft. In dieser **Anerkennungsprüfung** wurden grob auch „alle“ Techniken abgefragt, die von Gelb bis Blau abzulegen sind, und dann kam eben noch Braun drauf. So konnte der Verband sicherstellen, dass ich wirklich das Niveau habe, das für Braun verlangt wird.
 
 ## Gürtel überspringen
 
 Einen Gürtel zu überspringen bedeutet, dass der Trainee eine Gürtelfarbe einfach so erhält, z. B. weil der Trainer der Meinung ist, dass der Trainee das Level erreicht hat, oder aus irgendeinem anderen Grund.
 
-Ich persönlich bin kein Freund davon, Gürtel zu überspringen. Ich habe dieses Phänomen in einem korrupten Verein kennengelernt. Ein Schwarzgurt in Kung Fu hat aus dem Stand den Braungurt in Karate bekommen. Das hat auch zu Unmut innerhalb des Vereins geführt.
+**Geschichte:** Ich persönlich bin kein Freund davon, Gürtel zu überspringen. Ich habe dieses Phänomen in einem korrupten Verein kennengelernt. Ein Schwarzgurt in Kung Fu hat aus dem Stand den Braungurt in Karate bekommen. Das hat auch zu Unmut innerhalb des Vereins geführt.
 
 In einem Verein, der mit diesem befreundet war, gab es Schwarzgurte, von denen keine einzige eine Kata konnte. Da die Schwarzgurte weiblich waren, gab es natürlich auch Anlass zu diversen Spekulationen.
 
@@ -143,11 +144,13 @@ Es gibt bei den Schwarzgurten weitere Unterteilungen. Diese heißen bei japanisc
 
 ## Die glücklichste Zeit
 
-Es gibt ein doofes Phänomen, was Gürtelfarben betrifft: Je mehr du trainierst und je höher du in den Gürtelfarben steigst, desto mehr weißt du über die Kampfsportart und desto mehr eigene Fehler nimmst du wahr.
+Es gibt ein doofes Phänomen, was Gürtelfarben betrifft: Je mehr du trainierst und je höher du in den Gürtelfarben steigst, desto mehr weißt du über die Kampfsportart. Folge: Desto mehr eigene Fehler nimmst du wahr.
 
-Die schönste Zeit ist die Zeit in der Unterstufe, als Gelbgurt, als Orangegurt, als Grüngurt. Es werden kaum Ansprüche an einen gestellt. Die Lernkurve ist noch so hoch und steil, dass in jedem Training neues Wissen erworben wird.
+Die schönste Zeit ist die Zeit in der Unterstufe, als Gelbgurt, als Orangegurt, als Grüngurt. Es werden kaum Ansprüche an dich gestellt. Die Lernkurve ist noch so hoch und steil, dass in jedem Training neues Wissen erworben wird.
 
 **Geschichte:** Zu dieser Zeit war ich persönlich am glücklichsten. Meine beste Prüfung war die Braungurtprüfung bei Claus, auf die ich noch heute stolz bin. Alle Prüfungen danach waren getrübt. Denn jetzt sehe ich die Fehler, die ich mache. Diese Fehler habe ich früher auch gemacht, aber ich habe sie schlichtweg nicht gesehen. Oh glücklich ist die Zeit der Unwissenheit!
+
+es kann also ziemlich frustrierend sein Komma eine Kampfsportart auf lange Sicht zu teilen . konzentriere dich auf das positive . jedes Mal wenn du auf die Matte stehst Komma wirst du besser . jedes Mal! kleinere Hänge und Frustrationen, gehören dazu. einfach Augen zu, durch, weitermachen. die Freude kommt immer wieder zurück!
 
 ## Prüfungsabschluss
 
