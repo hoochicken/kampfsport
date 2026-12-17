@@ -40,13 +40,13 @@ Vergleichend wird dieser Zustand oft als Mizu no Kokoro (Wasserherz) beschrieben
 
 ## Verbot
 
-hiermit verbiete ich Dir, Dich zu ärgern. Ärger ist schlecht. er zieht deine Aufmerksamkeit auf etwas ab, was negativ ist. und du bist auch noch im Zentrum dieser Nähe von negativen Gedanken weil du denkst, dass du vielleicht versagt hattest. bleib im Hier und Jetzt es geht nicht um Fehler und schon Zuweisung. es geht nur darum deinen Weg zu folgen und besser zu werden. nimm dir ein konkretes Ziel vor und arbeite daran. arbeite nicht an zehn Techniken und fünf Schrittfolgen gleichzeitig sondern nimm eins nach dem anderen in Angriff. **Analysiere fühle bleibe gegenwärtig!**
+hiermit verbiete ich Dir, Dich zu ärgern. Ärger ist schlecht. er zieht deine Aufmerksamkeit auf etwas ab, was negativ ist. und du bist auch noch im Zentrum dieser Nähe von negativen Gedanken weil du denkst, dass du vielleicht versagt hattest. bleib im Hier und Jetzt es geht nicht um Fehler und schon Zurechtweisung. es geht nur darum deinem Weg zu folgen und besser zu werden. nimm dir ein konkretes Ziel vor und arbeite daran. arbeite nicht an zehn Techniken und fünf Schrittfolgen gleichzeitig sondern nimm eins nach dem anderen in Angriff. **Analysiere fühle bleibe gegenwärtig!**
 
 ### Mushin und Amygdala für den Notfall
 
-in diesem Flow Zustand macht unser Gehirn eine Besonderheit. Eindrücke werden direkt an das Hirn geliefert. dies gilt für optische Reize wie auch auditive und haptische. normalerweise ist ein Gehirnteil (Thalamus) zwischen geschaltet, dass diese Eindrücke verwaltet und Bewertet. dies ist ein automatischer Mechanismus in einer hoch Stresssituation wird diese voraus Bewertung der Eindrücke aufgehoben und stattdessen direkt das Hirn angesprochen. 
+in diesem Flow Zustand macht unser Gehirn eine Besonderheit. Eindrücke werden direkt an das Hirn geliefert. dies gilt für optische Reize wie auch auditive und haptische. normalerweise ist ein Gehirnteil (Thalamus) zwischen geschaltet, dass diese Eindrücke verwaltet und Bewertet. dies ist ein automatischer Mechanismus in einer hoch Stresssituation wird diese voraus-Bewertung der Eindrücke aufgehoben und stattdessen direkt das Hirn angesprochen. 
 
-**beispiwl**: ich hatte bei einem potentiell tödlichen Fahrradunfall dieses Erlebnis. die Zeit hat sich aufgefaltet. die rettende Rolle rückwärts gefühlt 10 bis 15 Sekunden in Anspruch genommen. ich hatte alle Zeit der Welt
+**beispiel**: ich hatte bei einem potentiell tödlichen Fahrradunfall dieses Erlebnis. die Zeit hat sich aufgefaltet. die rettende Rolle rückwärts gefühlt 10 bis 15 Sekunden in Anspruch genommen. ich hatte alle Zeit der Welt
 
 bezeichnen wir diese besonderheit als Notfall-Mechanismus („Le-Doux-Shortcut“)
 
@@ -66,13 +66,13 @@ ebenso wie mushin ist zanshin eine Allgegenwärtige, wachsame Aufmerksamkeit und
 
 ### Fudōshin (不動心) – 
  
-Fudoshin ist der unerschütterliche Geist. Lisa Aspekt weist hinauf Emotionale Stabilität, Unbeweglichkeit und Furchtlosigkeit.
+Fudoshin ist der unerschütterliche Geist. Dieser Aspekt weist hinauf Emotionale Stabilität, Unbeweglichkeit und Furchtlosigkeit.
 
 Der Geist lässt sich weder durch die Einschüchterungsversuche des Gegners, noch durch eigene Emotionen wie Wut, Zweifel oder Panik aus der Ruhe bringen. Es ist die mentale Festigkeit eines Berges oder das Bild eines tief verwurzelten Bambus, der sich im Sturm biegt, aber niemals bricht.
 
 Hinweis: In manchen traditionellen Systemen wird anstelle von Fudōshin der Zustand Heijōshin (平常心) als dritter Pfeiler genannt – dieser beschreibt den „alltäglichen, gewohnten Geist“, also die Fähigkeit, mitten im Chaos eines Kampfes dieselbe Gelassenheit und Herzfrequenz wie im normalen Alltag beizubehalten.
 
-## Zusammenspiel der kamof-foki 
+## Zusammenspiel der kampf-foki 
 
 Diese drei Zustände greifen während des Trainings oder Kampfes wie Zahnräder ineinander:
 
