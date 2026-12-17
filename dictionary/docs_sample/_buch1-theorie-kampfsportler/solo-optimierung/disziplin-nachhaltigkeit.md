@@ -89,3 +89,4 @@ notiz: zsätzlich mache ich jedes training 5x5 Highkick am Sandsack!
 der Ausdruck das immer während des Spiel geht auf Simon Sinek zurück. 
 
 [in Arbeit]
+nicht von anderen einschränken lassen, zu sagen: das geht nicht, das würde nicht funktionieren Beispiel Arbeit mit drei Kindern
