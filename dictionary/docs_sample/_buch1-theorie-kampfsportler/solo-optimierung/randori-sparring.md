@@ -65,6 +65,7 @@ bedingtes fahren führt spezielle Regeln ein. dieser Regeln dienen eins zum Schu
 
 * nur gerade Techniken erlaubt, z. B. um das Ausweichentrainieren zu können
 * Nur Kicks erlaubt, z. B. um den stand das richtige ausweichen und die Fertigkeit für schnellen abfeuerung von Kicks zu trainieren dann 
+* Technik auf Technik: die Partner greifen abwechselnd an, dabei kann eine einzeltechnik auch eine einzeltechnik folgen oder z. B. 3er-Kombination auf 3er-Kombination
 
 Meist gelten die Regeln für beide Partner. Manchmal ist es aber auch sinnvoll ein asymmetrisches waren zu machen. das heißt die Partner haben verschiedenen Aufgaben, z. B.
 
