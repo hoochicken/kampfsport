@@ -1,13 +1,5 @@
 # Kämpfer sein
 
-* kämfer*in
-* *kämpfer\*in*
-* **kämpfer*in**
-
-# kämpfer*in
-
-
-
 Ein Kämpfer geht einen Schritt weiter. Er stellt sich bewusst dem Wettkampf. Damit verändern sich viele Dinge. Plötzlich zählen nicht mehr nur schöne Techniken, sondern auch:
 
 * Leistung unter Druck
