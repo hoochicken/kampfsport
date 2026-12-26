@@ -35,7 +35,7 @@ Dieses Buch lässt sich auf verschiedene Arten lesen:
   - Kapitel gewichten
   - Zeitplan erstellen, z. B. einen Abschnitt pro Woche durchgehen: lesen und darüber nachsinnen.
 
-## Theorie, Beispiel, Übung
+## Theorie, Beispiel, Geschichte, Übung
 
 Bei den Kapiteln und Abschnitten habe ich mich bemüht, immer dem gleichen Aufbau zu folgen:
 
