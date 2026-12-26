@@ -1,7 +1,7 @@
 # Kämpfer sein
 
 * kämfer*in
-* *kämpfer*in*
+* *kämpfer\*in*
 * **kämpfer*in**
 
 # kämpfer*in
